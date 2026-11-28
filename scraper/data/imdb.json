@@ -1,6 +1,13 @@
 {
- "ratingsUpdated": "2026-11-28T07:00:58.053Z",
+ "ratingsUpdated": "2026-11-28T23:46:21.959Z",
  "films": {
+  "100jahrebauhausdessauuncreditedfilmendebauhauslerinnen": {
+   "id": null,
+   "title": "100 Jahre Bauhaus Dessau: UNCREDITED - FILMENDE BAUHÄUSLERINNEN",
+   "checked": "2026-11-28",
+   "attempts": 1,
+   "seen": "2026-11-28"
+  },
   "1hamburgerfilmquiz": {
    "id": null,
    "title": "1. Hamburger Filmquiz",
@@ -297,6 +304,13 @@
    "rating": 6.2,
    "votes": 518
   },
+  "amentothat": {
+   "id": "tt31315283",
+   "title": "A-Men to That",
+   "seen": "2026-11-28",
+   "rating": 6,
+   "votes": 69
+  },
   "andereseite": {
    "id": "tt42373658",
    "title": "Die andere Seite",
@@ -308,6 +322,12 @@
    "id": null,
    "skip": true,
    "title": "André Rieus Weihnachtskonzert 2026: Let it Snow",
+   "seen": "2026-11-28"
+  },
+  "andrerieusweihnachtskonzert2026letitsnowcinespecial": {
+   "id": null,
+   "skip": true,
+   "title": "André Rieu's Weihnachtskonzert 2026: Let it Snow - CineSpecial",
    "seen": "2026-11-28"
   },
   "andrewlloydwebbersstarlightexpressliveonstage": {
@@ -768,6 +788,14 @@
    "checked": "2026-11-27",
    "attempts": 1,
    "seen": "2026-11-28"
+  },
+  "bloodsimple": {
+   "id": "tt0086979",
+   "title": "Blood Simple",
+   "year": 2017,
+   "seen": "2026-11-28",
+   "rating": 7.5,
+   "votes": 115935
   },
   "bloodytennis": {
    "id": "tt34735922",
@@ -1828,6 +1856,13 @@
    "checked": "2026-11-09",
    "attempts": 2,
    "seen": "2026-11-09"
+  },
+  "einseltsamespaar": {
+   "id": "tt0063374",
+   "title": "Ein seltsames Paar",
+   "seen": "2026-11-28",
+   "rating": 7.6,
+   "votes": 40644
   },
   "eintalentfursmorden": {
    "id": "tt14129116",
@@ -3199,6 +3234,13 @@
    "rating": 6,
    "votes": 33903
   },
+  "inthelandofmachines": {
+   "id": null,
+   "title": "In the Land of Machines",
+   "checked": "2026-11-28",
+   "attempts": 1,
+   "seen": "2026-11-28"
+  },
   "inthenguyenkitchen": {
    "id": "tt31047957",
    "title": "In the Nguyen Kitchen",
@@ -3430,7 +3472,7 @@
   "katermithut": {
    "id": "tt2321555",
    "title": "Der Kater mit Hut",
-   "seen": "2026-11-24",
+   "seen": "2026-11-28",
    "rating": 6.5,
    "votes": 2374
   },
@@ -3540,7 +3582,7 @@
    "id": "tt35344083",
    "title": "Der Klang der Stradivari",
    "year": 2025,
-   "seen": "2026-11-25",
+   "seen": "2026-11-28",
    "rating": 6.7,
    "votes": 689
   },
@@ -4028,6 +4070,12 @@
    "title": "LESUNG - JOE BAUSCH live im Beluga Kino",
    "seen": "2026-10-31"
   },
+  "lesungstephanieschneiderliveimbelugakino": {
+   "id": null,
+   "skip": true,
+   "title": "LESUNG: Stephanie Schneider live im Beluga Kino",
+   "seen": "2026-11-28"
+  },
   "lesungwhilbigalteabdeckerei": {
    "id": null,
    "skip": true,
@@ -4240,7 +4288,7 @@
   "lugenubermeinemutter": {
    "id": "tt36985296",
    "title": "Lügen über meine Mutter",
-   "seen": "2026-11-25",
+   "seen": "2026-11-28",
    "rating": 7.1,
    "votes": 74
   },
@@ -4312,6 +4360,13 @@
    "checked": "2026-10-31",
    "attempts": 2,
    "seen": "2026-11-01"
+  },
+  "magazinfilmkunstundkulturinwinterhudeseenotretterinschwerersee": {
+   "id": null,
+   "title": "MAGAZIN Filmkunst&Kultur in Winterhude – Seenotretter in schwerer See",
+   "checked": "2026-11-28",
+   "attempts": 1,
+   "seen": "2026-11-28"
   },
   "mahler": {
    "id": "tt0071797",
@@ -4947,6 +5002,13 @@
    "rating": 6.3,
    "votes": 106928
   },
+  "nussknacker": {
+   "id": null,
+   "title": "Der Nussknacker",
+   "checked": "2026-11-28",
+   "attempts": 1,
+   "seen": "2026-11-28"
+  },
   "obsessiondusollstmichlieben": {
    "id": "tt37287335",
    "title": "Obsession - Du sollst mich lieben",
@@ -5220,6 +5282,14 @@
    "rating": 4.9,
    "votes": 772
   },
+  "petterssonundfindusdasschonsteweihnachtenuberhaupt": {
+   "id": "tt4764566",
+   "title": "Pettersson und Findus - Das schönste Weihnachten überhaupt",
+   "year": 2016,
+   "seen": "2026-11-28",
+   "rating": 5.5,
+   "votes": 524
+  },
   "pfad": {
    "id": "tt13453138",
    "title": "Der Pfad",
@@ -5355,6 +5425,13 @@
    "seen": "2026-10-24",
    "rating": 5.3,
    "votes": 24679
+  },
+  "przepisnaswieta": {
+   "id": "tt35840784",
+   "title": "Przepis na Święta",
+   "seen": "2026-11-28",
+   "rating": 5.3,
+   "votes": 110
   },
   "przepisnaswietatheperfectholidayrecipe": {
    "id": "tt35840784",
@@ -5580,7 +5657,7 @@
    "id": null,
    "skip": true,
    "title": "RBO Live 2026/27: Carmen (Royal Opera)",
-   "seen": "2026-11-10"
+   "seen": "2026-11-28"
   },
   "rbolive202627manonroyalballet": {
    "id": null,
@@ -6435,6 +6512,12 @@
    "attempts": 1,
    "seen": "2026-10-13"
   },
+  "stummfilmkonzertfurlutteinkooperationmitmoundfriese": {
+   "id": null,
+   "skip": true,
+   "title": "Stummfilmkonzert für Lütte in Kooperation mit Mo & Friese",
+   "seen": "2026-11-28"
+  },
   "stummfilmmitlivemusiknosferatu": {
    "id": null,
    "title": "Stummfilm mit Livemusik: Nosferatu",
@@ -7060,6 +7143,13 @@
    "rating": 8.1,
    "votes": 1263039
   },
+  "wakeinfright": {
+   "id": "tt0067541",
+   "title": "Wake in Fright",
+   "seen": "2026-11-28",
+   "rating": 7.5,
+   "votes": 17055
+  },
   "wakinglife": {
    "id": "tt0243017",
    "title": "Waking Life",
@@ -7115,6 +7205,20 @@
    "checked": "2026-11-27",
    "attempts": 1,
    "seen": "2026-11-28"
+  },
+  "weihnachteninderpassageliebebrauchtkeineferien": {
+   "id": null,
+   "title": "Weihnachten in der Passage: LIEBE BRAUCHT KEINE FERIEN",
+   "checked": "2026-11-28",
+   "attempts": 1,
+   "seen": "2026-11-28"
+  },
+  "weihnachtsfestfurteddyein": {
+   "id": "tt21054736",
+   "title": "Weihnachtsfest für Teddy, Ein",
+   "seen": "2026-11-28",
+   "rating": 6.1,
+   "votes": 737
   },
   "wenndiegondelntrauertragen": {
    "id": "tt0069995",
