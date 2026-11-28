@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:39:43.617Z",
+  "generatedAt": "2026-11-28T18:00:51.123Z",
   "days": ["2026-11-28","2026-11-29","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":126},
@@ -11,7 +11,7 @@
     {"id":"kinobar","name":"Kinobar Prager Frühling","address":"Bernhard-Göring-Str. 152, 04277 Leipzig","location":[51.311,12.3763],"website":"https://www.kinobar-leipzig.de/","source":"cinetixx.de","status":"ok","shows":24},
     {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":11},
     {"id":"schaubuehne","name":"Schaubühne Lindenfels","address":"Karl-Heine-Str. 50, 04229 Leipzig","location":[51.3318,12.3346],"website":"https://www.schaubuehne.com/","source":"cinetixx.de","status":"ok","shows":25},
-    {"id":"cineding","name":"Cineding","address":"Karl-Heine-Str. 83, 04229 Leipzig","location":[51.3309,12.3322],"website":"https://www.cineding-leipzig.de/","source":"cineding-leipzig.de","status":"ok","shows":7}
+    {"id":"cineding","name":"Cineding","address":"Karl-Heine-Str. 83, 04229 Leipzig","location":[51.3309,12.3322],"website":"https://www.cineding-leipzig.de/","source":"cineding-leipzig.de","status":"ok","shows":6}
   ],
   "films": {
     "amarbletravelogue": {"title":"A Marble Travelogue","imdb":{"id":"tt15734278","rating":7.4,"votes":63}},
@@ -155,7 +155,6 @@
     {"cinema":"regina","film":"tunundlassen","date":"2026-11-28","time":"18:30","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1113437%26apos%3B"},
     {"cinema":"kinobar","film":"labolanegra","date":"2026-11-28","time":"18:30","version":"OmU","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1627481494&showId=3709414532&bgswitch=false&resize=false"},
     {"cinema":"cinestar","film":"tributevonpanemsunriseonthereaping","date":"2026-11-28","time":"19:00","extras":["IMAX"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=185707"},
-    {"cinema":"cineding","film":"vaterland","date":"2026-11-28","time":"19:00","url":"https://www.cineding-leipzig.de/veranstaltungen/vaterland-2/"},
     {"cinema":"luru","film":"schoneseelen","date":"2026-11-28","time":"19:15","screen":"Luru Kino","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=2348716262&showId=3722187549&bgswitch=false&resize=false"},
     {"cinema":"schaubuehne","film":"glaube","date":"2026-11-28","time":"19:15","version":"OmU","screen":"Grüner Salon","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1898834974&showId=3731524270&bgswitch=false&resize=false"},
     {"cinema":"cinestar","film":"meinefrauunsereschwiegertochterundich","date":"2026-11-28","time":"19:20","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=185696"},
