@@ -64,6 +64,7 @@ jobs:
         run: node src/sites.js
 
       - name: Änderungen committen
+        id: commit
         run: |
           git add public/data/program.json hamburg/public
           if [ -f scraper/data/imdb.json ]; then git add scraper/data/imdb.json; fi
@@ -76,6 +77,17 @@ jobs:
           git commit -m "Kinoprogramm aktualisiert ($(TZ=Europe/Berlin date '+%d.%m.%Y %H:%M'))"
           git pull --rebase
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # Mail an alle, die auf einen Film warten, der jetzt im Programm steht (api/alerts/notify).
+      # Erst warten, bis Vercel das neue Programm ausliefert. Darf den Lauf nicht rot machen.
+      - name: Benachrichtigungen verschicken
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          if [ "${{ steps.commit.outputs.pushed }}" = "true" ]; then sleep 90; fi
+          curl -sS -m 60 -X POST https://kinoprogramm-leipzig.vercel.app/api/alerts/notify
+          echo
 
       # Läuft erst nach dem Commit: Die Seiten werden trotzdem aktualisiert (ausgefallene Kinos behalten
       # ihre letzten Daten), aber der Lauf wird rot markiert und GitHub schickt eine Mail – erst wenn
@@ -85,5 +97,5 @@ jobs:
           steps.leipzig.outcome == 'failure' || steps.hamburg.outcome == 'failure' ||
           steps.leipzig.outputs.alert == 'true' || steps.hamburg.outputs.alert == 'true'
         run: |
-          echo "::error::Leipzig: ${{ steps.leipzig.outcome }}, ${{ steps.leipzig.outputs.problems || '?' }} Kino(s) mit Problemen – Hamburg: ${{ steps.hamburg.outcome }}, ${{ steps.hamburg.outputs.problems || '?' }} Kino(s) mit Problemen. Details in der Zusammenfassung dieses Laufs."
+          echo "::error::Leipzig: ${{ steps.leipzig.outcome }}, ${{ steps.hamburg.outcome }} – Leipzig: ${{ steps.leipzig.outputs.problems || '?' }}, Hamburg: ${{ steps.hamburg.outputs.problems || '?' }} Kino(s) mit Problemen. Details in der Zusammenfassung dieses Laufs."
           exit 1
