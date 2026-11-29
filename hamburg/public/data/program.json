@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:01:05.745Z",
+  "generatedAt": "2026-11-29T02:02:47.531Z",
   "days": ["2026-11-29","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":16},
@@ -58,7 +58,7 @@
     "auchlebenisteinekunstderfallmaxemden": {"title":"Auch Leben ist eine Kunst - Der Fall Max Emden","duration":90},
     "aufdersuchenachderweihnachtswerkstatt": {"title":"Auf der Suche nach der Weihnachtswerkstatt","duration":75,"original":"Julenissens verksted","year":2026,"imdb":{"id":"tt41475646","rating":6.7,"votes":45}},
     "barriotriste": {"title":"Barrio Triste","duration":89,"year":2025,"imdb":{"id":"tt37660515","rating":5.9,"votes":350}},
-    "bearcave": {"title":"Bearcave","duration":121,"original":"ARKOUDOTRYPA","imdb":{"id":"tt33400312","rating":6.1,"votes":647}},
+    "bearcave": {"title":"Bearcave","duration":121,"original":"¿¿¿¿¿¿¿¿¿¿¿¿","imdb":{"id":"tt33400312","rating":6.1,"votes":647}},
     "bestofcinemaliebebrauchtkeineferien": {"title":"Best Of Cinema: Liebe braucht keine Ferien","duration":138,"original":"The Holiday","year":2006,"imdb":{"id":"tt0457939","rating":7,"votes":373887}},
     "bewareboiuna": {"title":"Beware Boiuna","duration":104,"imdb":{"id":"tt10377864","rating":5.6,"votes":4052}},
     "bibiblocksbergdietotalverhextezeitreise": {"title":"Bibi Blocksberg - Die total verhexte Zeitreise","duration":90,"imdb":{"id":"tt42205677","rating":6,"votes":58}},
