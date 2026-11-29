@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-11-29T00:00:52.416Z",
+ "ratingsUpdated": "2026-11-29T20:01:01.926Z",
  "films": {
   "100jahrebauhausdessauuncreditedfilmendebauhauslerinnen": {
    "id": null,
@@ -27,7 +27,7 @@
    "title": "20 Jahre Liebe braucht keine Ferien",
    "seen": "2026-11-29",
    "rating": 7,
-   "votes": 373887
+   "votes": 373974
   },
   "25jahrederherrderringeextendedtriple": {
    "id": null,
@@ -48,8 +48,8 @@
    "title": "2m² - Wo ist dein Platz für die Ewigkeit",
    "year": 2026,
    "seen": "2026-11-20",
-   "rating": 6.8,
-   "votes": 102
+   "rating": 6.7,
+   "votes": 105
   },
   "70wochenantarktisuberwinterungimewigeneis": {
    "id": null,
@@ -84,7 +84,7 @@
    "year": 2025,
    "seen": "2026-11-24",
    "rating": 7.5,
-   "votes": 1681
+   "votes": 1682
   },
   "achidijohnundyayajabbikurzfilme": {
    "id": null,
@@ -110,7 +110,7 @@
    "title": "Addams Family",
    "seen": "2026-11-01",
    "rating": 7,
-   "votes": 205619
+   "votes": 205634
   },
   "afterlives": {
    "id": "tt38119342",
@@ -124,14 +124,14 @@
    "title": "Aguirre der Zorn Gottes",
    "seen": "2026-10-13",
    "rating": 7.7,
-   "votes": 69716
+   "votes": 69722
   },
   "akira": {
    "id": "tt0094625",
    "title": "Akira",
    "seen": "2026-10-25",
    "rating": 8,
-   "votes": 234479
+   "votes": 234499
   },
   "aktevuskovicdopingskandalzweifel": {
    "id": null,
@@ -181,14 +181,14 @@
    "title": "Alles steht Kopf 2",
    "seen": "2026-10-16",
    "rating": 7.5,
-   "votes": 264291
+   "votes": 264341
   },
   "alleuregesichterjeverraitoujoursvosvisagesmiteinfuhrung": {
    "id": "tt24070754",
    "title": "ALL EURE GESICHTER - JE VERRAI TOUJOURS VOS VISAGES Mit Einführung",
    "seen": "2026-11-02",
    "rating": 7.5,
-   "votes": 5682
+   "votes": 5684
   },
   "allmysisters": {
    "id": "tt38693208",
@@ -202,7 +202,7 @@
    "title": "All You Need Is Kill",
    "seen": "2026-10-21",
    "rating": 6.5,
-   "votes": 1848
+   "votes": 1850
   },
   "almamula": {
    "id": "tt11488252",
@@ -259,7 +259,7 @@
    "title": "Always Lalisa",
    "seen": "2026-10-17",
    "rating": 7.7,
-   "votes": 545
+   "votes": 547
   },
   "amadeo": {
    "id": "tt11143850",
@@ -273,7 +273,7 @@
    "title": "Amadeus",
    "seen": "2026-11-08",
    "rating": 8.4,
-   "votes": 476412
+   "votes": 476459
   },
   "amadouetmariamtheblindcouplefrommali": {
    "id": "tt37751200",
@@ -316,7 +316,7 @@
    "title": "Die andere Seite",
    "seen": "2026-11-18",
    "rating": 6.6,
-   "votes": 73
+   "votes": 74
   },
   "andrerieusweihnachtskonzert2026letitsnow": {
    "id": null,
@@ -342,14 +342,14 @@
    "title": "A Quiet House",
    "seen": "2026-11-03",
    "rating": 7.2,
-   "votes": 332549
+   "votes": 332591
   },
   "arco": {
    "id": "tt14883538",
    "title": "Arco",
    "seen": "2026-10-17",
    "rating": 7.2,
-   "votes": 9898
+   "votes": 9906
   },
   "arcoeinefantastischereise": {
    "id": "tt14883538",
@@ -357,14 +357,14 @@
    "year": 2025,
    "seen": "2026-11-17",
    "rating": 7.2,
-   "votes": 9898
+   "votes": 9906
   },
   "arcoeinefantastischereisedurchdiezeiten": {
    "id": "tt14883538",
    "title": "Arco - Eine Fantastische Reise durch die Zeiten",
    "seen": "2026-10-13",
    "rating": 7.2,
-   "votes": 9898
+   "votes": 9906
   },
   "arnieundbarneyrettendaswasser": {
    "id": "tt38582706",
@@ -379,7 +379,7 @@
    "year": 2011,
    "seen": "2026-11-29",
    "rating": 7.1,
-   "votes": 74682
+   "votes": 74708
   },
   "ascheunddiamant": {
    "id": null,
@@ -393,7 +393,7 @@
    "title": "Ask Tesadüfleri Sever 3",
    "seen": "2026-11-29",
    "rating": 6.7,
-   "votes": 94
+   "votes": 106
   },
   "asterixasterixunddaskonigreichnubien": {
    "id": null,
@@ -414,8 +414,8 @@
    "title": "Asterix und das Königreich Nubien",
    "year": 2026,
    "seen": "2026-11-29",
-   "rating": 6.3,
-   "votes": 20
+   "rating": 6.7,
+   "votes": 24
   },
   "asterixunddaskonigreichnubienx": {
    "id": null,
@@ -429,7 +429,7 @@
    "title": "A Talent for Murder",
    "seen": "2026-11-08",
    "rating": 6.3,
-   "votes": 2852
+   "votes": 2979
   },
   "atentat": {
    "id": "tt0174476",
@@ -450,7 +450,7 @@
    "title": "Auch Henker Sterben!",
    "seen": "2026-11-22",
    "rating": 7.4,
-   "votes": 7541
+   "votes": 7542
   },
   "auchlebenisteinekunstderfallmaxemden": {
    "id": "tt9294980",
@@ -472,7 +472,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 6.7,
-   "votes": 45
+   "votes": 47
   },
   "aufstandderjugend": {
    "id": null,
@@ -500,21 +500,21 @@
    "title": "AUSVERKAUFT – 13. MAGAZIN Kultfilmnacht: The Rocky Horror Picture Show",
    "seen": "2026-10-31",
    "rating": 4.2,
-   "votes": 8322
+   "votes": 8323
   },
   "backrooms": {
    "id": "tt26657236",
    "title": "Backrooms",
    "seen": "2026-10-30",
    "rating": 6.7,
-   "votes": 257059
+   "votes": 257503
   },
   "badapples": {
    "id": "tt29714073",
    "title": "Bad Apples",
    "seen": "2026-11-01",
    "rating": 6.7,
-   "votes": 9482
+   "votes": 9582
   },
   "badlikebrooklyndancehall": {
    "id": "tt27537710",
@@ -535,28 +535,28 @@
    "title": "Barbara Forever",
    "seen": "2026-10-26",
    "rating": 7.4,
-   "votes": 129
+   "votes": 130
   },
   "barbarian": {
    "id": "tt15791034",
    "title": "Barbarian",
    "seen": "2026-10-26",
    "rating": 7,
-   "votes": 282467
+   "votes": 282541
   },
   "barriotriste": {
    "id": "tt37660515",
    "title": "Barrio Triste",
    "seen": "2026-11-29",
    "rating": 5.9,
-   "votes": 350
+   "votes": 351
   },
   "bartonfink": {
    "id": "tt0101410",
    "title": "Barton Fink",
    "seen": "2026-11-27",
    "rating": 7.6,
-   "votes": 137112
+   "votes": 137122
   },
   "bearcave": {
    "id": "tt33400312",
@@ -564,7 +564,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 6.1,
-   "votes": 647
+   "votes": 648
   },
   "beautyofballroom": {
    "id": "tt27827068",
@@ -585,7 +585,7 @@
    "title": "BenImana",
    "seen": "2026-11-07",
    "rating": 7.4,
-   "votes": 190
+   "votes": 192
   },
   "bergmannsklavierbandoneon": {
    "id": null,
@@ -600,14 +600,14 @@
    "year": 2006,
    "seen": "2026-11-29",
    "rating": 7,
-   "votes": 373887
+   "votes": 373974
   },
   "bestofcinemarocky": {
    "id": "tt0075148",
    "title": "Best Of Cinema: Rocky",
    "seen": "2026-11-03",
    "rating": 8.1,
-   "votes": 709956
+   "votes": 710142
   },
   "bettermakersfilmfestival": {
    "id": null,
@@ -628,7 +628,7 @@
    "title": "Beware Boiúna",
    "seen": "2026-11-29",
    "rating": 5.6,
-   "votes": 4052
+   "votes": 4102
   },
   "beyondtheordinary": {
    "id": null,
@@ -687,14 +687,14 @@
    "title": "Bill & Teds Verrückte Reise durch die Zeit",
    "seen": "2026-10-22",
    "rating": 6.9,
-   "votes": 151638
+   "votes": 151648
   },
   "billyelliotiwilldance": {
    "id": "tt0249462",
    "title": "Billy Elliot - I Will Dance",
    "seen": "2026-10-28",
    "rating": 7.7,
-   "votes": 154761
+   "votes": 154771
   },
   "bingenightimmagazinalf": {
    "id": "tt0088680",
@@ -702,7 +702,7 @@
    "year": 1986,
    "seen": "2026-11-20",
    "rating": 7.6,
-   "votes": 102488
+   "votes": 102516
   },
   "bingosneakpreview": {
    "id": null,
@@ -730,14 +730,14 @@
    "year": 2026,
    "seen": "2026-11-08",
    "rating": 6.3,
-   "votes": 6222
+   "votes": 6258
   },
   "blackdynamite": {
    "id": "tt1190536",
    "title": "Black Dynamite",
    "seen": "2026-10-23",
    "rating": 7.4,
-   "votes": 55063
+   "votes": 55065
   },
   "blackpeopledontgetdepressed": {
    "id": null,
@@ -751,14 +751,14 @@
    "title": "Blade Runner 2049",
    "seen": "2026-10-27",
    "rating": 8,
-   "votes": 778363
+   "votes": 778548
   },
   "bladerunnerfinalcut": {
    "id": "tt0083658",
    "title": "Blade Runner - Final Cut",
    "seen": "2026-10-24",
    "rating": 8.1,
-   "votes": 898642
+   "votes": 898823
   },
   "blame": {
    "id": "tt36399781",
@@ -796,7 +796,7 @@
    "year": 2017,
    "seen": "2026-11-29",
    "rating": 7.5,
-   "votes": 115935
+   "votes": 115947
   },
   "bloodytennis": {
    "id": "tt34735922",
@@ -804,7 +804,7 @@
    "year": 2026,
    "seen": "2026-11-14",
    "rating": 4.7,
-   "votes": 680
+   "votes": 682
   },
   "blossomtime": {
    "id": "tt0024900",
@@ -818,28 +818,28 @@
    "title": "Blutgericht in Texas",
    "seen": "2026-11-01",
    "rating": 7.4,
-   "votes": 220130
+   "votes": 220164
   },
   "blutgrafin": {
    "id": "tt28151657",
    "title": "Die Blutgräfin",
    "seen": "2026-11-29",
    "rating": 5.4,
-   "votes": 359
+   "votes": 362
   },
   "bobtrevinolikesit": {
    "id": "tt28613536",
    "title": "Bob Trevino Likes It",
    "seen": "2026-11-03",
    "rating": 7.4,
-   "votes": 8903
+   "votes": 8911
   },
   "bodyguard": {
    "id": "tt0103855",
    "title": "Bodyguard",
    "seen": "2026-11-03",
    "rating": 6.4,
-   "votes": 161416
+   "votes": 161433
   },
   "bohemianrhapsody": {
    "id": "tt1727824",
@@ -847,7 +847,7 @@
    "year": 2018,
    "seen": "2026-11-22",
    "rating": 7.9,
-   "votes": 658287
+   "votes": 658330
   },
   "boiunalegendedesamazonas": {
    "id": null,
@@ -861,14 +861,14 @@
    "title": "Bo und der Weihnachtsstern",
    "seen": "2026-11-29",
    "rating": 6.3,
-   "votes": 11101
+   "votes": 11106
   },
   "breakingaway": {
    "id": "tt0078902",
    "title": "Breaking Away",
    "seen": "2026-11-10",
    "rating": 7.7,
-   "votes": 28059
+   "votes": 28060
   },
   "briefeausderwilczalistyzwilczej": {
    "id": "tt35451785",
@@ -890,7 +890,7 @@
    "title": "BRUNO - Der junge Kreisky",
    "seen": "2026-11-18",
    "rating": 6.7,
-   "votes": 92
+   "votes": 93
   },
   "brute1986": {
    "id": "tt35716526",
@@ -953,14 +953,14 @@
    "title": "Die Büchse der Pandora",
    "seen": "2026-11-29",
    "rating": 7.7,
-   "votes": 13164
+   "votes": 13169
   },
   "butterflyruckkehrnachgrancanaria": {
    "id": "tt37496603",
    "title": "Butterfly - Rückkehr nach Gran Canaria",
    "seen": "2026-11-22",
    "rating": 5.9,
-   "votes": 178
+   "votes": 179
   },
   "buttholesurferstheholetruthandnothingbutt": {
    "id": "tt16304140",
@@ -974,7 +974,7 @@
    "title": "By Any Means",
    "seen": "2026-11-29",
    "rating": 6.5,
-   "votes": 10153
+   "votes": 10229
   },
   "cakallarladans8sututgartcikarmasi": {
    "id": null,
@@ -995,7 +995,7 @@
    "title": "Call me by your Name",
    "seen": "2026-10-14",
    "rating": 7.8,
-   "votes": 367195
+   "votes": 367225
   },
   "callmequeen": {
    "id": "tt10499972",
@@ -1008,8 +1008,8 @@
    "id": "tt37970935",
    "title": "Camouflage",
    "seen": "2026-10-26",
-   "rating": 7.2,
-   "votes": 46
+   "rating": 7.1,
+   "votes": 48
   },
   "carmenbizetroyalballetundopera202627live": {
    "id": null,
@@ -1043,7 +1043,7 @@
    "title": "Charade",
    "seen": "2026-10-25",
    "rating": 7.8,
-   "votes": 95430
+   "votes": 95446
   },
   "chasinghopederandereblick": {
    "id": null,
@@ -1078,7 +1078,7 @@
    "title": "Chéri, ich komme! - Die Erfindung der Lust",
    "seen": "2026-10-22",
    "rating": 5.8,
-   "votes": 567
+   "votes": 569
   },
   "cheriichkommedieerfindungderlustseniorenkino": {
    "id": null,
@@ -1092,14 +1092,14 @@
    "title": "Chihiros Reise ins Zauberland",
    "seen": "2026-11-27",
    "rating": 8.6,
-   "votes": 995078
+   "votes": 995199
   },
   "chopineinesonateinparis": {
    "id": "tt33305572",
    "title": "Chopin - Eine Sonate in Paris",
    "seen": "2026-11-29",
    "rating": 6.4,
-   "votes": 1109
+   "votes": 1110
   },
   "chopineinesonateinparisimpolnischenfranzoriginalmitdeutschenuntertiteln": {
    "id": null,
@@ -1113,7 +1113,7 @@
    "title": "Christine 1984",
    "seen": "2026-10-31",
    "rating": 6.8,
-   "votes": 105298
+   "votes": 105306
   },
   "christmassneakpreview": {
    "id": null,
@@ -1126,7 +1126,7 @@
    "title": "Die Chroniken von Narnia...",
    "seen": "2026-11-29",
    "rating": 6.9,
-   "votes": 465549
+   "votes": 465610
   },
   "chuzalongo": {
    "id": "tt27730778",
@@ -1141,7 +1141,7 @@
    "year": 2001,
    "seen": "2026-11-20",
    "rating": 8.9,
-   "votes": 2255346
+   "votes": 2255578
   },
   "cinelutt": {
    "id": null,
@@ -1177,7 +1177,7 @@
    "year": 2026,
    "seen": "2026-11-20",
    "rating": 9.2,
-   "votes": 428
+   "votes": 437
   },
   "cinesneakdieuberraschungspreview": {
    "id": null,
@@ -1197,35 +1197,35 @@
    "year": 2017,
    "seen": "2026-11-06",
    "rating": 5.4,
-   "votes": 106578
+   "votes": 106589
   },
   "clayface": {
    "id": "tt34890576",
    "title": "Clayface",
    "seen": "2026-11-29",
    "rating": 7.5,
-   "votes": 56455
+   "votes": 56677
   },
   "climax": {
    "id": "tt8359848",
    "title": "Climax",
    "seen": "2026-10-26",
    "rating": 6.9,
-   "votes": 92164
+   "votes": 92174
   },
   "close": {
    "id": "tt9660502",
    "title": "Close",
    "seen": "2026-11-24",
    "rating": 7.8,
-   "votes": 49927
+   "votes": 49934
   },
   "clubdertotendichter": {
    "id": "tt0097165",
    "title": "Der Club der toten Dichter",
    "seen": "2026-10-15",
    "rating": 8.1,
-   "votes": 677819
+   "votes": 677910
   },
   "cocofarm": {
    "id": "tt18484276",
@@ -1247,7 +1247,7 @@
    "title": "Coco - Lebendiger als das Leben!",
    "seen": "2026-10-31",
    "rating": 8.4,
-   "votes": 736724
+   "votes": 736822
   },
   "comediefrancaise": {
    "id": "tt37846373",
@@ -1255,7 +1255,7 @@
    "year": 2026,
    "seen": "2026-11-24",
    "rating": 6.8,
-   "votes": 1124
+   "votes": 1132
   },
   "cometimuovisbagliimmerverkehrt": {
    "id": "tt34730492",
@@ -1270,7 +1270,7 @@
    "year": 2026,
    "seen": "2026-11-23",
    "rating": 6.8,
-   "votes": 148
+   "votes": 151
   },
   "corpusdelicti": {
    "id": "tt37804242",
@@ -1306,7 +1306,7 @@
    "title": "Coward",
    "seen": "2026-11-21",
    "rating": 7.4,
-   "votes": 1883
+   "votes": 1913
   },
   "cowboy": {
    "id": "tt37539106",
@@ -1320,14 +1320,14 @@
    "title": "Coyote vs. Acme",
    "seen": "2026-11-22",
    "rating": 7.3,
-   "votes": 54010
+   "votes": 54193
   },
   "crazyoldlady": {
    "id": "tt31613162",
    "title": "Crazy old Lady",
    "seen": "2026-11-08",
    "rating": 5.5,
-   "votes": 1359
+   "votes": 1361
   },
   "dancingqueen": {
    "id": "tt20424066",
@@ -1349,7 +1349,7 @@
    "year": 2026,
    "seen": "2026-11-14",
    "rating": 6.2,
-   "votes": 186
+   "votes": 187
   },
   "daumenkinomitvolkergerling": {
    "id": null,
@@ -1363,14 +1363,14 @@
    "title": "De Gaulle - Zeit des Widerstands",
    "seen": "2026-11-21",
    "rating": 7.5,
-   "votes": 5600
+   "votes": 5635
   },
   "delacomediefrancaise": {
    "id": "tt37846373",
    "title": "De La Comédie Française",
    "seen": "2026-11-22",
    "rating": 6.8,
-   "votes": 1124
+   "votes": 1132
   },
   "deluttenschietbuddelmeinefreundinconniabenteuermitkranichklaus": {
    "id": null,
@@ -1390,8 +1390,8 @@
    "id": "tt38970702",
    "title": "Demain je Tombe Amoureux",
    "seen": "2026-11-24",
-   "rating": 6.4,
-   "votes": 28
+   "rating": 6.5,
+   "votes": 34
   },
   "denkdidochwatannersuttheaterveranstaltung": {
    "id": null,
@@ -1425,7 +1425,7 @@
    "title": "The Devils",
    "seen": "2026-11-08",
    "rating": 7.8,
-   "votes": 27430
+   "votes": 27471
   },
   "dfdunepartiundiivision": {
    "id": "tt15239678",
@@ -1433,7 +1433,7 @@
    "year": 2023,
    "seen": "2026-11-29",
    "rating": 8.4,
-   "votes": 809599
+   "votes": 809864
   },
   "dfduneteil1und2vision": {
    "id": "tt15239678",
@@ -1441,7 +1441,7 @@
    "year": 2023,
    "seen": "2026-11-29",
    "rating": 8.4,
-   "votes": 809599
+   "votes": 809864
   },
   "diamanti": {
    "id": "tt32810496",
@@ -1462,14 +1462,14 @@
    "title": "Digger",
    "seen": "2026-11-29",
    "rating": 7.5,
-   "votes": 49015
+   "votes": 49073
   },
   "dingauseineranderenwelt": {
    "id": "tt0084787",
    "title": "Das Ding aus einer anderen Welt",
    "seen": "2026-10-30",
    "rating": 8.2,
-   "votes": 543818
+   "votes": 543891
   },
   "dingmitdenfedern": {
    "id": "tt27773954",
@@ -1519,14 +1519,14 @@
    "title": "Dolly",
    "seen": "2026-11-03",
    "rating": 4.9,
-   "votes": 5468
+   "votes": 5478
   },
   "doncamilloundpeppone": {
    "id": "tt0043918",
    "title": "Don Camillo und Peppone",
    "seen": "2026-10-24",
    "rating": 7.6,
-   "votes": 5338
+   "votes": 5339
   },
   "doncamilloundpepponefilmnacht": {
    "id": null,
@@ -1541,7 +1541,7 @@
    "year": 2026,
    "seen": "2026-11-27",
    "rating": 8.2,
-   "votes": 12852
+   "votes": 13685
   },
   "doublefeaturesduneundduneparttwo": {
    "id": "tt15239678",
@@ -1549,7 +1549,7 @@
    "year": 2023,
    "seen": "2026-11-29",
    "rating": 8.4,
-   "votes": 809599
+   "votes": 809864
   },
   "dovzhenkoderersteblick": {
    "id": null,
@@ -1570,14 +1570,14 @@
    "title": "Down and Out in Paris",
    "seen": "2026-11-29",
    "rating": 6.7,
-   "votes": 824
+   "votes": 825
   },
   "doyouloveme": {
    "id": "tt12484760",
    "title": "Do You Love Me",
    "seen": "2026-11-01",
-   "rating": 7.4,
-   "votes": 215
+   "rating": 7.3,
+   "votes": 216
   },
   "drainedbydreams": {
    "id": null,
@@ -1599,7 +1599,7 @@
    "title": "Drei Haselnüsse für Aschenbrödel",
    "seen": "2026-11-29",
    "rating": 7.6,
-   "votes": 13870
+   "votes": 13871
   },
   "dreikameradinnen": {
    "id": "tt43548654",
@@ -1620,42 +1620,42 @@
    "title": "Drei Männer im Schnee",
    "seen": "2026-11-01",
    "rating": 7.5,
-   "votes": 1165
+   "votes": 1166
   },
   "drishyam3theconclusion": {
    "id": "tt14113634",
    "title": "Drishyam 3 - The Conclusion",
    "seen": "2026-10-17",
    "rating": 6.5,
-   "votes": 6508
+   "votes": 6530
   },
   "drishyamtheconclusion": {
    "id": "tt27050858",
    "title": "Drishyam: The Conclusion",
    "seen": "2026-10-17",
    "rating": 7.6,
-   "votes": 8787
+   "votes": 9484
   },
   "drive": {
    "id": "tt0780504",
    "title": "Drive",
    "seen": "2026-11-07",
    "rating": 7.8,
-   "votes": 779557
+   "votes": 779620
   },
   "dryleaf": {
    "id": "tt37537636",
    "title": "Dry Leaf",
    "seen": "2026-11-23",
    "rating": 6.6,
-   "votes": 419
+   "votes": 420
   },
   "dune": {
    "id": "tt1160419",
    "title": "Dune",
    "seen": "2026-11-29",
    "rating": 8,
-   "votes": 1105998
+   "votes": 1106290
   },
   "dune1und2de": {
    "id": "tt0087182",
@@ -1663,7 +1663,7 @@
    "year": 2000,
    "seen": "2026-11-29",
    "rating": 6.2,
-   "votes": 195216
+   "votes": 195232
   },
   "dune1und2englisch": {
    "id": null,
@@ -1684,7 +1684,7 @@
    "title": "Dune: Part Two",
    "seen": "2026-11-29",
    "rating": 8.4,
-   "votes": 809599
+   "votes": 809864
   },
   "duneparttwoimax": {
    "id": null,
@@ -1705,14 +1705,14 @@
    "title": "Du & ich und alle reden mit",
    "seen": "2026-11-04",
    "rating": 6.9,
-   "votes": 6209
+   "votes": 6211
   },
   "dziendzieckaksiedzajanakaczkowskiego": {
    "id": "tt45921180",
    "title": "Dzien dziecka ksiedza Jana Kaczkowskiego",
    "seen": "2026-11-15",
    "rating": 6.8,
-   "votes": 24
+   "votes": 25
   },
   "ebenezer": {
    "id": "tt0133727",
@@ -1726,7 +1726,7 @@
    "title": "Ebenezer: A Christmas Carol",
    "seen": "2026-11-18",
    "rating": 7.2,
-   "votes": 15995
+   "votes": 16636
   },
   "ebenezereineweihnachtsge": {
    "id": "tt38773219",
@@ -1734,7 +1734,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 7.2,
-   "votes": 15995
+   "votes": 16636
   },
   "ebenezereineweihnachtsgeschichte": {
    "id": "tt38773219",
@@ -1742,14 +1742,14 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 7.2,
-   "votes": 15995
+   "votes": 16636
   },
   "ebenezereineweihnachtsgeschichteenglisch": {
    "id": "tt38773219",
    "title": "EBENEZER - EINE WEIHNACHTSGESCHICHTE - englisch",
    "seen": "2026-11-29",
    "rating": 7.2,
-   "votes": 15995
+   "votes": 16636
   },
   "edmundundluziewinterabenteuer": {
    "id": "tt6509214",
@@ -1764,7 +1764,7 @@
    "year": 1990,
    "seen": "2026-11-29",
    "rating": 7.8,
-   "votes": 574824
+   "votes": 574871
   },
   "eichemeinzuhause": {
    "id": "tt10368758",
@@ -1806,7 +1806,7 @@
    "title": "Eine letzte Runde",
    "seen": "2026-11-29",
    "rating": 7.1,
-   "votes": 3808
+   "votes": 3812
   },
   "einenachtaufkarlstein": {
    "id": null,
@@ -1849,7 +1849,7 @@
    "title": "Ein Nobody gegen Putin",
    "seen": "2026-11-29",
    "rating": 7.3,
-   "votes": 13864
+   "votes": 13872
   },
   "einortdenichverlassenmusste": {
    "id": null,
@@ -1863,21 +1863,21 @@
    "title": "Ein seltsames Paar",
    "seen": "2026-11-29",
    "rating": 7.6,
-   "votes": 40644
+   "votes": 40650
   },
   "eintalentfursmorden": {
    "id": "tt14129116",
    "title": "Ein Talent Fürs Morden",
    "seen": "2026-11-29",
    "rating": 6.3,
-   "votes": 2852
+   "votes": 2979
   },
   "einticketfurzwei": {
    "id": "tt0093748",
    "title": "Ein Ticket für zwei",
    "seen": "2026-11-26",
    "rating": 7.6,
-   "votes": 184492
+   "votes": 184670
   },
   "eisernerosefriedhofdertotenseelen": {
    "id": null,
@@ -1891,7 +1891,7 @@
    "title": "Eiserne Wildnis - Heart of the Beast",
    "seen": "2026-11-29",
    "rating": 7.1,
-   "votes": 68894
+   "votes": 69782
   },
   "ekotopya": {
    "id": null,
@@ -1905,7 +1905,7 @@
    "title": "Elio",
    "seen": "2026-10-20",
    "rating": 6.6,
-   "votes": 49645
+   "votes": 49664
   },
   "eliseunddasvergesseneweihnachtsfest": {
    "id": "tt9316574",
@@ -1933,7 +1933,7 @@
    "title": "Emil und die Detektive",
    "seen": "2026-11-29",
    "rating": 7.2,
-   "votes": 93
+   "votes": 94
   },
   "empathierebellioneineliveshowvonmarkusmauthe": {
    "id": null,
@@ -1967,14 +1967,14 @@
    "title": "Enough Is Enough",
    "seen": "2026-11-22",
    "rating": 6.7,
-   "votes": 26
+   "votes": 27
   },
   "enzo": {
    "id": "tt32646557",
    "title": "Enzo",
    "seen": "2026-11-24",
    "rating": 6.6,
-   "votes": 1998
+   "votes": 2000
   },
   "ericwredeundfeevogeljedermenschkanntrauern": {
    "id": null,
@@ -2016,14 +2016,14 @@
    "title": "Everytime",
    "seen": "2026-11-11",
    "rating": 7.2,
-   "votes": 1086
+   "votes": 1098
   },
   "evildeadburn": {
    "id": "tt31170389",
    "title": "Evil Dead Burn",
    "seen": "2026-10-28",
    "rating": 6.2,
-   "votes": 67964
+   "votes": 68138
   },
   "eyesofghana": {
    "id": "tt37815334",
@@ -2037,7 +2037,7 @@
    "title": "Eyes Wide Shut",
    "seen": "2026-11-14",
    "rating": 7.5,
-   "votes": 446355
+   "votes": 446452
   },
   "ezo1dasbloodpanzerprojekt": {
    "id": null,
@@ -2058,21 +2058,21 @@
    "title": "Falsches Spiel mit Roger Rabbit",
    "seen": "2026-11-07",
    "rating": 7.7,
-   "votes": 236996
+   "votes": 237020
   },
   "fan": {
    "id": "tt0082361",
    "title": "Der Fan",
    "seen": "2026-11-27",
    "rating": 6.6,
-   "votes": 2407
+   "votes": 2409
   },
   "fantastischemrfox": {
    "id": "tt0432283",
    "title": "Der Fantastische Mr. Fox",
    "seen": "2026-11-02",
    "rating": 7.9,
-   "votes": 314197
+   "votes": 314252
   },
   "fantasy": {
    "id": "tt36112899",
@@ -2087,8 +2087,8 @@
    "title": "Fassaden",
    "year": 2025,
    "seen": "2026-11-29",
-   "rating": 8.8,
-   "votes": 9
+   "rating": 8.6,
+   "votes": 10
   },
   "felicite": {
    "id": "tt5980798",
@@ -2103,7 +2103,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 4.8,
-   "votes": 32
+   "votes": 33
   },
   "finalgirlsberlinbestof2026kurzfilmprogramm": {
    "id": null,
@@ -2123,29 +2123,29 @@
    "title": "Fjord",
    "year": 2026,
    "seen": "2026-11-22",
-   "rating": 7.6,
-   "votes": 9604
+   "rating": 7.5,
+   "votes": 9990
   },
   "fjordkeineangabe": {
    "id": "tt35410859",
    "title": "FJORD, keine Angabe",
    "seen": "2026-11-22",
-   "rating": 7.6,
-   "votes": 9604
+   "rating": 7.5,
+   "votes": 9990
   },
   "flashgordon": {
    "id": "tt0080745",
    "title": "Flash Gordon",
    "seen": "2026-11-01",
    "rating": 6.5,
-   "votes": 67464
+   "votes": 67469
   },
   "fliegendeklassenzimmer": {
    "id": "tt26342655",
    "title": "Das fliegende Klassenzimmer",
    "seen": "2026-11-28",
    "rating": 5.4,
-   "votes": 281
+   "votes": 282
   },
   "flimmerkiste20": {
    "id": null,
@@ -2166,7 +2166,7 @@
    "title": "Forgotten Island",
    "seen": "2026-11-18",
    "rating": 7.4,
-   "votes": 12916
+   "votes": 12992
   },
   "fraueninberlin": {
    "id": null,
@@ -2180,7 +2180,7 @@
    "title": "Frau Winkler verlässt das Haus",
    "seen": "2026-11-29",
    "rating": 6.8,
-   "votes": 76
+   "votes": 77
   },
   "frauwinklerverlasstdashaussofi": {
    "id": null,
@@ -2201,7 +2201,7 @@
    "title": "Free at Heart",
    "seen": "2026-11-04",
    "rating": 7.1,
-   "votes": 326
+   "votes": 328
   },
   "freeridefilmfestival2026": {
    "id": null,
@@ -2237,7 +2237,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 7.5,
-   "votes": 92
+   "votes": 102
   },
   "frominsideoutdiearchitekturvonpeterzumthorfskfolgt": {
    "id": "tt43704808",
@@ -2245,7 +2245,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 7.5,
-   "votes": 92
+   "votes": 102
   },
   "frostohneeisundschnee": {
    "id": null,
@@ -2345,15 +2345,15 @@
    "id": "tt36501204",
    "title": "Geister",
    "seen": "2026-11-29",
-   "rating": 7,
-   "votes": 223
+   "rating": 7.1,
+   "votes": 226
   },
   "gentlemonster": {
    "id": "tt37020296",
    "title": "Gentle Monster",
    "seen": "2026-10-24",
-   "rating": 6.6,
-   "votes": 1960
+   "rating": 6.5,
+   "votes": 2047
   },
   "georgemichaelthefaithtour": {
    "id": "tt40564737",
@@ -2361,7 +2361,7 @@
    "year": 2026,
    "seen": "2026-11-24",
    "rating": 8.5,
-   "votes": 502
+   "votes": 505
   },
   "georgemichaelthefaithtourimax": {
    "id": null,
@@ -2384,7 +2384,7 @@
    "year": 2022,
    "seen": "2026-11-24",
    "rating": 7.2,
-   "votes": 162851
+   "votes": 162874
   },
   "geschichtenauszwolfundeinemjahr": {
    "id": null,
@@ -2419,7 +2419,7 @@
    "title": "Das Geträumte Abenteuer",
    "seen": "2026-11-08",
    "rating": 6.5,
-   "votes": 414
+   "votes": 421
   },
   "gewinnerrolledeutscherkurzfilmpreis2026": {
    "id": null,
@@ -2432,14 +2432,14 @@
    "title": "Das gewisse Etwas",
    "seen": "2026-11-29",
    "rating": 6.8,
-   "votes": 241
+   "votes": 243
   },
   "ghostbustersdiegeisterjager": {
    "id": "tt0087332",
    "title": "Ghostbusters – Die Geisterjäger",
    "seen": "2026-11-29",
    "rating": 7.8,
-   "votes": 494942
+   "votes": 494968
   },
   "ghostschool": {
    "id": "tt37547768",
@@ -2455,21 +2455,21 @@
    "year": 2026,
    "seen": "2026-11-23",
    "rating": 7.6,
-   "votes": 68
+   "votes": 71
   },
   "gioiamiameinsommermitnonna": {
    "id": "tt36454256",
    "title": "Gioia Mia - Mein Sommer mit Nonna",
    "seen": "2026-11-07",
    "rating": 6.9,
-   "votes": 910
+   "votes": 911
   },
   "girl": {
    "id": "tt8254556",
    "title": "Girl",
    "seen": "2026-11-24",
    "rating": 7.1,
-   "votes": 18342
+   "votes": 18345
   },
   "girlfriends": {
    "id": "tt0077613",
@@ -2483,21 +2483,21 @@
    "title": "Glaube",
    "seen": "2026-11-29",
    "rating": 7.3,
-   "votes": 5898
+   "votes": 5902
   },
   "gleichungihreslebens": {
    "id": "tt26699529",
    "title": "Die Gleichung ihres Lebens",
    "seen": "2026-11-17",
    "rating": 6.8,
-   "votes": 3397
+   "votes": 3400
   },
   "godzillaminuszero": {
    "id": "tt34384661",
    "title": "Godzilla Minus Zero",
    "seen": "2026-11-29",
    "rating": 7.8,
-   "votes": 33577
+   "votes": 33890
   },
   "godzillaminuszeroimax": {
    "id": null,
@@ -2511,7 +2511,7 @@
    "title": "GODZILLA MINUS ZERO - japanisch",
    "seen": "2026-11-15",
    "rating": 7.8,
-   "votes": 33577
+   "votes": 33890
   },
   "gremlinskleinemonster": {
    "id": "tt0087363",
@@ -2519,7 +2519,7 @@
    "year": 1984,
    "seen": "2026-11-29",
    "rating": 7.3,
-   "votes": 280287
+   "votes": 280330
   },
   "grosseskinoderpateteili": {
    "id": null,
@@ -2541,7 +2541,7 @@
    "year": 1971,
    "seen": "2026-11-17",
    "rating": 8.2,
-   "votes": 950723
+   "votes": 950783
   },
   "grunau50gebautfurviele": {
    "id": null,
@@ -2583,7 +2583,7 @@
    "title": "Hadoota",
    "seen": "2026-11-29",
    "rating": 8,
-   "votes": 1133
+   "votes": 1189
   },
   "hadootaarabomeu": {
    "id": null,
@@ -2611,21 +2611,21 @@
    "title": "Halloween 1 - Die Nacht des Grauens",
    "seen": "2026-10-31",
    "rating": 7.7,
-   "votes": 350134
+   "votes": 350163
   },
   "halloweendienachtdesgrauens": {
    "id": "tt0077651",
    "title": "Halloween - Die Nacht des Grauens",
    "seen": "2026-10-31",
    "rating": 7.7,
-   "votes": 350134
+   "votes": 350163
   },
   "halloweendienachtdesgrauens4k": {
    "id": "tt0077651",
    "title": "Halloween - Die Nacht des Grauens (4K)",
    "seen": "2026-10-31",
    "rating": 7.7,
-   "votes": 350134
+   "votes": 350163
   },
   "hamburganimationclub": {
    "id": null,
@@ -2648,7 +2648,7 @@
    "year": 1992,
    "seen": "2026-11-06",
    "rating": 7.7,
-   "votes": 61307
+   "votes": 61310
   },
   "harryundsally": {
    "id": "tt0098635",
@@ -2656,7 +2656,7 @@
    "year": 1988,
    "seen": "2026-11-29",
    "rating": 7.7,
-   "votes": 278922
+   "votes": 278981
   },
   "hasipilenasip": {
    "id": "tt43690684",
@@ -2691,7 +2691,7 @@
    "title": "Heavenly Creatures",
    "seen": "2026-11-09",
    "rating": 7.2,
-   "votes": 70614
+   "votes": 70616
   },
   "heaviestendres": {
    "id": "tt28349825",
@@ -2712,14 +2712,14 @@
    "title": "Heimsuchung - Eine Jahrhundertgeschichte",
    "seen": "2026-11-29",
    "rating": 6.6,
-   "votes": 393
+   "votes": 398
   },
   "heldin": {
    "id": "tt32204858",
    "title": "Heldin",
    "seen": "2026-10-29",
    "rating": 7.7,
-   "votes": 12287
+   "votes": 12295
   },
   "heleneweigelrevolutionarinimrampenlicht": {
    "id": "tt38236347",
@@ -2734,14 +2734,14 @@
    "title": "Her Private hell",
    "seen": "2026-11-25",
    "rating": 4.5,
-   "votes": 5290
+   "votes": 5314
   },
   "herrderringe1": {
    "id": "tt0120737",
    "title": "Der Herr der Ringe 1",
    "seen": "2026-11-01",
    "rating": 8.9,
-   "votes": 2255346
+   "votes": 2255578
   },
   "herrderringe2": {
    "id": "tt0167261",
@@ -2749,7 +2749,7 @@
    "year": 2002,
    "seen": "2026-11-08",
    "rating": 8.8,
-   "votes": 1999412
+   "votes": 1999603
   },
   "herrderringe3": {
    "id": "tt0120737",
@@ -2757,7 +2757,7 @@
    "year": 2001,
    "seen": "2026-11-15",
    "rating": 8.9,
-   "votes": 2255346
+   "votes": 2255578
   },
   "herrderringediegefahrten": {
    "id": "tt0120737",
@@ -2765,7 +2765,7 @@
    "year": 2001,
    "seen": "2026-11-08",
    "rating": 8.9,
-   "votes": 2255346
+   "votes": 2255578
   },
   "herrderringediegefahrtenextended": {
    "id": null,
@@ -2808,7 +2808,7 @@
    "year": 2001,
    "seen": "2026-11-22",
    "rating": 8.9,
-   "votes": 2255346
+   "votes": 2255578
   },
   "herrderringedieruckkehrdeskonigsextended": {
    "id": null,
@@ -2823,7 +2823,7 @@
    "year": 2002,
    "seen": "2026-11-15",
    "rating": 8.8,
-   "votes": 1999412
+   "votes": 1999603
   },
   "herrderringediezweiturmeextended": {
    "id": null,
@@ -2844,7 +2844,7 @@
    "title": "Herr der Ringe Quiz #2: Ein Quiz, sie zu knechten by Monkey-Quiz im Savoy",
    "seen": "2026-11-02",
    "rating": 8.9,
-   "votes": 2255346
+   "votes": 2255578
   },
   "herrderringetripleextendedversion": {
    "id": null,
@@ -2915,14 +2915,14 @@
    "year": 2026,
    "seen": "2026-11-21",
    "rating": 8.2,
-   "votes": 45647
+   "votes": 45951
   },
   "hiroshimamonamour": {
    "id": "tt0052893",
    "title": "Hiroshima Mon Amour",
    "seen": "2026-11-20",
    "rating": 7.8,
-   "votes": 40183
+   "votes": 40186
   },
   "hirschfeldunbekannterbekannter": {
    "id": "tt39302964",
@@ -2936,35 +2936,35 @@
    "title": "Histoires Parallèles",
    "seen": "2026-11-21",
    "rating": 5.9,
-   "votes": 1813
+   "votes": 1828
   },
   "hockeydeutschlanddurchliebezumtitel": {
    "id": "tt0083722",
    "title": "#HockeyDeutschland. Durch Liebe zum Titel",
    "seen": "2026-11-12",
    "rating": 6.2,
-   "votes": 27308
+   "votes": 27310
   },
   "hocuspocus": {
    "id": "tt0107120",
    "title": "Hocus Pocus",
    "seen": "2026-10-28",
    "rating": 6.9,
-   "votes": 179434
+   "votes": 179447
   },
   "hokum": {
    "id": "tt35672862",
    "title": "Hokum",
    "seen": "2026-11-29",
    "rating": 6.6,
-   "votes": 81824
+   "votes": 81980
   },
   "holiday": {
    "id": "tt0457939",
    "title": "The Holiday",
    "seen": "2026-11-29",
    "rating": 7,
-   "votes": 373887
+   "votes": 373974
   },
   "holywooddust": {
    "id": "tt39567879",
@@ -2978,7 +2978,7 @@
    "title": "Hope",
    "seen": "2026-11-14",
    "rating": 6.5,
-   "votes": 37411
+   "votes": 37584
   },
   "hopeimax": {
    "id": null,
@@ -2992,7 +2992,7 @@
    "title": "Hoppers",
    "seen": "2026-10-12",
    "rating": 7.2,
-   "votes": 91777
+   "votes": 91860
   },
   "horrordoppelmitdonisbackroomsundobsession": {
    "id": null,
@@ -3038,21 +3038,21 @@
    "title": "Hotel Transsilvanien 3 - Ein Monster Urlaub",
    "seen": "2026-10-25",
    "rating": 6.3,
-   "votes": 103906
+   "votes": 103921
   },
   "hotspot": {
    "id": "tt14119302",
    "title": "Hot Spot",
    "seen": "2026-10-18",
    "rating": 3.7,
-   "votes": 1079
+   "votes": 1082
   },
   "hotspotnowhereinthefuture": {
    "id": "tt14119302",
    "title": "Hot Spot: Nowhere in the Future",
    "seen": "2026-10-21",
    "rating": 3.7,
-   "votes": 1079
+   "votes": 1082
   },
   "howtobenormal": {
    "id": "tt31807192",
@@ -3067,14 +3067,14 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 6.5,
-   "votes": 5610
+   "votes": 5700
   },
   "hungergamessunriseonthereaping": {
    "id": "tt32558705",
    "title": "The Hunger Games: Sunrise on the Reaping",
    "seen": "2026-11-29",
    "rating": 7.5,
-   "votes": 37795
+   "votes": 41130
   },
   "hungergamessunriseonthereapingenglischesoriginal": {
    "id": null,
@@ -3110,21 +3110,21 @@
    "title": "Ice Cream man",
    "seen": "2026-11-02",
    "rating": 4.1,
-   "votes": 10723
+   "votes": 10784
   },
   "ichsterbekommstdu": {
    "id": "tt35148176",
    "title": "Ich Sterbe, Kommst du?",
    "seen": "2026-10-29",
    "rating": 6.7,
-   "votes": 28
+   "votes": 29
   },
   "iconicmovie": {
    "id": "tt31565932",
    "title": "Iconic Movie",
    "seen": "2026-11-19",
-   "rating": 4,
-   "votes": 587
+   "rating": 4.1,
+   "votes": 588
   },
   "identitti": {
    "id": "tt36290176",
@@ -3147,7 +3147,7 @@
    "title": "Il Bene Comune - Gut für alle",
    "seen": "2026-11-09",
    "rating": 6.2,
-   "votes": 235
+   "votes": 236
   },
   "imrozdabahar": {
    "id": null,
@@ -3168,7 +3168,7 @@
    "title": "Im Taxi mit Madeleine",
    "seen": "2026-10-20",
    "rating": 7.2,
-   "votes": 4387
+   "votes": 4389
   },
   "imumkreisdesparadieses": {
    "id": "tt39368109",
@@ -3182,7 +3182,7 @@
    "id": "tt0049904",
    "title": "In den Fängen des Teufels",
    "seen": "2026-10-21",
-   "rating": 6.4,
+   "rating": 6.3,
    "votes": 624
   },
   "indiasong": {
@@ -3190,7 +3190,7 @@
    "title": "India Song",
    "seen": "2026-11-24",
    "rating": 6.1,
-   "votes": 3000
+   "votes": 3002
   },
   "indiesonneschauen": {
    "id": "tt28690468",
@@ -3198,7 +3198,7 @@
    "year": 2025,
    "seen": "2026-11-22",
    "rating": 7,
-   "votes": 7334
+   "votes": 7342
   },
   "influencacontrollingcrowds": {
    "id": null,
@@ -3212,7 +3212,7 @@
    "title": "In Liebe, Eure Hilde",
    "seen": "2026-11-10",
    "rating": 7,
-   "votes": 1737
+   "votes": 1738
   },
   "insearchofladinoundfragments": {
    "id": null,
@@ -3233,7 +3233,7 @@
    "title": "Insidious: Out of the Further",
    "seen": "2026-11-20",
    "rating": 6,
-   "votes": 33903
+   "votes": 34158
   },
   "inthelandofmachines": {
    "id": null,
@@ -3254,7 +3254,7 @@
    "title": "The Invite",
    "seen": "2026-10-27",
    "rating": 7.4,
-   "votes": 110158
+   "votes": 110655
   },
   "iplayrocky": {
    "id": "tt11995650",
@@ -3262,7 +3262,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 8.2,
-   "votes": 12852
+   "votes": 13685
   },
   "iransfrauen": {
    "id": null,
@@ -3277,7 +3277,7 @@
    "year": 2004,
    "seen": "2026-11-26",
    "rating": 7.1,
-   "votes": 626065
+   "votes": 626127
   },
   "ironboy": {
    "id": "tt36639956",
@@ -3285,7 +3285,7 @@
    "year": 2026,
    "seen": "2026-11-25",
    "rating": 8,
-   "votes": 764
+   "votes": 773
   },
   "irrgartendesschreckens": {
    "id": null,
@@ -3306,7 +3306,7 @@
    "title": "Iván & Hadoum",
    "seen": "2026-11-18",
    "rating": 6.5,
-   "votes": 229
+   "votes": 230
   },
   "jagdnachdermumievonparis": {
    "id": "tt34482468",
@@ -3320,7 +3320,7 @@
    "title": "Jailer 2",
    "seen": "2026-10-18",
    "rating": 7.7,
-   "votes": 22675
+   "votes": 22810
   },
   "jailer2tamil": {
    "id": null,
@@ -3356,7 +3356,7 @@
    "title": "Jeanne Dielman",
    "seen": "2026-11-01",
    "rating": 7.5,
-   "votes": 18131
+   "votes": 18137
   },
   "jedermannundich": {
    "id": null,
@@ -3391,7 +3391,7 @@
    "title": "Jim Queen",
    "seen": "2026-11-07",
    "rating": 7.6,
-   "votes": 1883
+   "votes": 1902
   },
   "johnwoodoppelundcheesylistening": {
    "id": null,
@@ -3405,21 +3405,21 @@
    "title": "Julenissens verksted",
    "seen": "2026-11-24",
    "rating": 6.7,
-   "votes": 45
+   "votes": 47
   },
   "julieundjulia": {
    "id": "tt1135503",
    "title": "Julie & Julia",
    "seen": "2026-11-07",
    "rating": 7,
-   "votes": 138176
+   "votes": 138185
   },
   "jungstetochter": {
    "id": "tt28326501",
    "title": "Die Jüngste Tochter",
    "seen": "2026-11-11",
    "rating": 6.8,
-   "votes": 2138
+   "votes": 2141
   },
   "junkiesofdreamingmahler3currentzis": {
    "id": null,
@@ -3433,14 +3433,14 @@
    "title": "Juste Une Illusion",
    "seen": "2026-11-24",
    "rating": 7.3,
-   "votes": 2555
+   "votes": 2565
   },
   "kalteherz": {
    "id": "tt0042627",
    "title": "Das Kalte Herz",
    "seen": "2026-11-29",
    "rating": 7.2,
-   "votes": 856
+   "votes": 857
   },
   "kalterhund": {
    "id": "tt43550573",
@@ -3475,7 +3475,7 @@
    "title": "Der Kater mit Hut",
    "seen": "2026-11-29",
    "rating": 6.5,
-   "votes": 2374
+   "votes": 2431
   },
   "katharinathalbachzugastimbelugakinolieblingsmenschendieaussergewohnlichefreundschaft": {
    "id": null,
@@ -3520,7 +3520,7 @@
    "year": 1991,
    "seen": "2026-11-29",
    "rating": 7.8,
-   "votes": 761491
+   "votes": 761769
   },
   "killer": {
    "id": "tt0097202",
@@ -3528,7 +3528,7 @@
    "year": 1989,
    "seen": "2026-11-13",
    "rating": 7.7,
-   "votes": 56639
+   "votes": 56647
   },
   "kindererzahlenfilmwerkschauzukinderrechten": {
    "id": null,
@@ -3542,7 +3542,7 @@
    "title": "The King of Comedy",
    "seen": "2026-11-29",
    "rating": 7.8,
-   "votes": 136779
+   "votes": 136795
   },
   "kingongolokiniata": {
    "id": null,
@@ -3585,21 +3585,21 @@
    "year": 2025,
    "seen": "2026-11-29",
    "rating": 6.7,
-   "votes": 689
+   "votes": 690
   },
   "klaraandthesun": {
    "id": "tt14371256",
    "title": "Klara and the Sun",
    "seen": "2026-11-01",
    "rating": 6.4,
-   "votes": 3020
+   "votes": 3024
   },
   "klaraunddiesonne": {
    "id": "tt14371256",
    "title": "Klara und die Sonne",
    "seen": "2026-11-29",
    "rating": 6.4,
-   "votes": 3020
+   "votes": 3024
   },
   "klassikersneakreviewmiteinfuhrungundtrailervorprogramm": {
    "id": null,
@@ -3620,14 +3620,14 @@
    "year": 2018,
    "seen": "2026-11-23",
    "rating": 6.3,
-   "votes": 1797
+   "votes": 1798
   },
   "kleineprinz": {
    "id": "tt1754656",
    "title": "Der kleine Prinz",
    "seen": "2026-11-22",
    "rating": 7.6,
-   "votes": 72855
+   "votes": 72862
   },
   "klubkinoklub": {
    "id": null,
@@ -3642,7 +3642,7 @@
    "year": 2026,
    "seen": "2026-11-20",
    "rating": 6,
-   "votes": 41766
+   "votes": 42016
   },
   "knalltheaterinderkinobar": {
    "id": null,
@@ -3670,7 +3670,7 @@
    "title": "Die Königin und der Leibarzt",
    "seen": "2026-11-19",
    "rating": 7.5,
-   "votes": 54727
+   "votes": 54729
   },
   "korczak": {
    "id": "tt0099949",
@@ -3691,7 +3691,7 @@
    "title": "Krampus",
    "seen": "2026-11-29",
    "rating": 6.2,
-   "votes": 96303
+   "votes": 96341
   },
   "krimizeit": {
    "id": null,
@@ -3718,7 +3718,7 @@
    "title": "Kultfilmnachmittag for Kids: Der kleine Vampir",
    "seen": "2026-10-31",
    "rating": 5.5,
-   "votes": 2197
+   "votes": 2198
   },
   "kultsneak": {
    "id": null,
@@ -3795,7 +3795,7 @@
    "title": "La Bola Negra",
    "seen": "2026-11-29",
    "rating": 8.2,
-   "votes": 16834
+   "votes": 17029
   },
   "labolanegrafskfolgt": {
    "id": null,
@@ -3830,7 +3830,7 @@
    "title": "Lady Bird",
    "seen": "2026-10-12",
    "rating": 7.4,
-   "votes": 371583
+   "votes": 371611
   },
   "lagedor": {
    "id": "tt42191881",
@@ -3851,7 +3851,7 @@
    "title": "La Gradiva",
    "seen": "2026-11-25",
    "rating": 7.5,
-   "votes": 1599
+   "votes": 1635
   },
   "lahaine30thanniversary": {
    "id": null,
@@ -3865,14 +3865,14 @@
    "title": "Lalka",
    "seen": "2026-11-01",
    "rating": 7.7,
-   "votes": 1793
+   "votes": 1797
   },
   "lalkathedoll": {
    "id": "tt37082105",
    "title": "Lalka - The Doll",
    "seen": "2026-10-18",
    "rating": 7.7,
-   "votes": 1793
+   "votes": 1797
   },
   "lamaisondesfemmes": {
    "id": "tt35455708",
@@ -3893,14 +3893,14 @@
    "title": "Last Action Hero",
    "seen": "2026-10-24",
    "rating": 6.5,
-   "votes": 176189
+   "votes": 176202
   },
   "latenightzusatzvorstellungtherockyhorrorpictureshow": {
    "id": "tt0073629",
    "title": "Late Night Zusatzvorstellung – THE ROCKY HORROR PICTURE SHOW",
    "seen": "2026-10-31",
    "rating": 7.4,
-   "votes": 190702
+   "votes": 190725
   },
   "laundry": {
    "id": "tt34734557",
@@ -3914,7 +3914,7 @@
    "title": "Lauras Stern und der geheimnisvolle Drache Nian",
    "seen": "2026-11-22",
    "rating": 6.3,
-   "votes": 11101
+   "votes": 11106
   },
   "laviedechateaumonenfanceaversailles": {
    "id": "tt37436610",
@@ -3935,14 +3935,14 @@
    "title": "La vita da grandi",
    "seen": "2026-11-11",
    "rating": 7,
-   "votes": 703
+   "votes": 704
   },
   "lavitadagrandidaslebenalserwachsene": {
    "id": "tt30064085",
    "title": "La Vita da Grandi - Das Leben als Erwachsene",
    "seen": "2026-11-10",
    "rating": 7,
-   "votes": 703
+   "votes": 704
   },
   "lavoieroyale": {
    "id": "tt27372066",
@@ -3977,7 +3977,7 @@
    "title": "Le Corset",
    "seen": "2026-11-25",
    "rating": 8,
-   "votes": 764
+   "votes": 773
   },
   "lectureonbirdsongtrilogie": {
    "id": null,
@@ -3991,7 +3991,7 @@
    "title": "Die Legende des Wüstenkindes",
    "seen": "2026-11-24",
    "rating": 6.4,
-   "votes": 440
+   "votes": 442
   },
   "legendofthevagabondqueenoflagos": {
    "id": "tt11405134",
@@ -4021,7 +4021,7 @@
    "title": "Le Journal D'une Femme de Chambre",
    "seen": "2026-11-24",
    "rating": 7,
-   "votes": 502
+   "votes": 505
   },
   "lelac": {
    "id": "tt28696867",
@@ -4035,7 +4035,7 @@
    "title": "Le Mystère Lucy Lost",
    "seen": "2026-11-22",
    "rating": 7.8,
-   "votes": 200
+   "votes": 202
   },
   "lesinvertueuses": {
    "id": null,
@@ -4049,8 +4049,8 @@
    "title": "Les Misérables",
    "year": 2026,
    "seen": "2026-11-22",
-   "rating": 7.2,
-   "votes": 744
+   "rating": 7.1,
+   "votes": 750
   },
   "lessauteursthosewhojump": {
    "id": "tt5490380",
@@ -4088,7 +4088,7 @@
    "title": "Das letzte Einhorn",
    "seen": "2026-11-29",
    "rating": 7.3,
-   "votes": 34033
+   "votes": 34043
   },
   "liebebrauchtkeineferien": {
    "id": "tt0457939",
@@ -4096,7 +4096,7 @@
    "year": 2006,
    "seen": "2026-11-29",
    "rating": 7,
-   "votes": 373887
+   "votes": 373974
   },
   "liebhaberinnen": {
    "id": "tt17678558",
@@ -4110,7 +4110,7 @@
    "title": "Lieblingsfilm: Herr der Ringe - Die Gefährten | Extended Version",
    "seen": "2026-10-29",
    "rating": 8.9,
-   "votes": 2255346
+   "votes": 2255578
   },
   "lieblingsfilmherrderringediezweiturmeextendedversion": {
    "id": "tt0167261",
@@ -4118,14 +4118,14 @@
    "year": 2002,
    "seen": "2026-11-26",
    "rating": 8.8,
-   "votes": 1999412
+   "votes": 1999603
   },
   "lieblingsmenschen": {
    "id": "tt43598591",
    "title": "Lieblingsmenschen",
    "seen": "2026-11-29",
    "rating": 7.6,
-   "votes": 191
+   "votes": 197
   },
   "lieblingsmenschendieaussergewohnlichefreundschaftstrickkino": {
    "id": null,
@@ -4139,21 +4139,21 @@
    "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir",
    "seen": "2026-11-29",
    "rating": 7.6,
-   "votes": 191
+   "votes": 197
   },
   "lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamirstrickkino": {
    "id": "tt43598591",
    "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir (Strick-Kino)",
    "seen": "2026-11-28",
    "rating": 7.6,
-   "votes": 191
+   "votes": 197
   },
   "lieblingsmenschendiebesonderefreundschaftvonagnesundamir": {
    "id": "tt43598591",
    "title": "Lieblingsmenschen - Die besondere Freundschaft von Agnes und Amir",
    "seen": "2026-11-29",
    "rating": 7.6,
-   "votes": 191
+   "votes": 197
   },
   "lightmemories": {
    "id": "tt34551254",
@@ -4174,14 +4174,14 @@
    "title": "Linkin Park: Unshatter",
    "seen": "2026-10-22",
    "rating": 8.6,
-   "votes": 1013
+   "votes": 1014
   },
   "littlewomen": {
    "id": "tt3281548",
    "title": "Little Women",
    "seen": "2026-10-27",
    "rating": 7.7,
-   "votes": 291425
+   "votes": 291464
   },
   "liveausdermetsaintsaenssamsonetdalila": {
    "id": null,
@@ -4234,7 +4234,7 @@
    "title": "London",
    "seen": "2026-11-21",
    "rating": 6.9,
-   "votes": 58
+   "votes": 59
   },
   "lookcharlotterampling": {
    "id": "tt0331559",
@@ -4255,7 +4255,7 @@
    "title": "Los Domingos - Glaube",
    "seen": "2026-10-29",
    "rating": 7.3,
-   "votes": 5898
+   "votes": 5902
   },
   "lottagucktmatrix": {
    "id": null,
@@ -4277,7 +4277,7 @@
    "title": "Lucy Lost",
    "seen": "2026-11-22",
    "rating": 7.8,
-   "votes": 200
+   "votes": 202
   },
   "ludwigiiglanzundelendeineskonigs": {
    "id": "tt0047195",
@@ -4291,7 +4291,7 @@
    "title": "Lügen über meine Mutter",
    "seen": "2026-11-29",
    "rating": 7.1,
-   "votes": 74
+   "votes": 75
   },
   "luisekoniginvonpreussen": {
    "id": "tt0022096",
@@ -4374,14 +4374,14 @@
    "title": "Mahler",
    "seen": "2026-11-14",
    "rating": 7,
-   "votes": 3426
+   "votes": 3427
   },
   "manilove": {
    "id": "tt37522972",
    "title": "The Man I Love",
    "seen": "2026-11-29",
    "rating": 5.8,
-   "votes": 686
+   "votes": 687
   },
   "mannauseisen": {
    "id": null,
@@ -4416,7 +4416,7 @@
    "title": "Marsupilami",
    "seen": "2026-10-25",
    "rating": 6.3,
-   "votes": 2474
+   "votes": 2481
   },
   "marylouwilliamszodiacsuite": {
    "id": null,
@@ -4444,7 +4444,7 @@
    "title": "Matloob Aelian",
    "seen": "2026-10-24",
    "rating": 4.3,
-   "votes": 148
+   "votes": 150
   },
   "maxholzeindeutscheslehrstuck": {
    "id": null,
@@ -4458,7 +4458,7 @@
    "title": "Mayerling",
    "seen": "2026-11-20",
    "rating": 6.2,
-   "votes": 2031
+   "votes": 2032
   },
   "meetingthebuddha": {
    "id": "tt40249136",
@@ -4493,14 +4493,14 @@
    "title": "Mémoire de Fille",
    "seen": "2026-11-21",
    "rating": 5.7,
-   "votes": 146
+   "votes": 148
   },
   "metalunaivantwortetnicht": {
    "id": "tt0047577",
    "title": "Metaluna IV Antwortet nicht",
    "seen": "2026-10-30",
    "rating": 5.9,
-   "votes": 11667
+   "votes": 11669
   },
   "metissescinqfemmescontreuncrimedetat": {
    "id": null,
@@ -4538,7 +4538,7 @@
    "title": "MIA UND DER WEIßE LÖWE",
    "seen": "2026-11-01",
    "rating": 6.5,
-   "votes": 7261
+   "votes": 7263
   },
   "michaelholtschulteliveimbelugakinototaberlustigcartoonshowundromanpremiere": {
    "id": null,
@@ -4552,14 +4552,14 @@
    "title": "Minions & Monster",
    "seen": "2026-11-29",
    "rating": 6.3,
-   "votes": 38938
+   "votes": 39007
   },
   "minionsundmonsters": {
    "id": "tt32890033",
    "title": "Minions & Monsters",
    "seen": "2026-11-16",
    "rating": 6.3,
-   "votes": 38938
+   "votes": 39007
   },
   "minotaurus": {
    "id": "tt37118301",
@@ -4567,7 +4567,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 7.6,
-   "votes": 2995
+   "votes": 3109
   },
   "mira": {
    "id": "tt38453860",
@@ -4589,7 +4589,7 @@
    "year": 2025,
    "seen": "2026-11-29",
    "rating": 6,
-   "votes": 755
+   "votes": 761
   },
   "missionsternenhimmel": {
    "id": null,
@@ -4610,7 +4610,7 @@
    "title": "Misty - The Erroll Garner Story",
    "seen": "2026-11-29",
    "rating": 7.2,
-   "votes": 66
+   "votes": 67
   },
   "mitdemwolftanzt35jahrigesjubilaum": {
    "id": null,
@@ -4631,7 +4631,7 @@
    "title": "Mit Hasan in Gaza",
    "seen": "2026-11-04",
    "rating": 6.6,
-   "votes": 164
+   "votes": 165
   },
   "mitleiserstimme": {
    "id": "tt33515714",
@@ -4653,7 +4653,7 @@
    "title": "Momo",
    "seen": "2026-11-26",
    "rating": 5.8,
-   "votes": 1389
+   "votes": 1391
   },
   "monsieurrobertkenntkeinpardon": {
    "id": "tt21331016",
@@ -4703,21 +4703,21 @@
    "title": "Moscas",
    "seen": "2026-10-22",
    "rating": 7.3,
-   "votes": 940
+   "votes": 941
   },
   "moscasfliegenundanderegaste": {
    "id": "tt35854741",
    "title": "Moscas - Fliegen und andere Gäste",
    "seen": "2026-11-29",
    "rating": 7.3,
-   "votes": 940
+   "votes": 941
   },
   "moulin": {
    "id": "tt36899180",
    "title": "Moulin",
    "seen": "2026-11-22",
    "rating": 6.9,
-   "votes": 642
+   "votes": 647
   },
   "mrturnermeisterdeslichts": {
    "id": "tt2473794",
@@ -4725,7 +4725,7 @@
    "year": 2014,
    "seen": "2026-11-29",
    "rating": 6.8,
-   "votes": 28971
+   "votes": 28973
   },
   "mullewapp": {
    "id": "tt1395050",
@@ -4746,7 +4746,7 @@
    "title": "Die Mumie",
    "seen": "2026-10-28",
    "rating": 6.9,
-   "votes": 34185
+   "votes": 34190
   },
   "musicisaframe": {
    "id": null,
@@ -4767,7 +4767,7 @@
    "title": "Mutiny",
    "seen": "2026-10-24",
    "rating": 5.7,
-   "votes": 28250
+   "votes": 28344
   },
   "mutterdeskillers": {
    "id": "tt0119736",
@@ -4781,14 +4781,14 @@
    "title": "My Father and Qaddafi",
    "seen": "2026-11-12",
    "rating": 8.2,
-   "votes": 66
+   "votes": 67
   },
   "myfathersshadow": {
    "id": "tt35695538",
    "title": "My Father's Shadow",
    "seen": "2026-11-13",
    "rating": 7.3,
-   "votes": 2934
+   "votes": 2941
   },
   "nanoplastik": {
    "id": null,
@@ -4808,22 +4808,22 @@
    "id": "tt35571123",
    "title": "Nasza rewolucja",
    "seen": "2026-11-22",
-   "rating": 6.7,
-   "votes": 80
+   "rating": 6.6,
+   "votes": 82
   },
   "naszarewolucjaourrevolution": {
    "id": "tt35571123",
    "title": "Nasza Rewolucja (Our Revolution)",
    "seen": "2026-11-22",
-   "rating": 6.7,
-   "votes": 80
+   "rating": 6.6,
+   "votes": 82
   },
   "nausicaaausdemtalderwinde": {
    "id": "tt0087544",
    "title": "Nausicaä aus dem Tal der Winde",
    "seen": "2026-11-11",
    "rating": 8,
-   "votes": 200590
+   "votes": 200607
   },
   "nawidearfutureme": {
    "id": "tt33318721",
@@ -4838,7 +4838,7 @@
    "title": "Naza",
    "seen": "2026-11-29",
    "rating": 8.4,
-   "votes": 8146
+   "votes": 8176
   },
   "ndarsagawaalo": {
    "id": null,
@@ -4867,7 +4867,7 @@
    "year": 2016,
    "seen": "2026-11-09",
    "rating": 6.1,
-   "votes": 113083
+   "votes": 113092
   },
   "neueevangelium": {
    "id": "tt12788962",
@@ -4881,14 +4881,14 @@
    "title": "New Hollywood - TWO-LANE BLACKTOP",
    "seen": "2026-11-29",
    "rating": 7.2,
-   "votes": 14688
+   "votes": 14689
   },
   "nightwatchnachtwache": {
    "id": "tt0110631",
    "title": "Nightwatch - Nachtwache",
    "seen": "2026-11-29",
    "rating": 7.1,
-   "votes": 20999
+   "votes": 21001
   },
   "niko2kleinesrentiergrosserheld": {
    "id": "tt1856053",
@@ -4931,7 +4931,7 @@
    "title": "No Good Men",
    "seen": "2026-11-29",
    "rating": 7.4,
-   "votes": 737
+   "votes": 743
   },
   "nonite": {
    "id": null,
@@ -4945,35 +4945,35 @@
    "title": "Nosferatu - Eine Symphonie des Grauens",
    "seen": "2026-11-10",
    "rating": 7.8,
-   "votes": 125460
+   "votes": 125469
   },
   "nostalghia": {
    "id": "tt0086022",
    "title": "Nostalghia",
    "seen": "2026-10-12",
    "rating": 7.9,
-   "votes": 33919
+   "votes": 33923
   },
   "notresalut": {
    "id": "tt41593304",
    "title": "Notre Salut",
    "seen": "2026-11-25",
    "rating": 7,
-   "votes": 986
+   "votes": 991
   },
   "nottinghillcinestrickeninstade": {
    "id": "tt0125439",
    "title": "Notting Hill - CineStricken in Stade",
    "seen": "2026-11-16",
    "rating": 7.2,
-   "votes": 393655
+   "votes": 393697
   },
   "nureinefrau": {
    "id": "tt9248340",
    "title": "Nur eine Frau",
    "seen": "2026-11-26",
    "rating": 7.6,
-   "votes": 3101
+   "votes": 3102
   },
   "nureinkleinesbisschengluck": {
    "id": "tt32553661",
@@ -4987,21 +4987,21 @@
    "title": "Nur für einen Tag",
    "seen": "2026-10-20",
    "rating": 6.2,
-   "votes": 1676
+   "votes": 1678
   },
   "nurnberg": {
    "id": "tt29567915",
    "title": "Nürnberg",
    "seen": "2026-11-11",
    "rating": 7.3,
-   "votes": 126172
+   "votes": 126266
   },
   "nurnocheineinzigesmalitendswithus": {
    "id": "tt10655524",
    "title": "Nur Noch Ein Einziges Mal - It Ends With Us",
    "seen": "2026-11-25",
    "rating": 6.3,
-   "votes": 106928
+   "votes": 106939
   },
   "nussknacker": {
    "id": null,
@@ -5015,21 +5015,21 @@
    "title": "Obsession - Du sollst mich lieben",
    "seen": "2026-11-21",
    "rating": 7.8,
-   "votes": 442465
+   "votes": 443246
   },
   "odetomyfather": {
    "id": "tt3812366",
    "title": "Ode to My Father",
    "seen": "2026-11-29",
    "rating": 7.8,
-   "votes": 7016
+   "votes": 7018
   },
   "odyssee": {
    "id": "tt33764258",
    "title": "Die Odyssee",
    "seen": "2026-11-24",
    "rating": 8.3,
-   "votes": 598321
+   "votes": 600422
   },
   "odysseeimax": {
    "id": null,
@@ -5043,7 +5043,7 @@
    "title": "Oh la la 2 - Neue Tests, neues Chaos",
    "seen": "2026-11-09",
    "rating": 5,
-   "votes": 790
+   "votes": 791
   },
   "ohnebetaubungbezznieczulenia": {
    "id": null,
@@ -5099,21 +5099,21 @@
    "title": "The Only Living Pickpocket In New York",
    "seen": "2026-11-29",
    "rating": 7.3,
-   "votes": 3550
+   "votes": 3591
   },
   "ontheroad": {
    "id": "tt37660509",
    "title": "On the Road",
    "seen": "2026-10-17",
    "rating": 7.1,
-   "votes": 1852
+   "votes": 1855
   },
   "onthesea": {
    "id": "tt31936369",
    "title": "On the Sea",
    "seen": "2026-11-21",
    "rating": 7,
-   "votes": 1618
+   "votes": 1625
   },
   "operadeparisromeoetjuliette202627": {
    "id": null,
@@ -5126,14 +5126,14 @@
    "title": "Oppenheimer",
    "seen": "2026-10-31",
    "rating": 8.2,
-   "votes": 1115177
+   "votes": 1115380
   },
   "orangeflavouredwedding": {
    "id": "tt42007277",
    "title": "Orange-Flavoured Wedding",
    "seen": "2026-11-24",
    "rating": 6.3,
-   "votes": 70
+   "votes": 71
   },
   "ostpreussenentschwundenewelt": {
    "id": null,
@@ -5147,14 +5147,14 @@
    "title": "Other Mommy",
    "seen": "2026-11-29",
    "rating": 5.3,
-   "votes": 28754
+   "votes": 29118
   },
   "ourgirls": {
    "id": "tt36474012",
    "title": "Our Girls",
    "seen": "2026-10-27",
    "rating": 7.3,
-   "votes": 3907
+   "votes": 3910
   },
   "oyoyo": {
    "id": null,
@@ -5175,14 +5175,14 @@
    "title": "Paddington",
    "seen": "2026-11-01",
    "rating": 7.3,
-   "votes": 160510
+   "votes": 160531
   },
   "panslabyrinth": {
    "id": "tt0457430",
    "title": "Pan's Labyrinth",
    "seen": "2026-11-25",
    "rating": 8.2,
-   "votes": 757942
+   "votes": 757996
   },
   "pappaanteportas": {
    "id": "tt0102629",
@@ -5196,7 +5196,7 @@
    "title": "Parallele Leben",
    "seen": "2026-11-29",
    "rating": 5.9,
-   "votes": 1813
+   "votes": 1828
   },
   "paristexas": {
    "id": "tt0087884",
@@ -5204,7 +5204,7 @@
    "year": 1985,
    "seen": "2026-11-15",
    "rating": 8.1,
-   "votes": 146896
+   "votes": 146928
   },
   "pariswasawoman": {
    "id": "tt0114093",
@@ -5218,22 +5218,22 @@
    "title": "Parkway Drive - Home",
    "year": 2026,
    "seen": "2026-11-28",
-   "rating": 8.5,
-   "votes": 14
+   "rating": 8.3,
+   "votes": 15
   },
   "passionderjungfrauvonorleans": {
    "id": "tt0019254",
    "title": "Die Passion der Jungfrau von Orléans",
    "seen": "2026-11-29",
    "rating": 8.1,
-   "votes": 69897
+   "votes": 69904
   },
   "pawpatrolderdinofilm": {
    "id": "tt29356163",
    "title": "Paw Patrol: Der Dino Film",
    "seen": "2026-11-22",
    "rating": 6,
-   "votes": 3184
+   "votes": 3191
   },
   "perfektegeheimniscinestrickeninstade": {
    "id": null,
@@ -5247,7 +5247,7 @@
    "title": "Der perfekte Urlaub",
    "seen": "2026-11-29",
    "rating": 5.7,
-   "votes": 633
+   "votes": 639
   },
   "perfekteurlaubcineladypreview": {
    "id": null,
@@ -5274,7 +5274,7 @@
    "title": "Persepolis",
    "seen": "2026-11-07",
    "rating": 8,
-   "votes": 107600
+   "votes": 107602
   },
   "peterchensmondfahrt": {
    "id": "tt14534992",
@@ -5317,7 +5317,7 @@
    "title": "Der Polarexpress",
    "seen": "2026-11-29",
    "rating": 6.6,
-   "votes": 276145
+   "votes": 276234
   },
   "politicasfamiliares": {
    "id": "tt38039344",
@@ -5331,21 +5331,21 @@
    "title": "Possible Love",
    "seen": "2026-11-03",
    "rating": 7.6,
-   "votes": 6119
+   "votes": 6244
   },
   "powerballaddersongmeineslebens": {
    "id": "tt32267691",
    "title": "Power Ballad - Der Song meines Lebens",
    "seen": "2026-10-28",
    "rating": 6.7,
-   "votes": 10489
+   "votes": 10518
   },
   "practicalmagic2zauberhafteschwestern": {
    "id": "tt32588798",
    "title": "Practical Magic 2 - Zauberhafte Schwestern",
    "seen": "2026-11-08",
    "rating": 5.9,
-   "votes": 20753
+   "votes": 20823
   },
   "prankaprilapril": {
    "id": "tt33041522",
@@ -5353,7 +5353,7 @@
    "year": 2025,
    "seen": "2026-11-27",
    "rating": 6.1,
-   "votes": 78
+   "votes": 79
   },
   "preisdeswiderstands": {
    "id": null,
@@ -5367,14 +5367,14 @@
    "title": "Premada Oorali",
    "seen": "2026-10-18",
    "rating": 7.3,
-   "votes": 2445
+   "votes": 2468
   },
   "pressure": {
    "id": "tt32547691",
    "title": "Pressure",
    "seen": "2026-11-29",
    "rating": 7.3,
-   "votes": 45053
+   "votes": 45138
   },
   "prestigediemeisterdermagie": {
    "id": "tt0482571",
@@ -5382,21 +5382,21 @@
    "year": 2006,
    "seen": "2026-11-17",
    "rating": 8.5,
-   "votes": 1644081
+   "votes": 1644279
   },
   "prettywoman": {
    "id": "tt0100405",
    "title": "Pretty Woman",
    "seen": "2026-11-01",
    "rating": 7.1,
-   "votes": 415095
+   "votes": 415127
   },
   "primetime": {
    "id": "tt34206385",
    "title": "Primetime",
    "seen": "2026-11-29",
    "rating": 6.8,
-   "votes": 52467
+   "votes": 53020
   },
   "primetimesofi": {
    "id": null,
@@ -5411,7 +5411,7 @@
    "year": 2025,
    "seen": "2026-11-29",
    "rating": 5.8,
-   "votes": 1071
+   "votes": 1077
   },
   "promisedsky": {
    "id": "tt33311007",
@@ -5425,7 +5425,7 @@
    "title": "Prom Night",
    "seen": "2026-10-24",
    "rating": 5.3,
-   "votes": 24679
+   "votes": 24681
   },
   "przepisnaswieta": {
    "id": "tt35840784",
@@ -5453,7 +5453,7 @@
    "title": "Puella Magi Madoka Magica Der Film - Walpurgisnacht: Rising",
    "seen": "2026-11-24",
    "rating": 7.4,
-   "votes": 412
+   "votes": 422
   },
   "puellamagimadokamagicaderfilmwalpurgisnachtrisingjapovmitdtut": {
    "id": null,
@@ -5481,7 +5481,7 @@
    "title": "Pulp Fiction",
    "seen": "2026-11-29",
    "rating": 8.8,
-   "votes": 2485980
+   "votes": 2486170
   },
   "pumucklunddasgrossemissverstandnis": {
    "id": "tt32538158",
@@ -5489,21 +5489,21 @@
    "year": 2025,
    "seen": "2026-11-25",
    "rating": 6.9,
-   "votes": 408
+   "votes": 409
   },
   "queenbudapest": {
    "id": "tt0093427",
    "title": "Queen: Budapest",
    "seen": "2026-10-18",
    "rating": 8.6,
-   "votes": 1560
+   "votes": 1561
   },
   "queensofthedead": {
    "id": "tt32986431",
    "title": "Queens of the Dead",
    "seen": "2026-11-09",
    "rating": 5.3,
-   "votes": 2393
+   "votes": 2397
   },
   "querelleeinpaktmitdemteufel": {
    "id": "tt0084565",
@@ -5539,7 +5539,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 8.2,
-   "votes": 45647
+   "votes": 45951
   },
   "ramayanariseofalegendhindihindiomu": {
    "id": null,
@@ -5553,7 +5553,7 @@
    "title": "Ramayana: Rise of a Legend (Hindi OmU/OmeU)",
    "seen": "2026-11-15",
    "rating": 8.2,
-   "votes": 45647
+   "votes": 45951
   },
   "ramayanariseofalegendhollywoodversion": {
    "id": null,
@@ -5574,7 +5574,7 @@
    "title": "Rammstein - Live in Mexico City",
    "seen": "2026-11-21",
    "rating": 9.2,
-   "votes": 428
+   "votes": 437
   },
   "rammsteinliveinmexikocity": {
    "id": null,
@@ -5595,14 +5595,14 @@
    "title": "Rascal Does Not Dream of a Dear Friend",
    "seen": "2026-10-27",
    "rating": 9.4,
-   "votes": 1908
+   "votes": 1915
   },
   "rascaldoesnotdreamofadearfriendcineanime": {
    "id": "tt39927807",
    "title": "Rascal Does Not Dream of a Dear Friend - CineAnime",
    "seen": "2026-10-27",
    "rating": 9.4,
-   "votes": 1908
+   "votes": 1915
   },
   "rasputinderdamonderfrauen": {
    "id": "tt0023373",
@@ -5616,7 +5616,7 @@
    "title": "Der Rausch",
    "seen": "2026-11-24",
    "rating": 7.7,
-   "votes": 233309
+   "votes": 233357
   },
   "rbo202627dernussknackerroyalballet": {
    "id": null,
@@ -5703,8 +5703,8 @@
    "id": "tt34250056",
    "title": "Der Regenmeister",
    "seen": "2026-10-19",
-   "rating": 5,
-   "votes": 669
+   "rating": 4.9,
+   "votes": 674
   },
   "rentalfamily": {
    "id": "tt14142060",
@@ -5712,14 +5712,14 @@
    "year": 2025,
    "seen": "2026-11-17",
    "rating": 7.5,
-   "votes": 70106
+   "votes": 70147
   },
   "residentevil": {
    "id": "tt35538033",
    "title": "Resident Evil",
    "seen": "2026-11-27",
    "rating": 7.4,
-   "votes": 180989
+   "votes": 182094
   },
   "residentevilimax": {
    "id": null,
@@ -5733,7 +5733,7 @@
    "title": "Reveille With Beverly",
    "seen": "2026-11-09",
    "rating": 6.7,
-   "votes": 548
+   "votes": 549
   },
   "revision": {
    "id": "tt2203881",
@@ -5761,42 +5761,42 @@
    "title": "Robocop",
    "seen": "2026-10-30",
    "rating": 7.6,
-   "votes": 314746
+   "votes": 314772
   },
   "robots": {
    "id": "tt0358082",
    "title": "Robots",
    "seen": "2026-11-07",
    "rating": 6.4,
-   "votes": 178311
+   "votes": 178328
   },
   "rockbottom": {
    "id": "tt39399214",
    "title": "Rock Bottom",
    "seen": "2026-11-26",
-   "rating": 5.9,
-   "votes": 45
+   "rating": 6,
+   "votes": 46
   },
   "rocky": {
    "id": "tt0075148",
    "title": "Rocky",
    "seen": "2026-11-18",
    "rating": 8.1,
-   "votes": 709956
+   "votes": 710142
   },
   "rockybalboa": {
    "id": "tt0479143",
    "title": "Rocky Balboa",
    "seen": "2026-11-03",
    "rating": 7.1,
-   "votes": 247420
+   "votes": 247450
   },
   "rockyhorrorpictureshow": {
    "id": "tt0073629",
    "title": "The Rocky Horror Picture Show",
    "seen": "2026-10-31",
    "rating": 7.4,
-   "votes": 190702
+   "votes": 190725
   },
   "rockyhorrorpictureshow1": {
    "id": null,
@@ -5851,14 +5851,14 @@
    "title": "Runner",
    "seen": "2026-10-23",
    "rating": 6.2,
-   "votes": 22327
+   "votes": 22603
   },
   "sacrifice": {
    "id": "tt32268992",
    "title": "Sacrifice",
    "seen": "2026-11-29",
    "rating": 5,
-   "votes": 7936
+   "votes": 7996
   },
   "saintnicholasandthelostletterukromeu": {
    "id": null,
@@ -5920,14 +5920,14 @@
    "title": "Sansho the Bailiff",
    "seen": "2026-10-18",
    "rating": 8.3,
-   "votes": 20333
+   "votes": 20334
   },
   "sarahsschlussel": {
    "id": "tt1668200",
    "title": "Sarahs Schlüssel",
    "seen": "2026-10-13",
    "rating": 7.5,
-   "votes": 18862
+   "votes": 18864
   },
   "savoysneakpreview": {
    "id": null,
@@ -5940,7 +5940,7 @@
    "title": "Scanners - Ihre Gedanken können Töten",
    "seen": "2026-10-31",
    "rating": 6.7,
-   "votes": 69098
+   "votes": 69103
   },
   "scene": {
    "id": "tt38192494",
@@ -5948,7 +5948,7 @@
    "year": 2026,
    "seen": "2026-11-20",
    "rating": 8.1,
-   "votes": 5517
+   "votes": 5607
   },
   "scenetamiltamilomu": {
    "id": null,
@@ -5976,43 +5976,43 @@
    "year": 1990,
    "seen": "2026-11-29",
    "rating": 7.5,
-   "votes": 250642
+   "votes": 250729
   },
   "schoneseelen": {
    "id": "tt43558553",
    "title": "Schöne Seelen",
    "year": 2026,
    "seen": "2026-11-29",
-   "rating": 6.4,
-   "votes": 27
+   "rating": 6.5,
+   "votes": 32
   },
   "schonstemadchenderwelt": {
    "id": "tt7776838",
    "title": "Das schönste Mädchen der Welt",
    "seen": "2026-10-15",
    "rating": 7.2,
-   "votes": 2512
+   "votes": 2513
   },
   "schuledermagischentiere": {
    "id": "tt11455260",
    "title": "Die Schule der magischen Tiere",
    "seen": "2026-10-22",
    "rating": 5.4,
-   "votes": 1258
+   "votes": 1259
   },
   "schuledermagischentiere4": {
    "id": "tt35286242",
    "title": "Die Schule der magischen Tiere 4",
    "seen": "2026-11-22",
    "rating": 5.7,
-   "votes": 397
+   "votes": 398
   },
   "schulkinotschick": {
    "id": "tt4911940",
    "title": "Schulkino TSCHICK",
    "seen": "2026-11-26",
    "rating": 6.9,
-   "votes": 12304
+   "votes": 12306
   },
   "schwarzehauser": {
    "id": null,
@@ -6075,7 +6075,7 @@
    "title": "Sense and Sensibility",
    "seen": "2026-10-23",
    "rating": 7.2,
-   "votes": 13808
+   "votes": 13896
   },
   "seventeenworldtournew": {
    "id": null,
@@ -6089,14 +6089,14 @@
    "title": "Shaun das Schaf 3 - Spuk im Kürbisfeld",
    "seen": "2026-11-06",
    "rating": 7.1,
-   "votes": 4308
+   "votes": 4341
   },
   "shaundasschafspukimkurbisfeld": {
    "id": "tt36841161",
    "title": "Shaun das Schaf - Spuk im Kürbisfeld",
    "seen": "2026-11-29",
    "rating": 7.1,
-   "votes": 4308
+   "votes": 4341
   },
   "shortfilmspaststayspresent": {
    "id": null,
@@ -6145,14 +6145,14 @@
    "year": 2025,
    "seen": "2026-11-29",
    "rating": 6.1,
-   "votes": 8643
+   "votes": 8678
   },
   "sinnundsinnlichkeit": {
    "id": "tt13609648",
    "title": "Sinn und Sinnlichkeit",
    "seen": "2026-11-29",
    "rating": 7.2,
-   "votes": 13808
+   "votes": 13896
   },
   "sinnundsinnlichkeitstrickkino": {
    "id": null,
@@ -6167,7 +6167,7 @@
    "year": 2016,
    "seen": "2026-11-21",
    "rating": 6,
-   "votes": 74272
+   "votes": 74274
   },
   "sivasparachile": {
    "id": "tt36593983",
@@ -6239,7 +6239,7 @@
    "title": "The Social Reckoning",
    "seen": "2026-11-22",
    "rating": 6.6,
-   "votes": 13249
+   "votes": 13855
   },
   "songsofhopeanddespair": {
    "id": null,
@@ -6253,14 +6253,14 @@
    "title": "Sonne und Beton",
    "seen": "2026-11-03",
    "rating": 7.3,
-   "votes": 7321
+   "votes": 7322
   },
   "soudain": {
    "id": "tt36834996",
    "title": "Soudain",
    "seen": "2026-11-23",
    "rating": 7.9,
-   "votes": 2387
+   "votes": 2418
   },
   "soumsoumdienachtdersterne": {
    "id": null,
@@ -6274,7 +6274,7 @@
    "title": "Soundtrack to a Coup D'etat",
    "seen": "2026-11-22",
    "rating": 7.8,
-   "votes": 4307
+   "votes": 4308
   },
   "sovdkinoextrawurst": {
    "id": null,
@@ -6302,35 +6302,35 @@
    "title": "Soy",
    "seen": "2026-10-16",
    "rating": 7.9,
-   "votes": 833
+   "votes": 834
   },
   "spacejam": {
    "id": "tt0117705",
    "title": "Space Jam",
    "seen": "2026-10-24",
    "rating": 6.5,
-   "votes": 233535
+   "votes": 233549
   },
   "spaweekend": {
    "id": "tt33305867",
    "title": "Spa Weekend",
    "seen": "2026-10-21",
    "rating": 5.1,
-   "votes": 3439
+   "votes": 3450
   },
   "spaziergangnachsyrakus": {
    "id": "tt43598697",
    "title": "Spaziergang nach Syrakus",
    "seen": "2026-11-29",
    "rating": 6.9,
-   "votes": 159
+   "votes": 161
   },
   "spaziergangnachsyrakusseniorenkino": {
    "id": "tt43598697",
    "title": "Spaziergang nach Syrakus – Seniorenkino",
    "seen": "2026-11-25",
    "rating": 6.9,
-   "votes": 159
+   "votes": 161
   },
   "spidermanbrandnewbrandnewday": {
    "id": null,
@@ -6344,7 +6344,7 @@
    "title": "Spider-Man: Brand New Day",
    "seen": "2026-11-29",
    "rating": 7.9,
-   "votes": 397254
+   "votes": 399077
   },
   "spioneunteruns": {
    "id": "tt35520262",
@@ -6400,14 +6400,14 @@
    "title": "Star Trek IV - Zurück in die Gegenwart",
    "seen": "2026-11-27",
    "rating": 7.3,
-   "votes": 98252
+   "votes": 98258
   },
   "steckerlfischfiasko": {
    "id": "tt38884015",
    "title": "Steckerlfischfiasko",
    "seen": "2026-10-21",
    "rating": 6.6,
-   "votes": 438
+   "votes": 439
   },
   "sternbruckeforever": {
    "id": "tt44777568",
@@ -6434,21 +6434,21 @@
    "title": "Stirb Langsam",
    "seen": "2026-11-29",
    "rating": 8.2,
-   "votes": 1045982
+   "votes": 1046093
   },
   "strangeharvest": {
    "id": "tt33400719",
    "title": "Strange Harvest",
    "seen": "2026-10-16",
    "rating": 6.2,
-   "votes": 8719
+   "votes": 8729
   },
   "strangejourneythestoryofrockyhorror": {
    "id": "tt35521365",
    "title": "Strange Journey – The Story of Rocky Horror",
    "seen": "2026-10-29",
    "rating": 7.7,
-   "votes": 687
+   "votes": 688
   },
   "strangeriver": {
    "id": "tt33023305",
@@ -6496,8 +6496,8 @@
    "id": "tt27419420",
    "title": "Street Fighter",
    "seen": "2026-11-25",
-   "rating": 6.1,
-   "votes": 25480
+   "rating": 6,
+   "votes": 26712
   },
   "streetfighterimax": {
    "id": null,
@@ -6531,14 +6531,14 @@
    "title": "The Substance",
    "seen": "2026-10-13",
    "rating": 7.2,
-   "votes": 477601
+   "votes": 477723
   },
   "sunnydancer": {
    "id": "tt32212403",
    "title": "Sunny Dancer",
    "seen": "2026-10-11",
    "rating": 7,
-   "votes": 1831
+   "votes": 1839
   },
   "superbuhei": {
    "id": "tt38754957",
@@ -6553,14 +6553,14 @@
    "title": "Superman IV – Die Welt am Abgrund",
    "seen": "2026-11-01",
    "rating": 3.8,
-   "votes": 58607
+   "votes": 58613
   },
   "suspiria": {
    "id": "tt0076786",
    "title": "Suspiria",
    "seen": "2026-10-31",
    "rating": 7.3,
-   "votes": 117889
+   "votes": 117900
   },
   "tabalugaderfilm": {
    "id": "tt5817548",
@@ -6598,14 +6598,14 @@
    "title": "Taxi Driver",
    "seen": "2026-10-23",
    "rating": 8.2,
-   "votes": 1050031
+   "votes": 1050155
   },
   "teenagesexanddeathatcampmiasma": {
    "id": "tt35298123",
    "title": "Teenage Sex and Death at Camp Miasma",
    "seen": "2026-11-29",
    "rating": 6.4,
-   "votes": 28652
+   "votes": 28743
   },
   "teenagesexunddeathatcampmiasma": {
    "id": null,
@@ -6618,50 +6618,50 @@
    "id": "tt18246200",
    "title": "Teresa - Ein Leben zwischen Licht und Schatten",
    "seen": "2026-11-10",
-   "rating": 5.5,
-   "votes": 472
+   "rating": 5.4,
+   "votes": 473
   },
   "tetsuotheironman": {
    "id": "tt0096251",
    "title": "Tetsuo: The Iron Man",
    "seen": "2026-11-01",
    "rating": 6.9,
-   "votes": 29877
+   "votes": 29880
   },
   "teufel": {
    "id": "tt0066993",
    "title": "Die Teufel",
    "seen": "2026-11-29",
    "rating": 7.8,
-   "votes": 27430
+   "votes": 27471
   },
   "teufeldirectorscut": {
    "id": "tt0066993",
    "title": "Die Teufel - Director's Cut",
    "seen": "2026-11-04",
    "rating": 7.8,
-   "votes": 27430
+   "votes": 27471
   },
   "teufeltragtprada2": {
    "id": "tt33612209",
    "title": "Der Teufel trägt Prada 2",
    "seen": "2026-10-14",
    "rating": 6.3,
-   "votes": 125702
+   "votes": 125810
   },
   "thatswhytheladyisachamp": {
    "id": "tt32323252",
    "title": "That's Why The Lady Is A Champ",
    "seen": "2026-11-01",
    "rating": 6.6,
-   "votes": 19926
+   "votes": 19935
   },
   "therapiefurwikinger": {
    "id": "tt27817389",
    "title": "Therapie für Wikinger",
    "seen": "2026-10-14",
    "rating": 7.1,
-   "votes": 18810
+   "votes": 18820
   },
   "theyshotthepianoplayer": {
    "id": "tt11242654",
@@ -6675,7 +6675,7 @@
    "title": "Thomas Crown ist nicht zu fassen",
    "seen": "2026-10-23",
    "rating": 6.9,
-   "votes": 33026
+   "votes": 33030
   },
   "thomasmuntzereinfilmdeutschergeschichte": {
    "id": "tt0230875",
@@ -6739,42 +6739,42 @@
    "title": "Toy Story 5",
    "seen": "2026-11-01",
    "rating": 7.3,
-   "votes": 110113
+   "votes": 110290
   },
   "tracesofjustice": {
    "id": "tt38188218",
    "title": "Traces of Justice",
    "seen": "2026-10-18",
    "rating": 6.6,
-   "votes": 118
+   "votes": 119
   },
   "treciotoledreiabschiede": {
    "id": "tt35705184",
    "title": "TRE CIOTOLE - Drei Abschiede",
    "seen": "2026-11-05",
    "rating": 7,
-   "votes": 1597
+   "votes": 1600
   },
   "tributevonpanemcatchingfire": {
    "id": "tt1951264",
    "title": "Die Tribute von Panem - Catching Fire",
    "seen": "2026-10-20",
    "rating": 7.5,
-   "votes": 793858
+   "votes": 794339
   },
   "tributevonpanemmockingjayteil1": {
    "id": "tt1951265",
    "title": "Tribute von Panem - Mockingjay: Teil 1",
    "seen": "2026-11-03",
    "rating": 6.6,
-   "votes": 562864
+   "votes": 563276
   },
   "tributevonpanemmockingjayteil2": {
    "id": "tt1951266",
    "title": "Die Tribute von Panem - Mockingjay Teil 2",
    "seen": "2026-11-15",
    "rating": 6.6,
-   "votes": 429958
+   "votes": 430338
   },
   "tributevonpanemsunriseonthereaping": {
    "id": "tt32558705",
@@ -6782,7 +6782,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 7.5,
-   "votes": 37795
+   "votes": 41130
   },
   "tributevonpanemsunriseonthereapingenglmitut": {
    "id": "tt32558705",
@@ -6790,7 +6790,7 @@
    "year": 2026,
    "seen": "2026-11-23",
    "rating": 7.5,
-   "votes": 37795
+   "votes": 41130
   },
   "tributevonpanemsunriseonthereapingimax": {
    "id": null,
@@ -6818,7 +6818,7 @@
    "title": "Die Tribute Von Panem - The Ballad of Songbirds and Snakes",
    "seen": "2026-11-08",
    "rating": 6.6,
-   "votes": 200094
+   "votes": 200637
   },
   "tributevonpanemtheballadofsongbirdsundsnakes": {
    "id": "tt10545296",
@@ -6826,35 +6826,35 @@
    "year": 2023,
    "seen": "2026-11-17",
    "rating": 6.6,
-   "votes": 200094
+   "votes": 200637
   },
   "tributevonpanemthehungergames": {
    "id": "tt1392170",
    "title": "Tribute von Panem - The Hunger Games",
    "seen": "2026-10-14",
    "rating": 7.2,
-   "votes": 1109142
+   "votes": 1109710
   },
   "trilogieherrderringeteil13extendedversion": {
    "id": "tt0120737",
    "title": "Trilogie Herr der Ringe Teil 1-3 (Extended Version)",
    "seen": "2026-11-01",
    "rating": 8.9,
-   "votes": 2255346
+   "votes": 2255578
   },
   "tropcesttrop": {
    "id": "tt39215141",
    "title": "Trop C'est Trop",
    "seen": "2026-11-22",
    "rating": 6.7,
-   "votes": 26
+   "votes": 27
   },
   "tschick": {
    "id": "tt4911940",
    "title": "Tschick",
    "seen": "2026-11-20",
    "rating": 6.9,
-   "votes": 12304
+   "votes": 12306
   },
   "tunundlassen": {
    "id": null,
@@ -6875,7 +6875,7 @@
    "title": "Twilight - Biss zum Morgengrauen",
    "seen": "2026-10-25",
    "rating": 5.4,
-   "votes": 540113
+   "votes": 540184
   },
   "twoladieandagentleman": {
    "id": null,
@@ -6896,7 +6896,7 @@
    "title": "Über den Dächern von Nizza",
    "seen": "2026-11-18",
    "rating": 7.3,
-   "votes": 88171
+   "votes": 88180
   },
   "ubergang": {
    "id": "tt43666082",
@@ -6952,7 +6952,7 @@
    "title": "Unsafe",
    "seen": "2026-11-17",
    "rating": 6.5,
-   "votes": 126557
+   "votes": 126564
   },
   "unserearthousesneakpreview": {
    "id": null,
@@ -6986,21 +6986,21 @@
    "title": "Vaiana",
    "seen": "2026-11-14",
    "rating": 5.8,
-   "votes": 25343
+   "votes": 25413
   },
   "vaianaliveaction": {
    "id": "tt27419466",
    "title": "Vaiana - Live Action",
    "seen": "2026-10-22",
    "rating": 5.8,
-   "votes": 25343
+   "votes": 25413
   },
   "vaterland": {
    "id": "tt37304295",
    "title": "Vaterland",
    "seen": "2026-11-29",
    "rating": 7.4,
-   "votes": 5466
+   "votes": 5512
   },
   "vengeanceismine": {
    "id": "tt11650226",
@@ -7015,7 +7015,7 @@
    "year": 1927,
    "seen": "2026-11-19",
    "rating": 6.6,
-   "votes": 1074
+   "votes": 1078
   },
   "venuswars": {
    "id": "tt0135037",
@@ -7036,7 +7036,7 @@
    "year": 1960,
    "seen": "2026-11-29",
    "rating": 6.9,
-   "votes": 17936
+   "votes": 17939
   },
   "verfluchtnormal": {
    "id": "tt31514146",
@@ -7044,21 +7044,21 @@
    "year": 2026,
    "seen": "2026-11-27",
    "rating": 8.3,
-   "votes": 76181
+   "votes": 76344
   },
   "vergesseneinsel": {
    "id": "tt36583977",
    "title": "Die vergessene Insel",
    "seen": "2026-11-01",
    "rating": 7.4,
-   "votes": 12916
+   "votes": 12992
   },
   "veritydunklegeheimnisse": {
    "id": "tt32261958",
    "title": "Verity - Dunkle Geheimnisse",
    "seen": "2026-11-29",
    "rating": 6,
-   "votes": 41766
+   "votes": 42016
   },
   "veritydunklegeheimnissemxp2ddeutschmxp2d": {
    "id": null,
@@ -7073,7 +7073,7 @@
    "year": 2019,
    "seen": "2026-11-25",
    "rating": 6.9,
-   "votes": 46794
+   "votes": 46799
   },
   "vermessenemensch": {
    "id": "tt15420964",
@@ -7087,7 +7087,7 @@
    "title": "Das Verschwinden des Josef Mengele",
    "seen": "2026-10-20",
    "rating": 6.9,
-   "votes": 2200
+   "votes": 2201
   },
   "verwandten": {
    "id": "tt40924565",
@@ -7114,7 +7114,7 @@
    "title": "Vivaldi und ich",
    "seen": "2026-11-06",
    "rating": 7.1,
-   "votes": 2132
+   "votes": 2136
   },
   "voicesinmyhead": {
    "id": "tt24248436",
@@ -7142,28 +7142,28 @@
    "title": "V wie Vendetta",
    "seen": "2026-11-05",
    "rating": 8.1,
-   "votes": 1263039
+   "votes": 1263106
   },
   "wakeinfright": {
    "id": "tt0067541",
    "title": "Wake in Fright",
    "seen": "2026-11-29",
    "rating": 7.5,
-   "votes": 17055
+   "votes": 17060
   },
   "wakinglife": {
    "id": "tt0243017",
    "title": "Waking Life",
    "seen": "2026-11-07",
    "rating": 7.6,
-   "votes": 70173
+   "votes": 70174
   },
   "warmbodies": {
    "id": "tt1588173",
    "title": "Warm Bodies",
    "seen": "2026-11-24",
    "rating": 6.8,
-   "votes": 258395
+   "votes": 258410
   },
   "washabenwirgelacht": {
    "id": "tt43509005",
@@ -7198,7 +7198,7 @@
    "title": "The Weight - Im Goldrausch",
    "seen": "2026-11-27",
    "rating": 6.7,
-   "votes": 10652
+   "votes": 10734
   },
   "weihnachteninderpassageaufdersuchenachderweihnachtswerkstatt": {
    "id": null,
@@ -7226,7 +7226,7 @@
    "title": "Wenn die Gondeln Trauer tragen",
    "seen": "2026-10-14",
    "rating": 7.1,
-   "votes": 70094
+   "votes": 70103
   },
   "wersindsiedrsorge": {
    "id": "tt0055350",
@@ -7240,14 +7240,14 @@
    "title": "Westworld",
    "seen": "2026-10-31",
    "rating": 6.9,
-   "votes": 68652
+   "votes": 68661
   },
   "whalefall": {
    "id": "tt28535715",
    "title": "Whalefall",
    "seen": "2026-11-21",
    "rating": 6.6,
-   "votes": 11071
+   "votes": 11076
   },
   "whalefallmxp2ddeutschmxp2d": {
    "id": null,
@@ -7289,7 +7289,7 @@
    "title": "Wie angelt man sich einen Millionär",
    "seen": "2026-11-08",
    "rating": 6.8,
-   "votes": 27325
+   "votes": 27328
   },
   "wiederbegegnungenmiteinemfilmnuitetbrouillard": {
    "id": null,
@@ -7304,7 +7304,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 7.3,
-   "votes": 244
+   "votes": 245
   },
   "wienerbluestheloniestmanintown": {
    "id": "tt39382808",
@@ -7312,7 +7312,7 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 7.3,
-   "votes": 244
+   "votes": 245
   },
   "wieverhext": {
    "id": null,
@@ -7347,7 +7347,7 @@
    "title": "Wild Foxes",
    "seen": "2026-11-25",
    "rating": 6.7,
-   "votes": 445
+   "votes": 447
   },
   "wildhorsenine": {
    "id": "tt15799564",
@@ -7355,35 +7355,35 @@
    "year": 2026,
    "seen": "2026-11-29",
    "rating": 8.1,
-   "votes": 29071
+   "votes": 29678
   },
   "wildhorsenineoriginalmitdeutschenuntertiteln": {
    "id": "tt15799564",
    "title": "WILD HORSE NINE - original mit deutschen Untertiteln",
    "seen": "2026-11-16",
    "rating": 8.1,
-   "votes": 29071
+   "votes": 29678
   },
   "wildwood": {
    "id": "tt2056785",
    "title": "Wildwood",
    "seen": "2026-11-29",
    "rating": 8.6,
-   "votes": 34758
+   "votes": 35067
   },
   "willywonkaandthechocolatefactory": {
    "id": "tt0067992",
    "title": "Willy Wonka and the Chocolate Factory",
    "seen": "2026-11-29",
    "rating": 7.8,
-   "votes": 248697
+   "votes": 248730
   },
   "willywonkaunddieschokoladenfabrik": {
    "id": "tt0067992",
    "title": "Willy Wonka und die Schokoladenfabrik",
    "seen": "2026-11-29",
    "rating": 7.8,
-   "votes": 248697
+   "votes": 248730
   },
   "wirdasorchester": {
    "id": "tt39183481",
@@ -7426,7 +7426,7 @@
    "title": "The Witches",
    "seen": "2026-10-27",
    "rating": 6.8,
-   "votes": 60871
+   "votes": 60874
   },
   "woistannefrank": {
    "id": "tt3454424",
@@ -7462,7 +7462,7 @@
    "title": "The Worst Ones",
    "seen": "2026-11-09",
    "rating": 6.7,
-   "votes": 1564
+   "votes": 1566
   },
   "wovonsollenwirtraumen": {
    "id": "tt39292520",
@@ -7485,7 +7485,7 @@
    "title": "Der Wunderweltenbaum",
    "seen": "2026-10-28",
    "rating": 6.2,
-   "votes": 7328
+   "votes": 7391
   },
   "yehpremmolliya": {
    "id": null,
@@ -7499,8 +7499,8 @@
    "title": "You Can See Everything",
    "year": 2026,
    "seen": "2026-11-29",
-   "rating": 8.9,
-   "votes": 53059
+   "rating": 8.8,
+   "votes": 56405
   },
   "younghearts": {
    "id": "tt15245268",
@@ -7508,7 +7508,7 @@
    "year": 2024,
    "seen": "2026-11-20",
    "rating": 7.8,
-   "votes": 9945
+   "votes": 9950
   },
   "yukuunddieblumedeshimalaya": {
    "id": "tt19713112",
@@ -7529,14 +7529,14 @@
    "title": "Zauberhafte Schwestern",
    "seen": "2026-10-19",
    "rating": 6.4,
-   "votes": 131418
+   "votes": 131472
   },
   "zauberhafteschwestern2": {
    "id": "tt32588798",
    "title": "Zauberhafte Schwestern 2",
    "seen": "2026-10-21",
    "rating": 5.9,
-   "votes": 20753
+   "votes": 20823
   },
   "zeiseshortfilmslam": {
    "id": null,
@@ -7563,21 +7563,21 @@
    "title": "Zombie",
    "seen": "2026-10-30",
    "rating": 7.8,
-   "votes": 138569
+   "votes": 138574
   },
   "zombie2dayofthedead": {
    "id": "tt0088993",
    "title": "Zombie 2 - Day of the Dead",
    "seen": "2026-11-24",
    "rating": 7.1,
-   "votes": 81287
+   "votes": 81292
   },
   "zombie2dayofthedeaduncut": {
    "id": "tt0088993",
    "title": "Zombie 2 - Day of the Dead (Uncut)",
    "seen": "2026-11-04",
    "rating": 7.1,
-   "votes": 81287
+   "votes": 81292
   },
   "zuruckausdersommerpausepitchyourfriend": {
    "id": "tt0758781",
@@ -7598,8 +7598,8 @@
    "title": "zusammen ist man weniger getrennt.",
    "year": 2026,
    "seen": "2026-11-29",
-   "rating": 8.8,
-   "votes": 15
+   "rating": 8.5,
+   "votes": 16
   },
   "zustandundgelande": {
    "id": "tt11573800",
