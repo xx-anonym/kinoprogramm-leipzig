@@ -6,6 +6,9 @@ on:
       - 'scraper/**'
       - 'public/**'
       - 'hamburg/**'
+      - 'api/**'
+      - 'package.json'
+      - 'package-lock.json'
       - '.github/workflows/**'
       - '!public/data/**'
       - '!hamburg/public/data/**'
@@ -14,6 +17,7 @@ on:
       - 'scraper/**'
       - 'public/**'
       - 'hamburg/**'
+      - 'api/**'
 
 jobs:
   test:
@@ -31,5 +35,6 @@ jobs:
       - working-directory: scraper
         run: npm ci
 
+      # Enthält auch die Tests der Benachrichtigungs-Funktionen (test/alerts.test.js → ../api/)
       - working-directory: scraper
         run: npm test
