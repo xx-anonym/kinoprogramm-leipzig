@@ -758,13 +758,85 @@ a.time:hover {
   color: var(--muted);
 }
 
-.empty button {
+.empty button:not(.day) {
   margin-top: 10px;
   border: 1px solid var(--border);
   background: var(--surface);
   border-radius: 8px;
   padding: 6px 12px;
   cursor: pointer;
+}
+
+/* Keine Treffer: andere Tage oder Benachrichtigung */
+.jumps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.notify {
+  max-width: 26rem;
+  margin: 18px auto 0;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+}
+
+.notify p {
+  margin: 0 0 10px;
+}
+
+.notify-row {
+  display: flex;
+  gap: 8px;
+}
+
+.notify input[type='email'] {
+  flex: 1;
+  min-width: 0;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+.notify .notify-row button {
+  margin: 0;
+  flex: none;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.notify .notify-row button:disabled {
+  opacity: 0.6;
+}
+
+.notify .notify-small {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.notify-done {
+  max-width: 26rem;
+  margin: 14px auto 0;
+  color: var(--text);
+}
+
+/* Honigtopf gegen Bots: für Menschen unsichtbar */
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
 }
 
 /* Fuß */

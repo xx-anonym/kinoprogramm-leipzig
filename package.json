@@ -1,0 +1,12 @@
+{
+  "name": "kinoprogramm-api",
+  "private": true,
+  "description": "Vercel-Funktionen für die Mail-Benachrichtigungen (api/). Die Seiten selbst sind statisch (public/, hamburg/public/), der Scraper liegt in scraper/.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "nodemailer": "10.5.0"
+  }
+}

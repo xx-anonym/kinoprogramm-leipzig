@@ -11,6 +11,9 @@ import { CITIES } from './cities/index.js';
 const TEMPLATE = CITIES.leipzig.siteDir;
 const TEXT_FILES = new Set(['.html', '.js', '.css', '.svg', '.webmanifest', '.json', '.txt']);
 
+// Bleibt in allen Städten gleich: die Mail-Benachrichtigungen laufen über das Leipziger Vercel-Projekt.
+export const KEEP = ['https://kinoprogramm-leipzig.vercel.app/api/'];
+
 /** Ersetzungen je Stadt – die längeren zuerst. */
 export const SITE_TEXTS = {
   hamburg: [
@@ -41,7 +44,9 @@ export async function renderSite(cityId) {
       continue;
     }
     let text = content.toString('utf8');
+    KEEP.forEach((keep, i) => (text = text.split(keep).join(`\u0000${i}\u0000`)));
     for (const [from, to] of replacements) text = text.split(from).join(to);
+    KEEP.forEach((keep, i) => (text = text.split(`\u0000${i}\u0000`).join(keep)));
     files.set(path, Buffer.from(text, 'utf8'));
   }
   return files;

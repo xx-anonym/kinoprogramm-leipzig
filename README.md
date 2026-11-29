@@ -24,6 +24,9 @@ und die Seiten liegen kostenlos bei Vercel.
   „Best of Cinema“, „+ Filmgespräch …“) erscheinen als Etikett an der Uhrzeit
 - IMDb-Bewertung neben dem Filmtitel („IMDb 7,4“, verlinkt auf IMDb) – nur bei sicherer Zuordnung
   und ab 25 Stimmen
+- Suche ohne Treffer: Läuft der Film an einem anderen Tag oder unter „Demnächst“, gibt es Knöpfe
+  dorthin; läuft er nirgends, kann man sich per Mail benachrichtigen lassen, sobald er auftaucht
+  (siehe [Mail-Benachrichtigungen](#mail-benachrichtigungen))
 - Merkliste: Stern hinter jeder Vorstellung antippen, die gemerkten Vorstellungen stehen gesammelt
   hinter dem Stern-Symbol oben rechts (wird im Browser gespeichert, vergangene Tage verschwinden).
   Von dort lässt sich jede Vorstellung – oder alle auf einmal – in den Kalender übernehmen
@@ -98,10 +101,13 @@ scraper/                Node.js-Skript, das die Daten sammelt
   src/plz.js            Erzeugt public/plz.json (Postleitzahlen → Koordinaten, für den Umkreis)
   data/imdb.json        Zwischenspeicher: IMDb-Nummer und Bewertung je Film
   test/                 Tests mit echten Ausschnitten der Kino-Webseiten
+api/                    Vercel-Funktionen für die Mail-Benachrichtigungen (beide Städte, Projekt Leipzig)
+  _lib/alerts.js        Anmelden, Bestätigen, Abbestellen, stündlich benachrichtigen
 .github/workflows/
-  update.yml            Stündlich: Daten beider Städte holen, committen → Vercel veröffentlicht
+  update.yml            Stündlich: Daten beider Städte holen, committen → Vercel veröffentlicht;
+                        danach fällige Benachrichtigungen verschicken
   test.yml              Tests bei Änderungen am Scraper oder an den Seiten
-vercel.json             Vercel-Projekt Leipzig: liefert public/ aus
+vercel.json             Vercel-Projekt Leipzig: liefert public/ aus, dazu die Funktionen in api/
 hamburg/vercel.json     Vercel-Projekt Hamburg (Root Directory „hamburg“): liefert hamburg/public/ aus
 ```
 
@@ -124,6 +130,33 @@ Used with permission.“ (steht auch unten auf der Seite).
 - Die Bewertungen selbst (eine kleine Datei) werden einmal am Tag aufgefrischt.
 - Eine falsche Zuordnung lässt sich in `scraper/data/imdb.json` korrigieren: beim Film die `id`
   durch die richtige IMDb-Nummer (`tt…`) ersetzen oder `"id": null, "skip": true` eintragen.
+
+## Mail-Benachrichtigungen
+
+Findet die Suche nichts, bietet die Seite an: „Mail bekommen, sobald „…“ hier läuft?“
+
+1. `POST /api/alerts/subscribe` legt die Anmeldung an und schickt eine **Bestätigungsmail**
+   (Double-Opt-in – ohne Bestätigung passiert nichts). Höchstens 5 Anmeldungen pro Adresse und Tag,
+   30 pro Stunde insgesamt, Bestätigungsmail frühestens nach 10 Minuten erneut.
+2. Bestätigen und Abbestellen laufen über Links in der Mail; erst ein Knopf auf der Seite löst die
+   Aktion aus (Virenscanner in Postfächern öffnen Links von selbst).
+3. Nach jedem stündlichen Lauf ruft der Workflow `POST /api/alerts/notify` auf: Passt der Suchbegriff
+   (gleiche Regel wie die Suche der Seite) auf eine kommende Vorstellung, gibt es **eine** Mail mit den
+   Terminen, danach wird die Anmeldung gelöscht. Unbestätigte verschwinden nach 7 Tagen, alle
+   spätestens nach einem Jahr.
+
+Die Anmeldungen liegen in Supabase (Projekt „tauchlog“, eigener Bereich `kinoprogramm`, nicht über
+die API lesbar); die Funktionen `public.kino_alert_*` verlangen ein Geheimnis, das nur Vercel kennt.
+Umgebungsvariablen im Vercel-Projekt **kinoprogramm-leipzig**:
+
+| Variable | Inhalt |
+| --- | --- |
+| `SUPABASE_URL`, `SUPABASE_KEY` | Adresse und öffentlicher Schlüssel (publishable) des Supabase-Projekts |
+| `ALERT_SECRET` | Geheimnis aus `kinoprogramm.config` (Schlüssel `secret`) |
+| `GMAIL_USER` | Gmail-Adresse, von der die Mails kommen |
+| `GMAIL_APP_PASSWORD` | [App-Passwort](https://myaccount.google.com/apppasswords) dieses Kontos (braucht Bestätigung in zwei Schritten) |
+
+Solange eine Variable fehlt, zeigt die Seite das Formular nicht an (`GET /api/alerts/status`).
 
 ## Umkreis-Filter
 

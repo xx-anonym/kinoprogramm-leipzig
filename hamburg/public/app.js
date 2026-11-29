@@ -6,6 +6,11 @@ const LATER = 'later'; // "Demnächst": alles nach den angezeigten Tagen (Vorpre
 const LATER_PER_ROW = 3; // dort je Kino und Film zunächst nur die ersten Termine
 const STORAGE_KEY = 'kinoprogramm-hamburg:v1';
 const BOOKMARK_KEY = 'kinoprogramm-hamburg:merkliste';
+const EMAIL_KEY = 'kinoprogramm-hamburg:email';
+const CITY = 'hamburg'; // für Hamburg ersetzt scraper/src/sites.js Stadtnamen
+const CITY_NAME = 'Hamburg';
+// Mail-Benachrichtigungen: eine Server-Adresse für alle Städte (api/ im Hauptverzeichnis des Repositorys)
+const ALERT_API = 'https://kinoprogramm-leipzig.vercel.app/api/alerts';
 const STAR_SVG =
   '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3-4.6-4.5 6.4-.9z"/></svg>';
 const CALENDAR_SVG =
@@ -217,16 +222,19 @@ function radiusNote() {
   return state.radius ? 'Luftlinie, nach Entfernung sortiert' : 'Kinos nach Entfernung sortiert (Luftlinie)';
 }
 
+const queryTokens = () => fold(state.query).split(/\s+/).filter(Boolean);
+
+/** Passt die Vorstellung zur Suche? (Titel, Fassung, 3D, Veranstaltung) – gleiche Regel wie api/_lib/alerts.js */
+function matchesQuery(show, tokens) {
+  if (!tokens.length) return true;
+  const haystack = fold(`${state.data.films[show.film]?.title ?? ''} ${show.version ?? ''} ${(show.extras || []).join(' ')} ${show.label ?? ''}`);
+  return tokens.every((t) => haystack.includes(t));
+}
+
 function visibleShows() {
-  const { data, query } = state;
-  const tokens = fold(query).split(/\s+/).filter(Boolean);
+  const tokens = queryTokens();
   const now = berlinNow();
-  return data.shows.filter((s) => {
-    if (!inSelectedDay(s) || isExcluded(s.cinema) || !matchesTime(s, now)) return false;
-    if (!tokens.length) return true;
-    const haystack = fold(`${data.films[s.film]?.title ?? ''} ${s.version ?? ''} ${(s.extras || []).join(' ')} ${s.label ?? ''}`);
-    return tokens.every((t) => haystack.includes(t));
-  });
+  return state.data.shows.filter((s) => inSelectedDay(s) && !isExcluded(s.cinema) && matchesTime(s, now) && matchesQuery(s, tokens));
 }
 
 function groupBy(items, keyFn) {
@@ -695,18 +703,123 @@ function renderFilterPanel() {
   toggle.classList.toggle('active', shown !== total);
 }
 
+// ---------- Benachrichtigen, sobald ein Film läuft ----------
+
+let alertStatus = null; // null: unbekannt · 'loading' · true/false: Formular anbieten?
+const notifyMessages = new Map(); // Suchbegriff → Rückmeldung nach dem Absenden
+
+function ensureAlertStatus() {
+  if (alertStatus !== null) return;
+  alertStatus = 'loading';
+  fetch(`${ALERT_API}/status`)
+    .then((res) => (res.ok ? res.json() : { enabled: false }))
+    .then((j) => {
+      alertStatus = Boolean(j.enabled);
+    })
+    .catch(() => {
+      alertStatus = false;
+    })
+    .finally(renderProgram);
+}
+
+function notifyBox(query) {
+  const done = notifyMessages.get(fold(query));
+  if (done) return `<p class="notify-done" role="status">${escapeHtml(done)}</p>`;
+  if (alertStatus !== true) {
+    ensureAlertStatus();
+    return '';
+  }
+  let email = '';
+  try {
+    email = localStorage.getItem(EMAIL_KEY) || '';
+  } catch {
+    /* privater Modus */
+  }
+  return `<form class="notify" data-notify>
+    <p>Mail bekommen, sobald „${escapeHtml(query)}“ hier läuft?</p>
+    <div class="notify-row">
+      <input type="email" name="email" required maxlength="254" placeholder="deine@mail.de" autocomplete="email" value="${escapeHtml(email)}" aria-label="E-Mail-Adresse" />
+      <button type="submit">Benachrichtigen</button>
+    </div>
+    <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <p class="notify-small">Zuerst kommt eine Mail zum Bestätigen. Danach höchstens eine Benachrichtigung – dann wird die Adresse gelöscht.</p>
+  </form>`;
+}
+
+const NOTIFY_TEXT = {
+  pending: (email) => `Fast geschafft: Eine Mail an ${email} ist unterwegs. Bitte bestätige den Link darin – sonst passiert nichts.`,
+  wait: () => 'Die Bestätigungsmail ist schon unterwegs – schau auch im Spam-Ordner nach.',
+  active: () => 'Ist schon eingerichtet – du bekommst eine Mail, sobald der Film läuft.',
+  limit: () => 'Gerade zu viele Anmeldungen – bitte später noch einmal versuchen.',
+};
+
+async function submitNotify(form) {
+  const query = state.query.trim();
+  const email = form.email.value.trim();
+  const button = form.querySelector('button');
+  button.disabled = true;
+  button.textContent = 'Sende …';
+  try {
+    localStorage.setItem(EMAIL_KEY, email);
+  } catch {
+    /* privater Modus */
+  }
+  let message;
+  try {
+    const res = await fetch(`${ALERT_API}/subscribe`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email, query, city: CITY, website: form.website.value }),
+    });
+    const data = await res.json().catch(() => ({}));
+    message = NOTIFY_TEXT[data.status]?.(email) ?? data.error;
+  } catch {
+    message = 'Keine Verbindung – bitte später noch einmal versuchen.';
+  }
+  notifyMessages.set(fold(query), message || 'Das hat leider nicht geklappt. Bitte später noch einmal versuchen.');
+  renderProgram();
+}
+
+/** Keine Treffer: Läuft der gesuchte Film an anderen Tagen? Sonst Benachrichtigung anbieten. */
+function renderEmpty() {
+  const filtered = state.query || state.hidden.size || state.outside.size || state.from || state.until;
+  const reset = filtered ? '<button type="button" data-reset>Filter zurücksetzen</button>' : '';
+  const query = state.query.trim();
+  const tokens = queryTokens();
+  if (query.length >= 3 && tokens.length) {
+    const now = berlinNow();
+    const upcoming = state.data.shows.filter(
+      (s) => (s.date > now.date || (s.date === now.date && s.time >= now.time)) && matchesQuery(s, tokens),
+    );
+    const reachable = upcoming.filter((s) => !isExcluded(s.cinema));
+    const last = lastShownDay();
+    const days = [...new Set(reachable.filter((s) => s.date <= last).map((s) => s.date))].sort();
+    const jumps = [
+      ...days.map((d) => `<button type="button" class="day" data-jump="${d}">${dayLabel(d, state.today)}<small>${shortDate(d)}</small></button>`),
+      ...(reachable.some(isLater) ? [`<button type="button" class="day day-later" data-jump="${LATER}">Demnächst</button>`] : []),
+    ];
+    if (jumps.length) {
+      return `<div class="empty"><p>„${escapeHtml(query)}“ läuft hier:</p><p class="jumps">${jumps.join('')}</p>${reset}</div>`;
+    }
+    if (upcoming.length) {
+      return `<div class="empty"><p>„${escapeHtml(query)}“ läuft nur in Kinos, die gerade ausgeblendet sind.</p>${reset}</div>`;
+    }
+    return `<div class="empty"><p>„${escapeHtml(query)}“ läuft gerade nirgends in ${CITY_NAME}.</p>${notifyBox(query)}</div>`;
+  }
+  const none = state.day === LATER ? 'Noch keine späteren Termine bekannt.' : 'Für diesen Tag sind noch keine Vorstellungen bekannt.';
+  return `<div class="empty">
+    <p>${filtered ? `Keine passenden Vorstellungen ${state.day === LATER ? 'in den nächsten Wochen' : 'an diesem Tag'}.` : none}</p>
+    ${reset}
+  </div>`;
+}
+
 function renderProgram() {
   if (!state.data) return;
   const now = berlinNow();
   const shows = visibleShows();
   const main = $('#program');
   if (!shows.length) {
-    const filtered = state.query || state.hidden.size || state.outside.size || state.from || state.until;
-    const none = state.day === LATER ? 'Noch keine späteren Termine bekannt.' : 'Für diesen Tag sind noch keine Vorstellungen bekannt.';
-    main.innerHTML = `<div class="empty">
-      <p>${filtered ? `Keine passenden Vorstellungen ${state.day === LATER ? 'in den nächsten Wochen' : 'an diesem Tag'}.` : none}</p>
-      ${filtered ? '<button type="button" data-reset>Filter zurücksetzen</button>' : ''}
-    </div>`;
+    main.innerHTML = renderEmpty();
     return;
   }
   const note =
@@ -841,6 +954,13 @@ function bindEvents() {
     }, 120);
   });
 
+  $('#program').addEventListener('submit', (e) => {
+    const form = e.target.closest('form[data-notify]');
+    if (!form) return;
+    e.preventDefault();
+    submitNotify(form);
+  });
+
   $('#filter-toggle').addEventListener('click', () => {
     const panel = $('#filter-panel');
     panel.hidden = !panel.hidden;
@@ -891,6 +1011,13 @@ function bindEvents() {
       toggleBookmark(star.dataset.star);
       return;
     }
+    const jump = e.target.closest('[data-jump]');
+    if (jump) {
+      state.day = jump.dataset.jump;
+      render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
     const expand = e.target.closest('[data-expand]');
     if (expand) {
       state.expanded.add(expand.dataset.expand);
@@ -930,6 +1057,12 @@ async function init() {
   renderBookmarkToggle();
   state.today = berlinNow().date;
   state.day = state.today;
+  // Link aus der Benachrichtigungs-Mail: ?q=Filmtitel
+  const q = new URLSearchParams(window.location.search).get('q');
+  if (q) {
+    state.query = q.slice(0, 100);
+    $('#search').value = state.query;
+  }
   bindEvents();
   try {
     const res = await fetch('data/program.json', { cache: 'no-cache' });
