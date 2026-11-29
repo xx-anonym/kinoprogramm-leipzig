@@ -97,5 +97,5 @@ jobs:
           steps.leipzig.outcome == 'failure' || steps.hamburg.outcome == 'failure' ||
           steps.leipzig.outputs.alert == 'true' || steps.hamburg.outputs.alert == 'true'
         run: |
-          echo "::error::Leipzig: ${{ steps.leipzig.outcome }}, ${{ steps.hamburg.outcome }} – Leipzig: ${{ steps.leipzig.outputs.problems || '?' }}, Hamburg: ${{ steps.hamburg.outputs.problems || '?' }} Kino(s) mit Problemen. Details in der Zusammenfassung dieses Laufs."
+          echo "::error::Leipzig: ${{ steps.leipzig.outcome }}, ${{ steps.leipzig.outputs.problems || '?' }} Kino(s) mit Problemen – Hamburg: ${{ steps.hamburg.outcome }}, ${{ steps.hamburg.outputs.problems || '?' }} Kino(s) mit Problemen. Details in der Zusammenfassung dieses Laufs."
           exit 1
