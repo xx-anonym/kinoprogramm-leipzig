@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:00:53.788Z",
+  "generatedAt": "2026-11-29T06:00:57.054Z",
   "days": ["2026-11-29","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":115},
@@ -64,7 +64,7 @@
     "heimsuchungeinejahrhundertgeschichte": {"title":"Heimsuchung - Eine Jahrhundertgeschichte","duration":120,"original":"Heimsuchung","year":2026,"imdb":{"id":"tt38805050","rating":6.6,"votes":393}},
     "heleneweigelrevolutionarinimrampenlicht": {"title":"Helene Weigel - Revolutionärin im Rampenlicht","duration":106},
     "hokum": {"title":"Hokum","duration":107,"imdb":{"id":"tt35672862","rating":6.6,"votes":81824}},
-    "howtorobabank": {"title":"How to Rob a Bank","duration":122,"year":2026,"imdb":{"id":"tt35866986","rating":6.5,"votes":5610}},
+    "howtorobabank": {"title":"How to Rob a Bank","duration":122,"imdb":{"id":"tt35866986","rating":6.5,"votes":5610}},
     "iammartinparr": {"title":"I am Martin Parr","duration":70,"imdb":{"id":"tt33985496","rating":7.2,"votes":327}},
     "iplayrocky": {"title":"I Play Rocky","duration":128,"year":2026,"imdb":{"id":"tt11995650","rating":8.2,"votes":12852}},
     "inthenguyenkitchen": {"title":"In the Nguyen Kitchen","imdb":{"id":"tt31047957","rating":6.3,"votes":189}},
@@ -87,7 +87,7 @@
     "naza": {"title":"Naza","duration":78,"imdb":{"id":"tt44766123","rating":8.4,"votes":8146}},
     "nmixx1stworldtourepisode1zerofrontierfinaleinincheonliveviewing": {"title":"NMIXX 1st World Tour <Episode 1: Zero Frontier> Finale in Incheon: Live Viewing"},
     "othermommy": {"title":"Other Mommy","imdb":{"id":"tt36586020","rating":5.3,"votes":28754}},
-    "przepisnaswietatheperfectholidayrecipe": {"title":"Przepis na swieta (The Perfect Holiday Recipe)","duration":95,"original":"Prescription: Murder","year":1969,"imdb":{"id":"tt35840784","rating":5.3,"votes":110}},
+    "przepisnaswietatheperfectholidayrecipe": {"title":"Przepis na swieta (The Perfect Holiday Recipe)","duration":100,"original":"Przepis na Święta","imdb":{"id":"tt35840784","rating":5.3,"votes":110}},
     "pulpfiction": {"title":"Pulp Fiction","duration":154,"imdb":{"id":"tt0110912","rating":8.8,"votes":2485980}},
     "sacrifice": {"title":"Sacrifice","duration":101,"imdb":{"id":"tt32268992","rating":5,"votes":7936}},
     "saintnicholasandthelostletterukromeu": {"title":"Saint Nicholas and the Lost Letter (ukr. OmeU)","duration":91},
