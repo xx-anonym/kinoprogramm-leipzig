@@ -9,7 +9,8 @@ Schnickschnack. Zwei Seiten, gleicher Aufbau, gemeinsamer Code:
 Die Daten werden **stündlich** automatisch aktualisiert (GitHub Actions, angestoßen von cron-job.org)
 und die Seiten liegen kostenlos bei Vercel.
 
-- Tagesauswahl für die nächsten 7 Tage
+- Tagesauswahl für die nächsten 7 Tage, dahinter „Demnächst“: Filme, Vorpremieren und
+  Sondervorstellungen, die erst später laufen und schon im Vorverkauf sind (bis zu 60 Tage voraus)
 - Ansicht **nach Kino** oder **nach Film** („Wo läuft der Film noch?“ per Klick auf den Titel)
 - Kinos ein-/ausblenden und Beginn eingrenzen („ab 18:00“, „bis 20:00“, „ab jetzt“) – wird im
   Browser gemerkt; Suche nach Titel oder Fassung (z. B. „omu“)
@@ -24,7 +25,10 @@ und die Seiten liegen kostenlos bei Vercel.
 - IMDb-Bewertung neben dem Filmtitel („IMDb 7,4“, verlinkt auf IMDb) – nur bei sicherer Zuordnung
   und ab 25 Stimmen
 - Merkliste: Stern hinter jeder Vorstellung antippen, die gemerkten Vorstellungen stehen gesammelt
-  hinter dem Stern-Symbol oben rechts (wird im Browser gespeichert, vergangene Tage verschwinden)
+  hinter dem Stern-Symbol oben rechts (wird im Browser gespeichert, vergangene Tage verschwinden).
+  Von dort lässt sich jede Vorstellung – oder alle auf einmal – in den Kalender übernehmen
+  (.ics-Datei für iPhone, Mac, Outlook; auf Android direkt Google Kalender), mit Erinnerung eine
+  Stunde vorher
 - Glücksrad (Knopf unten auf der Seite oder Strg+Ü / ⌘+Ü)
 - Hell/Dunkel je nach Systemeinstellung, optimiert fürs Handy; lässt sich als App auf den
   Home-Bildschirm legen und zeigt offline das zuletzt geladene Programm

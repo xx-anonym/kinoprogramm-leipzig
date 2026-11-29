@@ -19,7 +19,8 @@ const sources = {
     { date: TODAY, time: '20:00', title: 'ALTE LIEBE' }, // doppelt
     { date: TODAY, time: '17:00', title: 'Digger (OmU)', url: 'https://a.example/digger' },
     { date: '2026-10-04', time: '20:00', title: 'Gestern' },
-    { date: '2026-10-13', time: '20:00', title: 'Zu weit in der Zukunft' },
+    { date: '2026-11-20', time: '20:00', title: 'Vorpremiere im Vorverkauf' }, // nach der Woche → "Demnächst"
+    { date: '2026-12-24', time: '20:00', title: 'Zu weit in der Zukunft' },
   ],
   other: async () => [
     { date: '2026-10-06', time: '20:00', title: 'Alte Liebe' },
@@ -39,7 +40,7 @@ test('Vorstellungen werden gefiltert, vereinheitlicht und sortiert', async () =>
 
   const byId = Object.fromEntries(data.cinemas.map((c) => [c.id, c]));
   assert.equal(byId.a.status, 'ok');
-  assert.equal(byId.a.shows, 2);
+  assert.equal(byId.a.shows, 3);
   assert.equal(byId.b.status, 'error');
   assert.match(byId.b.message, /HTTP 503/);
   assert.equal(byId.c.status, 'ok');
@@ -55,7 +56,9 @@ test('Vorstellungen werden gefiltert, vereinheitlicht und sortiert', async () =>
   );
   // Nur http(s)-Links
   assert.equal(data.shows.find((s) => s.cinema === 'a' && s.film === 'alteliebe').url, undefined);
-  assert.ok(!data.shows.some((s) => s.date < TODAY || s.date > data.days.at(-1)));
+  assert.ok(!data.shows.some((s) => s.date < TODAY));
+  // Die Woche der Seite bleibt bei 8 Tagen, Vorverkauf dahinter bis zu 60 Tage voraus
+  assert.deepEqual(data.shows.filter((s) => s.date > data.days.at(-1)).map((s) => s.film), ['vorpremiereimvorverkauf']);
   const order = data.shows.map((s) => `${s.date} ${s.time}`);
   assert.deepEqual(order, [...order].sort());
 });

@@ -24,6 +24,8 @@ import { kinozeit } from './sources/kinozeit.js';
 
 /** Heute + 7 Tage, damit die Seite auch am Folgetag noch eine volle Woche zeigt. */
 export const DAYS = 8;
+/** So weit voraus bleiben Vorstellungen erhalten – für "Demnächst" (Vorpremieren, Vorverkauf). */
+export const AHEAD_DAYS = 60;
 
 export const SOURCES = { cinestar, cinetixx, passage, schauburg, cineprog, ical, kinoheld, kinozeit };
 
@@ -52,9 +54,7 @@ export const ALERT_AFTER_MS = 110 * 60 * 1000;
 export const ALERT_REPEAT_MS = 20 * 60 * 60 * 1000;
 
 /** Bereinigt die Rohdaten einer Quelle: Titel/Fassung trennen, Zeitraum filtern. */
-function normalizeShows(rawShows, cinemaId, days) {
-  const first = days[0];
-  const last = days[days.length - 1];
+function normalizeShows(rawShows, cinemaId, { first, last }) {
   const result = [];
   for (const raw of rawShows) {
     if (!raw?.date || !raw?.time || raw.date < first || raw.date > last) continue;
@@ -146,7 +146,7 @@ async function fetchPrimary(config, context, fetchOne) {
 }
 
 /** Vorstellungen eines Kinos aus dem letzten Lauf (falls heute alle Quellen ausfallen). */
-function previousShows(previous, cinemaId, days) {
+function previousShows(previous, cinemaId, range) {
   if (!previous?.shows) return [];
   const films = previous.films ?? {};
   return normalizeShows(
@@ -157,7 +157,7 @@ function previousShows(previous, cinemaId, days) {
         return { ...s, title: film.title ?? s.film, duration: film.duration, originalTitle: film.original, year: film.year };
       }),
     cinemaId,
-    days,
+    range,
   );
 }
 
@@ -192,6 +192,8 @@ export async function collect({
   ratings = new Map(), // IMDb-Bewertungen je Film (aus scraper/data/imdb.json)
 }) {
   const days = Array.from({ length: DAYS }, (_, i) => addDays(today, i));
+  // Gespeichert wird weiter voraus als die Woche der Seite – für "Demnächst"
+  const range = { first: today, last: addDays(today, AHEAD_DAYS - 1) };
   const nowTime = berlinTime(now);
   const context = { today, days, nowTime };
 
@@ -210,12 +212,12 @@ export async function collect({
     try {
       const { raw, fallbackReason } = await fetchRaw(cinema.source, context, sources);
       if (fallbackReason) base.source = `${label(cinema.source.fallback)} (Ersatz – ${label(cinema.source)} nicht erreichbar)`;
-      const shows = normalizeShows(raw, cinema.id, days);
+      const shows = normalizeShows(raw, cinema.id, range);
       // Gar nichts gefunden, obwohl beim letzten Abruf noch kommende Vorstellungen angekündigt waren?
       // Dann hat sich vermutlich die Webseite geändert – lieber die alten Daten behalten und Alarm
       // schlagen. (Waren nur noch heutige, schon begonnene übrig, ist "nichts" dagegen normal.)
       if (raw.length === 0) {
-        const old = previousShows(previous, cinema.id, days);
+        const old = previousShows(previous, cinema.id, range);
         if (old.some((s) => s.date > today || (s.date === today && s.time > nowTime))) {
           return {
             cinema: { ...base, status: 'stale', message: 'Keine Vorstellungen gefunden – hat sich die Webseite des Kinos geändert?' },
@@ -225,7 +227,7 @@ export async function collect({
       }
       return { cinema: { ...base, status: 'ok' }, shows };
     } catch (err) {
-      const old = previousShows(previous, cinema.id, days);
+      const old = previousShows(previous, cinema.id, range);
       return { cinema: { ...base, status: old.length ? 'stale' : 'error', message: errorMessage(err) }, shows: old };
     }
   });

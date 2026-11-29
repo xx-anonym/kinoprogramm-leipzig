@@ -170,6 +170,37 @@ select {
   opacity: 0.85;
 }
 
+/* "Demnächst": Vorverkauf nach der Woche */
+.day-later:not([aria-pressed='true']) {
+  border-style: dashed;
+}
+
+.later-note {
+  margin: 4px 0 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.time .date {
+  font-weight: 600;
+}
+
+.more {
+  border: 0;
+  background: none;
+  padding: 4px 2px;
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.more:hover,
+.more:focus-visible {
+  color: var(--text);
+}
+
 .controls {
   padding-top: 12px;
 }
@@ -516,11 +547,13 @@ a.time:hover {
 }
 
 .star,
+.cal,
 .bm-toggle {
   -webkit-tap-highlight-color: transparent;
 }
 
-.star {
+.star,
+.cal {
   border: 0;
   background: none;
   padding: 6px 4px;
@@ -535,7 +568,8 @@ a.time:hover {
     transform 0.15s;
 }
 
-.star svg {
+.star svg,
+.cal svg {
   width: 15px;
   height: 15px;
   fill: none;
@@ -561,6 +595,21 @@ a.time:hover {
 
 .star:active {
   transform: scale(1.25);
+}
+
+/* In den Kalender (Merkliste) */
+.cal {
+  opacity: 0.75;
+}
+
+.cal:hover,
+.cal:focus-visible {
+  opacity: 1;
+  color: var(--accent);
+}
+
+.cal:active {
+  transform: scale(1.15);
 }
 
 .bm-toggle {
@@ -684,6 +733,7 @@ a.time:hover {
 }
 
 .bm-actions button {
+  margin-left: 6px;
   border: 1px solid var(--border);
   background: var(--surface-2);
   border-radius: 6px;
