@@ -1,6 +1,13 @@
 {
- "ratingsUpdated": "2026-11-29T20:01:01.926Z",
+ "ratingsUpdated": "2026-11-29T23:40:00.661Z",
  "films": {
+  "100jahrebauhausdessauthingstocome": {
+   "id": null,
+   "title": "100 Jahre Bauhaus Dessau: THINGS TO COME",
+   "checked": "2026-11-29",
+   "attempts": 1,
+   "seen": "2026-11-29"
+  },
   "100jahrebauhausdessauuncreditedfilmendebauhauslerinnen": {
    "id": null,
    "title": "100 Jahre Bauhaus Dessau: UNCREDITED - FILMENDE BAUHÄUSLERINNEN",
@@ -1016,6 +1023,14 @@
    "skip": true,
    "title": "Carmen - Bizet (Royal Ballet & Opera 2026/27 live)",
    "seen": "2026-11-10"
+  },
+  "carriedessatansjungstetochter": {
+   "id": "tt0074285",
+   "title": "Carrie - Des Satans Jüngste Tochter",
+   "year": 1976,
+   "seen": "2026-11-29",
+   "rating": 7.4,
+   "votes": 239316
   },
   "catli2": {
    "id": "tt49514466",
@@ -2520,6 +2535,13 @@
    "seen": "2026-11-29",
    "rating": 7.3,
    "votes": 280330
+  },
+  "grossequiznachtbymonkeyquizsavoy": {
+   "id": null,
+   "title": "Die große Quiznacht by Monkey-Quiz (Savoy)",
+   "checked": "2026-11-29",
+   "attempts": 1,
+   "seen": "2026-11-29"
   },
   "grosseskinoderpateteili": {
    "id": null,
@@ -4883,6 +4905,13 @@
    "rating": 7.2,
    "votes": 14689
   },
+  "nightwatchdamonendervergangenheit": {
+   "id": "tt6318608",
+   "title": "Nightwatch: Dämonen der Vergangenheit",
+   "seen": "2026-11-29",
+   "rating": 5.8,
+   "votes": 4729
+  },
   "nightwatchnachtwache": {
    "id": "tt0110631",
    "title": "Nightwatch - Nachtwache",
@@ -5529,9 +5558,9 @@
   "quizlaborleipzig": {
    "id": null,
    "title": "Quizlabor Leipzig",
-   "checked": "2026-11-09",
-   "attempts": 3,
-   "seen": "2026-11-09"
+   "checked": "2026-11-29",
+   "attempts": 4,
+   "seen": "2026-11-29"
   },
   "ramayanariseofalegend": {
    "id": "tt27988879",
@@ -6655,6 +6684,14 @@
    "seen": "2026-11-01",
    "rating": 6.6,
    "votes": 19935
+  },
+  "thelmarachewarniesusser": {
+   "id": "tt23778968",
+   "title": "Thelma - Rache war nie Süsser",
+   "year": 2024,
+   "seen": "2026-11-29",
+   "rating": 6.9,
+   "votes": 30620
   },
   "therapiefurwikinger": {
    "id": "tt27817389",
