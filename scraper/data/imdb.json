@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-11-30T16:00:57.179Z",
+ "ratingsUpdated": "2026-11-30T17:01:01.700Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -493,6 +493,19 @@
    ],
    "released": 2026
   },
+  "amoreundbasta": {
+   "id": "tt36284371",
+   "title": "Amore und Basta!",
+   "year": 2026,
+   "names": [
+    "Love in Separate Beds",
+    "2 cuori e 2 capanne"
+   ],
+   "released": 2025,
+   "seen": "2026-11-30",
+   "rating": 5.9,
+   "votes": 368
+  },
   "andereseite": {
    "id": "tt42373658",
    "title": "Die andere Seite",
@@ -944,6 +957,17 @@
    "checked": "2026-10-11",
    "attempts": 1,
    "seen": "2026-10-17"
+  },
+  "behemothstuckeeineslebens": {
+   "id": "tt36415529",
+   "title": "Behemoth! Stücke eines Lebens",
+   "names": [
+    "Behemoth!"
+   ],
+   "released": 2026,
+   "seen": "2026-11-30",
+   "rating": 7.2,
+   "votes": 633
   },
   "benimana": {
    "id": "tt38820979",
@@ -3312,7 +3336,7 @@
    "title": "Eternity - Florentina Holzinger",
    "checked": "2026-11-25",
    "attempts": 2,
-   "seen": "2026-11-29"
+   "seen": "2026-11-30"
   },
   "europapassage": {
    "id": "tt23471494",
@@ -4327,7 +4351,7 @@
    "title": "Hadoota (arab. OmeU)",
    "checked": "2026-11-29",
    "attempts": 4,
-   "seen": "2026-11-29"
+   "seen": "2026-11-30"
   },
   "hailmary": {
    "id": "tt6788512",
@@ -4933,6 +4957,17 @@
     "Holy Wood Dust"
    ],
    "released": 2026
+  },
+  "holywooddustdaslebenderheiligenbaume": {
+   "id": "tt39567879",
+   "title": "Holy Wood Dust - Das Leben der Heiligen Bäume",
+   "names": [
+    "Holy Wood Dust"
+   ],
+   "released": 2026,
+   "seen": "2026-11-30",
+   "rating": 6.7,
+   "votes": 30
   },
   "hope": {
    "id": "tt27369017",
@@ -5663,6 +5698,17 @@
     "Juste une illusion"
    ],
    "released": 2026
+  },
+  "kalendergirls": {
+   "id": "tt0337909",
+   "title": "Kalender Girls",
+   "names": [
+    "Calendar Girls"
+   ],
+   "released": 2003,
+   "seen": "2026-11-30",
+   "rating": 6.9,
+   "votes": 28613
   },
   "kalteherz": {
    "id": "tt0042627",
@@ -7309,6 +7355,18 @@
    "checked": "2026-11-25",
    "attempts": 2,
    "seen": "2026-11-30"
+  },
+  "meinefrauunsereschwiegertochterundichenglmitut": {
+   "id": "tt34966140",
+   "title": "Meine Frau, unsere Schwiegertochter und ich - engl. mit UT",
+   "year": 2026,
+   "names": [
+    "Focker In-Law"
+   ],
+   "released": 2026,
+   "seen": "2026-11-30",
+   "rating": 6.3,
+   "votes": 3882
   },
   "meinersterkinobesuchedmundundluziewinterabenteuer": {
    "id": null,
@@ -9672,7 +9730,7 @@
    "title": "Saint Nicholas and the Lost Letter (ukr. OmeU)",
    "checked": "2026-11-29",
    "attempts": 2,
-   "seen": "2026-11-29"
+   "seen": "2026-11-30"
   },
   "saintsaenssamsonetdalila": {
    "id": null,
@@ -10827,6 +10885,18 @@
     "Suspiria"
    ],
    "released": 1977
+  },
+  "synonymes": {
+   "id": "tt7016254",
+   "title": "Synonymes",
+   "names": [
+    "Synonyms",
+    "Synonymes"
+   ],
+   "released": 2019,
+   "seen": "2026-11-30",
+   "rating": 6.3,
+   "votes": 6647
   },
   "tabalugaderfilm": {
    "id": "tt5817548",
