@@ -146,7 +146,8 @@ Findet die Suche nichts, bietet die Seite an: „Mail bekommen, sobald „…“
 4. In der Mail: „Bei weiteren Terminen wieder benachrichtigen“ (`/api/alerts/again`). Dann kommt die
    nächste Mail, sobald Termine auftauchen, die noch nicht gemeldet wurden – mit nur diesen Terminen.
    Ohne Klick wird die Anmeldung 30 Tage nach der Benachrichtigung gelöscht, unbestätigte nach 7 Tagen,
-   alle spätestens nach einem Jahr.
+   alle übrigen spätestens nach einem Jahr (Watchlists ausgenommen, siehe unten).
+   Die Regel steht an einer Stelle: `kinoprogramm.cleanup()` in Supabase.
 
 Die Anmeldungen liegen in Supabase (Projekt „tauchlog“, eigener Bereich `kinoprogramm`, nicht über
 die API lesbar); die Funktionen `public.kino_alert_*` verlangen ein Geheimnis, das nur Vercel kennt.
@@ -166,8 +167,9 @@ Solange eine Variable fehlt, zeigt die Seite das Formular nicht an (`GET /api/al
 Nur über das Tastenkürzel öffnet sich ein Dialog (`public/watchlist.js`): Letterboxd-Export
 (`watchlist.csv`, Spalten „Name“ und „Year“) hochladen, sofort sehen, was davon schon läuft, und
 sich per Mail benachrichtigen lassen. Eine Watchlist ist eine Anmeldung mit allen Filmen (Spalte
-`titles`); sie bleibt aktiv und meldet jeden Film, sobald er ins Programm kommt (fällt er heraus und
-kommt wieder, erneut). Eine neue Liste ersetzt die alte erst nach erneuter Bestätigung.
+`titles`); sie bleibt unbegrenzt aktiv, bis sie abbestellt wird, und meldet jeden Film, sobald er ins
+Programm kommt (fällt er heraus und kommt wieder, erneut). Eine neue Liste ersetzt die alte erst nach
+erneuter Bestätigung.
 
 Abgleich (`api/_lib/watchlist.js`, gleiche Regel in `public/app.js`): Letterboxd nennt die Filme
 meist englisch, die Kinos deutsch. Deshalb zählen auch die IMDb-Titel des Films (`films[].aka` in

@@ -193,7 +193,7 @@
             <button type="submit">Benachrichtigen</button>
           </div>
           <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <p class="notify-small">Zuerst kommt eine Mail zum Bestätigen. Danach eine Mail für jeden Film der Liste, sobald er hier läuft. Eine neue Liste hochladen ersetzt die alte. Abbestellen über den Link in den Mails.</p>
+          <p class="notify-small">Zuerst kommt eine Mail zum Bestätigen. Danach eine Mail für jeden Film der Liste, sobald er hier läuft – unbegrenzt, bis du über den Link in den Mails abbestellst. Eine neue Liste hochladen ersetzt die alte.</p>
         </form>
         <p class="wl-message" data-wl-message role="status"></p>
       </div>`;

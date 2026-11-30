@@ -11,7 +11,8 @@
 // es die nächste Mail, sobald neue (noch nicht gemeldete) Termine dazukommen.
 //
 // Geheime Watchlist (Strg/Cmd+Ö auf der Seite): eine Anmeldung mit der ganzen Letterboxd-Watchlist
-// (Spalte titles). Sie bleibt aktiv und meldet jeden Film der Liste, sobald er ins Programm kommt.
+// (Spalte titles). Sie bleibt unbegrenzt aktiv (bis zum Abbestellen) und meldet jeden Film der Liste,
+// sobald er ins Programm kommt.
 
 import { cleanWatchlist, watchlistMatches } from './watchlist.js';
 
@@ -202,7 +203,7 @@ export function watchlistMail({ email, city, token }, matches, program) {
   }));
   const rest = matches.length - films.length;
   const intro = matches.length === 1 ? `Ein Film aus deiner Watchlist läuft in ${site.name}:` : `${matches.length} Filme aus deiner Watchlist laufen in ${site.name}:`;
-  const outro = `Kommt ein weiterer Film deiner Watchlist ins Programm, bekommst du wieder eine Mail. Neue Watchlist hochladen: Strg+Ö (Mac: ⌘+Ö) auf ${site.url.replace('https://', '')}`;
+  const outro = `Kommt ein weiterer Film deiner Watchlist ins Programm, bekommst du wieder eine Mail – so lange, bis du abbestellst. Neue Watchlist hochladen: Strg+Ö (Mac: ⌘+Ö) auf ${site.url.replace('https://', '')}`;
   const text = [
     intro,
     '',
