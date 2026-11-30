@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-11-30T14:02:21.203Z",
+ "ratingsUpdated": "2026-11-30T16:00:57.179Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -3208,6 +3208,19 @@
    "attempts": 2,
    "seen": "2026-10-24"
   },
+  "elolivoderolivenbaum": {
+   "id": "tt3655972",
+   "title": "El Olivo - Der Olivenbaum",
+   "year": 2016,
+   "names": [
+    "The Olive Tree",
+    "El olivo"
+   ],
+   "released": 2016,
+   "seen": "2026-11-30",
+   "rating": 6.8,
+   "votes": 4055
+  },
   "emilunddiedetektive": {
    "id": "tt39381622",
    "title": "Emil und die Detektive",
@@ -3769,7 +3782,7 @@
    "id": "tt36749000",
    "title": "Frühstück bei Audrey",
    "year": 2025,
-   "seen": "2026-11-16",
+   "seen": "2026-11-30",
    "rating": 5.7,
    "votes": 437,
    "names": [
@@ -4875,6 +4888,18 @@
     "Hokum"
    ],
    "released": 2026
+  },
+  "holafrida": {
+   "id": "tt35683445",
+   "title": "Hola Frida!",
+   "year": 2024,
+   "names": [
+    "Hola Frida"
+   ],
+   "released": 2024,
+   "seen": "2026-11-30",
+   "rating": 6.9,
+   "votes": 212
   },
   "holdovers": {
    "id": "tt14849194",
@@ -6501,6 +6526,19 @@
    ],
    "released": 2024
   },
+  "lehrerderunsdasmeerversprach": {
+   "id": "tt11887316",
+   "title": "Der Lehrer, der uns das Meer versprach",
+   "year": 2024,
+   "names": [
+    "The Teacher Who Promised the Sea",
+    "El maestro que prometió el mar"
+   ],
+   "released": 2023,
+   "seen": "2026-11-30",
+   "rating": 7.5,
+   "votes": 4593
+  },
   "leicaeinjahrhundertinbildern": {
    "id": "tt42411549",
    "title": "Leica - Ein Jahrhundert in Bildern",
@@ -6912,6 +6950,13 @@
     "Los domingos"
    ],
    "released": 2025
+  },
+  "loslobosdiewolfe": {
+   "id": null,
+   "title": "Los Lobos - die Wölfe",
+   "checked": "2026-11-30",
+   "attempts": 1,
+   "seen": "2026-11-30"
   },
   "lostintranslation": {
    "id": "tt0335266",
@@ -7982,7 +8027,7 @@
   "ninxsdaslebenglitzert": {
    "id": "tt28727524",
    "title": "Niñxs - Das Leben Glitzert",
-   "seen": "2026-11-27",
+   "seen": "2026-11-30",
    "rating": 7.8,
    "votes": 49,
    "names": [
@@ -8697,6 +8742,18 @@
    "title": "PICCADILLY Stummfilmkonzert mit Tuten&Blasen",
    "seen": "2026-11-30"
   },
+  "pierrotlefou": {
+   "id": "tt0059592",
+   "title": "Pierrot Le Fou",
+   "names": [
+    "Pierrot le Fou",
+    "Pierrot le fou"
+   ],
+   "released": 1965,
+   "seen": "2026-11-30",
+   "rating": 7.4,
+   "votes": 40822
+  },
   "playtimetatisherrlichezeiten": {
    "id": null,
    "title": "Playtime - Tatis herrliche Zeiten",
@@ -9067,6 +9124,18 @@
    "attempts": 4,
    "seen": "2026-11-30"
   },
+  "radicaleineklassefursich": {
+   "id": "tt14570440",
+   "title": "Radical - Eine Klasse für sich",
+   "year": 2023,
+   "names": [
+    "Radical"
+   ],
+   "released": 2023,
+   "seen": "2026-11-30",
+   "rating": 7.8,
+   "votes": 8191
+  },
   "ramayanariseofalegend": {
    "id": "tt27988879",
    "title": "Ramayana: Rise of a Legend",
@@ -9347,7 +9416,7 @@
   "residentevil": {
    "id": "tt35538033",
    "title": "Resident Evil",
-   "seen": "2026-11-27",
+   "seen": "2026-11-30",
    "rating": 7.4,
    "votes": 183433,
    "names": [
@@ -9510,6 +9579,18 @@
     "Das Rohe und das Gekochte"
    ],
    "released": 2012
+  },
+  "romeriadastagebuchmeinermutter": {
+   "id": "tt32538648",
+   "title": "Romería - Das Tagebuch meiner Mutter",
+   "year": 2026,
+   "names": [
+    "Romería"
+   ],
+   "released": 2025,
+   "seen": "2026-11-30",
+   "rating": 6.8,
+   "votes": 3773
   },
   "rosaluxemburg": {
    "id": "tt0091869",
@@ -10679,6 +10760,17 @@
    "checked": "2026-11-26",
    "attempts": 2,
    "seen": "2026-11-26"
+  },
+  "sublime": {
+   "id": "tt0822858",
+   "title": "Sublime",
+   "names": [
+    "Sublime"
+   ],
+   "released": 2007,
+   "seen": "2026-11-30",
+   "rating": 5.3,
+   "votes": 7235
   },
   "substance": {
    "id": "tt17526714",
