@@ -420,7 +420,12 @@ export function createAlertApi({ db = rpc, mail = sendMail, program = fetchProgr
         return page(res, 200, {
           city: r.city,
           title: 'Abbestellt',
-          body: r.status === 'deleted' ? `<p>Die Benachrichtigung für „${escapeHtml(r.query)}“ ist gelöscht – samt deiner Adresse.</p>` : '<p>Diese Anmeldung gibt es schon nicht mehr.</p>',
+          body:
+            r.status !== 'deleted'
+              ? '<p>Diese Anmeldung gibt es schon nicht mehr.</p>'
+              : r.query === WATCHLIST_QUERY
+                ? '<p>Der Watchlist-Alarm ist gelöscht – samt deiner Adresse und der Filmliste.</p>'
+                : `<p>Die Benachrichtigung für „${escapeHtml(r.query)}“ ist gelöscht – samt deiner Adresse.</p>`,
         });
       } catch (err) {
         console.error(err);

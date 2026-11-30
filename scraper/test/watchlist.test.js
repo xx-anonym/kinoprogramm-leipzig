@@ -137,8 +137,11 @@ test('Stündlicher Lauf: Watchlist meldet jeden Film einmal – bis er aus dem P
   assert.match(later.calls.mail[0].subject, /„Tatsächlich… Liebe“ läuft in Leipzig/);
 });
 
-test('Bestätigungsseite einer Watchlist nennt die Anzahl', async () => {
-  const { api } = setup({ kino_alert_confirm: { status: 'confirmed', query: 'Letterboxd-Watchlist', city: 'hamburg', watchlist: 552 } });
-  const res = await call(api.confirm, { body: { token: TOKEN } });
-  assert.match(res.body, /einer der 552 Filme deiner Watchlist in Hamburg/);
+test('Bestätigen und Abbestellen einer Watchlist', async () => {
+  const { api } = setup({
+    kino_alert_confirm: { status: 'confirmed', query: 'Letterboxd-Watchlist', city: 'hamburg', watchlist: 552 },
+    kino_alert_unsubscribe: { status: 'deleted', query: 'Letterboxd-Watchlist', city: 'hamburg' },
+  });
+  assert.match((await call(api.confirm, { body: { token: TOKEN } })).body, /einer der 552 Filme deiner Watchlist in Hamburg/);
+  assert.match((await call(api.unsubscribe, { body: { token: TOKEN } })).body, /Der Watchlist-Alarm ist gelöscht/);
 });
