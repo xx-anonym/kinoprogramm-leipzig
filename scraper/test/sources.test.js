@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 
 import { parseCinestar } from '../src/sources/cinestar.js';
 import { parseCinetixx } from '../src/sources/cinetixx.js';
-import { parsePassage, parsePassageDuration } from '../src/sources/passage.js';
+import { parsePassage, parsePassageDuration, parsePassageFilm, parsePassagePreview } from '../src/sources/passage.js';
 import { parseSchauburg } from '../src/sources/schauburg.js';
 import { parseCineprog } from '../src/sources/cineprog.js';
 import { parseKinozeit } from '../src/sources/kinozeit.js';
@@ -78,6 +78,27 @@ test('Passage Kinos: Datum, Saal und OmU-Symbol', () => {
     },
     { date: '2026-10-05', time: '18:00', title: 'Digger', version: 'OmU', screen: 'Astoria', url: 'https://www.passage-kinos.de/digger' },
   ]);
+});
+
+test('Passage Kinos: Vorschau und Termine von der Filmseite (für „Demnächst“)', () => {
+  assert.deepEqual(parsePassagePreview(fixture('passage-vorschau.html')), [
+    'https://www.passage-kinos.de/brunello-der-sanfte-visionaer',
+    'https://www.passage-kinos.de/tatsaechlich-...-liebe',
+  ]);
+  const url = 'https://www.passage-kinos.de/tatsaechlich-...-liebe';
+  assert.deepEqual(parsePassageFilm(fixture('passage-film-vorschau.html'), url), [
+    {
+      date: '2026-12-13',
+      time: '16:00',
+      title: 'Tatsächlich ... Liebe',
+      version: 'OmU',
+      screen: 'Astoria',
+      url,
+      label: 'Weihnachten in der Passage - Strickkino',
+    },
+  ]);
+  assert.equal(parsePassageDuration(fixture('passage-film-vorschau.html')), 135);
+  assert.deepEqual(parsePassageFilm('<title>Ohne Termine — Passage Kinos Leipzig</title>', url), []);
 });
 
 test('Passage Kinos: Filmlänge von der Filmseite', () => {

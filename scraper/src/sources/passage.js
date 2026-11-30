@@ -1,4 +1,5 @@
-// Passage Kinos: Terminliste auf passage-kinos.de/termine.
+// Passage Kinos: Terminliste auf passage-kinos.de/termine (nur die laufende Kinowoche), dazu für
+// „Demnächst“ die Filme der Vorschau (passage-kinos.de/vorschau) mit den Terminen von ihrer Filmseite.
 import * as cheerio from 'cheerio';
 import { fetchText } from '../lib/http.js';
 import { mapLimit } from '../lib/pool.js';
@@ -48,18 +49,72 @@ export function parsePassageDuration(html) {
   return m ? Number(m[1]) : null;
 }
 
+/** Vorschau: Links zu den Filmseiten der kommenden Filme. */
+export function parsePassagePreview(html) {
+  const $ = cheerio.load(html);
+  const urls = $('a.overview-col-2')
+    .map((_, a) => $(a).attr('href'))
+    .get()
+    .filter(Boolean)
+    .map((href) => new URL(href, BASE).href);
+  return [...new Set(urls)];
+}
+
+/**
+ * Filmseite: alle Termine des Films – je Tag ein <dl class="film-dates-day"> mit
+ * <time datetime="13.12.2026 16:00:00">. Sonderveranstaltungen stehen darüber, verknüpft über die Ticket-ID.
+ */
+export function parsePassageFilm(html, url) {
+  const $ = cheerio.load(html);
+  const title = $('title').text().split(' — ')[0].replace(/\s+/g, ' ').trim();
+  if (!title) return [];
+  const specials = new Map();
+  $('.special-dates-desc a[data-scrollto]').each((_, a) => {
+    const id = /(\d+)$/.exec($(a).attr('data-scrollto') ?? '')?.[1];
+    const text = $(a).text().replace(/\s+/g, ' ').trim();
+    // "Weihnachten in der Passage - Strickkino: TATSÄCHLICH LIEBE (OmU)" → "Weihnachten in der Passage - Strickkino"
+    if (id && text) specials.set(id, text.includes(': ') ? text.slice(0, text.indexOf(': ')) : text);
+  });
+  const shows = [];
+  $('dl.film-dates-day time.film-dates-day-time').each((_, t) => {
+    const m = /(\d{2})\.(\d{2})\.(\d{4})\s+(\d{2}):(\d{2})/.exec($(t).attr('datetime') ?? '');
+    if (!m) return;
+    const screen = ($(t).find('.film-dates-venuehall').attr('title') ?? '').replace(/^Kinosaal:\s*/, '').trim();
+    const special = specials.get($(t).find('.open-ticket').attr('data-movieid') ?? '');
+    const label = special && special.toLowerCase() !== title.toLowerCase() ? special : null; // "Unsere Retro Sneak" = Titel
+    shows.push({
+      date: `${m[3]}-${m[2]}-${m[1]}`,
+      time: `${m[4]}:${m[5]}`,
+      title,
+      version: $(t).find('[data-tooltip="Original mit Untertiteln"]').length > 0 ? 'OmU' : null,
+      screen: screen || null,
+      url,
+      ...(label ? { label } : {}),
+    });
+  });
+  return shows;
+}
+
 export async function passage(_config, { days = [] } = {}) {
-  const shows = parsePassage(await fetchText(`${BASE}termine`));
-  // Die Filmlänge steht nur auf den Filmseiten – nur für Filme im angezeigten Zeitraum abrufen.
-  const urls = [...new Set(shows.filter((s) => days.includes(s.date) && s.url).map((s) => s.url))];
-  const durations = new Map();
-  await mapLimit(urls, 3, async (url) => {
+  const [termine, vorschau] = await Promise.all([
+    fetchText(`${BASE}termine`),
+    fetchText(`${BASE}vorschau`).catch(() => ''), // ohne Vorschau fehlt nur „Demnächst“
+  ]);
+  const shows = parsePassage(termine);
+  // Filmseiten: für die Filmlänge (Filme im angezeigten Zeitraum) und die späteren Termine (Vorschau)
+  const current = shows.filter((s) => days.includes(s.date) && s.url).map((s) => s.url);
+  const upcoming = parsePassagePreview(vorschau);
+  const pages = new Map();
+  await mapLimit([...new Set([...current, ...upcoming])], 3, async (url) => {
     try {
-      const duration = parsePassageDuration(await fetchText(url, { retries: 1 }));
-      if (duration) durations.set(url, duration);
+      pages.set(url, await fetchText(url, { retries: 1 }));
     } catch {
-      /* Filmlänge ist optional */
+      /* Filmlänge und spätere Termine sind optional */
     }
   });
-  return shows.map((s) => ({ ...s, duration: durations.get(s.url) ?? null }));
+  // Die Terminliste ist maßgeblich, so weit sie reicht – von den Filmseiten nur die Tage danach
+  const listedUntil = shows.reduce((max, s) => (s.date > max ? s.date : max), '');
+  const later = upcoming.flatMap((url) => (pages.has(url) ? parsePassageFilm(pages.get(url), url) : [])).filter((s) => s.date > listedUntil);
+  const durations = new Map([...pages].map(([url, html]) => [url, parsePassageDuration(html)]));
+  return [...shows, ...later].map((s) => ({ ...s, duration: durations.get(s.url) ?? null }));
 }
