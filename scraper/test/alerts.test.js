@@ -113,6 +113,10 @@ test('Anmelden: schon unterwegs, schon aktiv, Grenze erreicht, nicht eingerichte
   const off = setup({ configured: false });
   assert.equal((await call(off.api.subscribe, { method: 'POST', body })).statusCode, 503);
   assert.deepEqual((await call(off.api.status, {})).json(), { enabled: false });
+  // Zwischengespeichert für alle Seiten gleich – darf also nicht an der anfragenden Seite hängen
+  for (const origin of [undefined, 'https://kinoprogramm-leipzig.vercel.app', 'https://kinoprogramm-hamburg.vercel.app']) {
+    assert.equal((await call(off.api.status, { headers: { origin } })).headers['access-control-allow-origin'], '*');
+  }
   const broken = setup({ dbResults: { kino_alert_subscribe: { status: 'pending', token: TOKEN } }, mailFails: true });
   assert.equal((await call(broken.api.subscribe, { method: 'POST', body })).statusCode, 500);
 });

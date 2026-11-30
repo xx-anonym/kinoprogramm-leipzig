@@ -261,10 +261,8 @@ const ORIGINS = new Set(Object.values(SITES).map((s) => s.url));
 
 function cors(req, res) {
   const origin = req.headers?.origin;
-  if (ORIGINS.has(origin)) {
-    res.setHeader('Access-Control-Allow-Origin', origin);
-    res.setHeader('Vary', 'Origin');
-  }
+  res.setHeader('Vary', 'Origin');
+  if (ORIGINS.has(origin)) res.setHeader('Access-Control-Allow-Origin', origin);
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 }
@@ -320,8 +318,11 @@ export function createAlertApi({ db = rpc, mail = sendMail, program = fetchProgr
 
   return {
     /** GET – kann die Seite das Formular anbieten? */
+    // Vercel hält die Antwort 5 Minuten im Zwischenspeicher – für beide Seiten dieselbe. Deshalb
+    // hier "*" statt der anfragenden Seite: sonst bekäme Hamburg ggf. die für Leipzig gespeicherte
+    // Antwort (ohne Freigabe) und zeigte kein Formular. Verrät nichts, also unbedenklich.
     async status(req, res) {
-      cors(req, res);
+      res.setHeader('Access-Control-Allow-Origin', '*');
       res.setHeader('Cache-Control', 'public, max-age=300');
       sendJson(res, 200, { enabled: isConfigured() });
     },
