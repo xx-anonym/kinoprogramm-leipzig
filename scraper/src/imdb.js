@@ -103,7 +103,7 @@ export function pickCandidate(film, candidates, { currentYear }) {
  *   loadRatings() → Map(id → { rating, votes })
  *   findCandidates(films) → Map(key → [{ id, year, runtime, votes, via }])
  */
-export async function refreshImdb({ films, cache, now = new Date(), loadRatings, findCandidates, log = () => {} }) {
+export async function refreshImdb({ films, cache, now = new Date(), loadRatings, findCandidates, loadNames, log = () => {} }) {
   const entries = { ...(cache?.films ?? {}) };
   const today = now.toISOString().slice(0, 10);
   const currentYear = Number(today.slice(0, 4));
@@ -132,12 +132,32 @@ export async function refreshImdb({ films, cache, now = new Date(), loadRatings,
       const hit = pickCandidate(film, candidates.get(film.key) ?? [], { currentYear });
       const attempts = (entries[film.key]?.attempts ?? 0) + 1;
       // Das Jahr merken, um bei einem anderen Jahr neu zuzuordnen
+      // names/released: englischer und Originaltitel bei IMDb samt Startjahr – für den Abgleich mit Watchlists
       entries[film.key] = hit
-        ? { id: hit.id, title: film.title, ...(film.year ? { year: film.year } : {}), seen: today }
+        ? {
+            id: hit.id,
+            title: film.title,
+            ...(film.year ? { year: film.year } : {}),
+            ...(hit.names ? { names: hit.names } : {}),
+            ...(hit.year ? { released: hit.year } : {}),
+            seen: today,
+          }
         : { id: null, title: film.title, checked: today, attempts, seen: today };
       if (hit) matched++;
     }
     log(`IMDb: ${matched} von ${lookup.length} zugeordnet`);
+  }
+
+  // Zugeordnete Filme ohne IMDb-Titel (ältere oder von Hand korrigierte Einträge) nachtragen
+  const nameless = Object.entries(entries).filter(([, e]) => e.id && !e.names);
+  if (nameless.length && loadNames) {
+    log(`IMDb: Titel für ${nameless.length} Film(e) nachtragen …`);
+    const found = await loadNames(new Set(nameless.map(([, e]) => e.id)));
+    for (const [key, e] of nameless) {
+      const n = found.get(e.id);
+      // [] = bei IMDb nicht (mehr) gefunden – nicht jede Stunde erneut suchen
+      entries[key] = { ...e, names: n?.names ?? [], ...(n?.released ? { released: n.released } : {}) };
+    }
   }
 
   let ratingsUpdated = cache?.ratingsUpdated ?? null;
@@ -153,6 +173,15 @@ export async function refreshImdb({ films, cache, now = new Date(), loadRatings,
   }
   const sorted = Object.fromEntries(Object.entries(entries).sort(([a], [b]) => a.localeCompare(b)));
   return { ratingsUpdated, films: sorted };
+}
+
+/** IMDb-Titel für program.json: key → { names: [englisch, original], released } – für den Watchlist-Abgleich. */
+export function namesForProgram(cache) {
+  const result = new Map();
+  for (const [key, entry] of Object.entries(cache?.films ?? {})) {
+    if (entry.id && entry.names?.length) result.set(key, { names: entry.names, released: entry.released ?? null });
+  }
+  return result;
 }
 
 /** Bewertungen für program.json: key → { id, rating, votes } (nur mit genug Stimmen). */
@@ -205,10 +234,10 @@ export async function findCandidates(films) {
   };
 
   const ratings = await loadRatings();
-  const movies = new Map(); // id → { year, runtime }
+  const movies = new Map(); // id → { year, runtime, names }
   await eachRow('title.basics.tsv.gz', ([id, type, primary, original, , year, , runtime]) => {
     if (!MOVIE_TYPES.has(type) || !ratings.has(id)) return;
-    movies.set(id, { year: num(year), runtime: num(runtime) });
+    movies.set(id, { year: num(year), runtime: num(runtime), names: original !== primary ? [primary, original] : [primary] });
     note(filmKey(primary), id);
     if (original !== primary) note(filmKey(original), id);
   });
@@ -223,6 +252,15 @@ export async function findCandidates(films) {
       [...ids].map(([id, via]) => ({ id, via, ...movies.get(id), votes: ratings.get(id)?.votes ?? 0 })),
     );
   }
+  return result;
+}
+
+/** Englischer und Originaltitel samt Startjahr für bestimmte IMDb-Nummern (Nachtrag). */
+export async function loadNames(ids) {
+  const result = new Map();
+  await eachRow('title.basics.tsv.gz', ([id, , primary, original, , year]) => {
+    if (ids.has(id)) result.set(id, { names: original !== primary ? [primary, original] : [primary], released: num(year) });
+  });
   return result;
 }
 
@@ -264,6 +302,7 @@ async function main() {
     cache,
     loadRatings,
     findCandidates,
+    loadNames,
     log: console.log,
   });
   if (JSON.stringify(updated) !== JSON.stringify(cache)) {

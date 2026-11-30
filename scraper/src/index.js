@@ -9,7 +9,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { CITIES } from './cities/index.js';
-import { ratingsForProgram, readCache } from './imdb.js';
+import { namesForProgram, ratingsForProgram, readCache } from './imdb.js';
 import { addDays, berlinDate, berlinTime } from './lib/dates.js';
 import { mapLimit } from './lib/pool.js';
 import { buildCaseDictionary, chooseDisplayTitles, filmKey, parseTitle, pickVersion, smartCase, splitEvent } from './lib/normalize.js';
@@ -190,6 +190,7 @@ export async function collect({
   previous = null,
   now = new Date(),
   ratings = new Map(), // IMDb-Bewertungen je Film (aus scraper/data/imdb.json)
+  imdbTitles = new Map(), // englischer/Originaltitel und Startjahr bei IMDb – für den Watchlist-Abgleich
 }) {
   const days = Array.from({ length: DAYS }, (_, i) => addDays(today, i));
   // Gespeichert wird weiter voraus als die Woche der Seite – für "Demnächst"
@@ -258,6 +259,13 @@ export async function collect({
       const year = titleYears.get(film) ?? years.get(film);
       if (year) films[film].year = year;
       if (ratings.has(film)) films[film].imdb = ratings.get(film);
+      const imdb = imdbTitles.get(film);
+      if (imdb) {
+        // nur Titel, die anders lauten als der angezeigte ("Love Actually" zu "Tatsächlich… Liebe")
+        const aka = [...new Set(imdb.names)].filter((n) => filmKey(n) !== film && filmKey(n) !== filmKey(films[film].title));
+        if (aka.length) films[film].aka = aka;
+        if (imdb.released) films[film].released = imdb.released;
+      }
     }
     const show = { cinema: s.cinema, film, date: s.date, time: s.time };
     if (s.version) show.version = s.version;
@@ -354,8 +362,10 @@ async function main() {
 
   const now = new Date();
   const previous = await readPrevious(outFile);
-  const ratings = ratingsForProgram(await readCache());
-  const data = await collect({ today: berlinDate(now), cinemas: city.cinemas, previous, now, ratings });
+  const cache = await readCache();
+  const ratings = ratingsForProgram(cache);
+  const imdbTitles = namesForProgram(cache);
+  const data = await collect({ today: berlinDate(now), cinemas: city.cinemas, previous, now, ratings, imdbTitles });
 
   const rows = data.cinemas.map((c) => ({
     Kino: c.name,

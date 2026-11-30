@@ -102,6 +102,25 @@ test('Filmlänge gilt kinoübergreifend – die häufigste Angabe gewinnt', asyn
   assert.equal(data.films.kurz.duration, undefined);
 });
 
+test('IMDb-Titel landen beim Film – nur wenn sie anders lauten als der angezeigte', async () => {
+  const data = await collect({
+    today: TODAY,
+    cinemas: [cinemas[0]],
+    sources: {
+      direct: async () => [
+        { date: TODAY, time: '20:00', title: 'Tatsächlich… Liebe' },
+        { date: TODAY, time: '21:00', title: 'The Holdovers' },
+      ],
+    },
+    imdbTitles: new Map([
+      ['tatsachlichliebe', { names: ['Love Actually'], released: 2003 }],
+      ['holdovers', { names: ['The Holdovers'], released: 2023 }],
+    ]),
+  });
+  assert.deepEqual(data.films.tatsachlichliebe, { title: 'Tatsächlich… Liebe', aka: ['Love Actually'], released: 2003 });
+  assert.deepEqual(data.films.holdovers, { title: 'The Holdovers', released: 2023 });
+});
+
 test('Jahr im Titel schlägt das Jahr aus der Datenbank (Wiederaufführung)', async () => {
   const data = await collect({
     today: TODAY,

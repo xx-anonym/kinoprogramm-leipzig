@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { isEvent, pickCandidate, queryKeys, ratingsForProgram, refreshImdb, MIN_VOTES } from '../src/imdb.js';
+import { isEvent, namesForProgram, pickCandidate, queryKeys, ratingsForProgram, refreshImdb, MIN_VOTES } from '../src/imdb.js';
 
 const opts = { currentYear: 2026 };
 
@@ -79,7 +79,7 @@ test('Zwischenspeicher: ändert sich das Jahr eines Films, wird neu zugeordnet',
   assert.equal(same.films.killer.id, 'tt1121948');
   const fixed = await refreshImdb({ films: [{ key: 'killer', title: 'The Killer', year: 1989, duration: 110 }], cache: first, now, loadRatings, findCandidates });
   assert.equal(calls, 2);
-  assert.deepEqual(fixed.films.killer, { id: 'tt0097202', title: 'The Killer', year: 1989, seen: '2026-10-30', rating: 7.7, votes: 80000 });
+  assert.deepEqual(fixed.films.killer, { id: 'tt0097202', title: 'The Killer', year: 1989, released: 1989, seen: '2026-10-30', rating: 7.7, votes: 80000 });
   // ältere Einträge ohne gemerktes Jahr werden nicht alle neu zugeordnet
   const old = { films: { killer: { id: 'tt1121948', title: 'The Killer', seen: '2026-10-29', rating: 5.7, votes: 19000 } } };
   await refreshImdb({ films: [{ key: 'killer', title: 'The Killer', year: 1989 }], cache: old, now, loadRatings, findCandidates });
@@ -118,7 +118,7 @@ test('Zwischenspeicher: neue Filme zuordnen, Bewertungen auffrischen, Erfolglose
   ];
 
   const first = await refreshImdb({ films, cache: null, now, loadRatings, findCandidates });
-  assert.deepEqual(first.films.odyssee, { id: 'tt0002', title: 'Die Odyssee', year: 2026, seen: '2026-10-11', rating: 7.4, votes: 52000 });
+  assert.deepEqual(first.films.odyssee, { id: 'tt0002', title: 'Die Odyssee', year: 2026, released: 2026, seen: '2026-10-11', rating: 7.4, votes: 52000 });
   assert.equal(first.films.sneakpreview.skip, true);
   assert.equal(first.films.unbekannt.id, null);
   assert.equal(candidateCalls, 1);
@@ -136,4 +136,35 @@ test('Zwischenspeicher: neue Filme zuordnen, Bewertungen auffrischen, Erfolglose
   assert.deepEqual([...ratingsForProgram(first)], [['odyssee', { id: 'tt0002', rating: 7.4, votes: 52000 }]]);
   const few = { films: { neu: { id: 'tt9', rating: 9.1, votes: MIN_VOTES - 1 } } };
   assert.equal(ratingsForProgram(few).size, 0);
+});
+
+test('IMDb-Titel (englisch/original) für den Watchlist-Abgleich – auch für ältere Einträge nachgetragen', async () => {
+  const now = new Date('2026-12-01T10:00:00Z');
+  const loadRatings = async () => new Map([['tt0314331', { rating: 7.5, votes: 590000 }], ['tt0000001', { rating: 6, votes: 100 }]]);
+  // neu zugeordnet: Titel kommen aus den Kandidaten
+  const findCandidates = async () =>
+    new Map([['tatsachlichliebe', [{ id: 'tt0314331', year: 2003, runtime: 135, votes: 590000, via: 'title', names: ['Love Actually'] }]]]);
+  // alter Eintrag ohne Titel → Nachtrag; nicht gefundene Nummer → [] (kein erneuter Versuch jede Stunde)
+  const cache = { films: { alt: { id: 'tt0000001', title: 'Alter Film', seen: '2026-11-30' }, weg: { id: 'tt9999999', title: 'Weg', seen: '2026-11-30' } } };
+  const asked = [];
+  const loadNames = async (ids) => {
+    asked.push([...ids].sort());
+    return new Map([['tt0000001', { names: ['Old Movie', 'Vieux film'], released: 1950 }]]);
+  };
+  const films = [{ key: 'tatsachlichliebe', title: 'Tatsächlich… Liebe', duration: 135 }, { key: 'alt', title: 'Alter Film' }, { key: 'weg', title: 'Weg' }];
+  const updated = await refreshImdb({ films, cache, now, loadRatings, findCandidates, loadNames });
+  assert.deepEqual(updated.films.tatsachlichliebe.names, ['Love Actually']);
+  assert.equal(updated.films.tatsachlichliebe.released, 2003);
+  assert.deepEqual(asked, [['tt0000001', 'tt9999999']], 'nur die ohne Titel');
+  assert.deepEqual(updated.films.alt.names, ['Old Movie', 'Vieux film']);
+  assert.equal(updated.films.alt.released, 1950);
+  assert.deepEqual(updated.films.weg.names, []);
+  assert.equal(cache.films.alt.names, undefined, 'alter Zwischenspeicher bleibt unverändert');
+
+  const again = await refreshImdb({ films, cache: updated, now, loadRatings, findCandidates, loadNames });
+  assert.equal(asked.length, 1, 'beim nächsten Lauf nichts mehr nachzutragen');
+  assert.deepEqual([...namesForProgram(again)].map(([k, v]) => [k, v.names[0], v.released]).sort(), [
+    ['alt', 'Old Movie', 1950],
+    ['tatsachlichliebe', 'Love Actually', 2003],
+  ]);
 });

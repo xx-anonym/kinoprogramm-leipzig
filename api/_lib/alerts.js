@@ -9,6 +9,11 @@
 // Programm aufgetaucht ist → eine Mail mit den Terminen → die Anmeldung ruht 30 Tage und wird dann
 // gelöscht – außer jemand wählt in der Mail "bei weiteren Terminen wieder benachrichtigen": Dann gibt
 // es die nächste Mail, sobald neue (noch nicht gemeldete) Termine dazukommen.
+//
+// Geheime Watchlist (Strg/Cmd+Ö auf der Seite): eine Anmeldung mit der ganzen Letterboxd-Watchlist
+// (Spalte titles). Sie bleibt aktiv und meldet jeden Film der Liste, sobald er ins Programm kommt.
+
+import { cleanWatchlist, watchlistMatches } from './watchlist.js';
 
 export const SITES = {
   leipzig: { name: 'Leipzig', url: 'https://kinoprogramm-leipzig.vercel.app' },
@@ -56,6 +61,10 @@ function berlinNow(now = new Date()) {
   );
   return { date: `${p.year}-${p.month}-${p.day}`, time: `${p.hour}:${p.minute}` };
 }
+
+const WATCHLIST_QUERY = 'Letterboxd-Watchlist';
+const MAX_FILMS_IN_MAIL = 15;
+const MAX_SHOWS_PER_FILM = 4;
 
 const WEEKDAYS = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
 const dayText = (iso) => `${WEEKDAYS[new Date(`${iso}T12:00:00Z`).getUTCDay()]} ${iso.slice(8, 10)}.${iso.slice(5, 7)}.`;
@@ -148,6 +157,73 @@ ${more > 0 ? `<p>… und ${more} weitere</p>` : ''}
   return { to: email, subject, text, html, city };
 }
 
+export function watchlistConfirmationMail({ email, city, token, count, update }) {
+  const site = SITES[city];
+  const confirm = `${API_URL}/confirm?token=${token}`;
+  const cancel = `${API_URL}/unsubscribe?token=${token}`;
+  const what = update
+    ? `deine Watchlist-Benachrichtigung für ${site.name} soll aktualisiert werden – jetzt mit ${count} Filmen.`
+    : `du möchtest eine Mail bekommen, sobald einer der ${count} Filme deiner Letterboxd-Watchlist in ${site.name} im Kino läuft.`;
+  const text = [
+    'Hallo,',
+    '',
+    `${what} Bitte bestätige das hier:`,
+    confirm,
+    '',
+    'Warst du das nicht? Dann ignoriere diese Mail einfach – ohne Bestätigung ändert sich nichts.',
+    `Abbestellen: ${cancel}`,
+    '',
+    `Kinoprogramm ${site.name} – ${site.url}`,
+  ].join('\n');
+  const html = `<p>Hallo,</p>
+<p>${escapeHtml(what)}</p>
+<p><a href="${confirm}" style="display:inline-block;padding:10px 16px;background:#b3261e;color:#fff;border-radius:6px;text-decoration:none">Watchlist bestätigen</a></p>
+<p style="color:#666">Warst du das nicht? Dann ignoriere diese Mail einfach – ohne Bestätigung ändert sich nichts. <a href="${cancel}" style="color:#666">Abbestellen</a></p>
+<p style="color:#666">Kinoprogramm ${site.name} – <a href="${site.url}" style="color:#666">${site.url.replace('https://', '')}</a></p>`;
+  return { to: email, subject: `Bitte bestätigen: Watchlist-Benachrichtigung (${count} Filme)`, text, html, city };
+}
+
+/** Mail mit den Filmen der Watchlist, die neu im Programm sind – je Film die nächsten Termine. */
+export function watchlistMail({ email, city, token }, matches, program) {
+  const site = SITES[city];
+  const cancel = `${API_URL}/unsubscribe?token=${token}`;
+  const cinemas = new Map((program.cinemas ?? []).map((c) => [c.id, c.name]));
+  const films = matches.slice(0, MAX_FILMS_IN_MAIL).map((m) => ({
+    heading: `${m.title}${m.aka[0] ? ` (${m.aka[0]})` : ''}`,
+    link: `${site.url}/?q=${encodeURIComponent(m.title)}`,
+    more: m.shows.length - MAX_SHOWS_PER_FILM,
+    shows: m.shows.slice(0, MAX_SHOWS_PER_FILM).map((s) => {
+      const tags = [s.version, ...(s.extras || [])].filter(Boolean);
+      return {
+        text: `${dayText(s.date)} ${s.time} – ${cinemas.get(s.cinema) ?? s.cinema}${tags.length ? ` (${tags.join(', ')})` : ''}`,
+        url: /^https?:\/\//.test(s.url ?? '') ? s.url : null,
+      };
+    }),
+  }));
+  const rest = matches.length - films.length;
+  const intro = matches.length === 1 ? `Ein Film aus deiner Watchlist läuft in ${site.name}:` : `${matches.length} Filme aus deiner Watchlist laufen in ${site.name}:`;
+  const outro = `Kommt ein weiterer Film deiner Watchlist ins Programm, bekommst du wieder eine Mail. Neue Watchlist hochladen: Strg+Ö (Mac: ⌘+Ö) auf ${site.url.replace('https://', '')}`;
+  const text = [
+    intro,
+    '',
+    ...films.flatMap((f) => [f.heading, ...f.shows.map((s) => `  ${s.text}`), ...(f.more > 0 ? [`  … und ${f.more} weitere: ${f.link}`] : []), '']),
+    ...(rest > 0 ? [`… und ${rest} weitere Filme: ${site.url}`, ''] : []),
+    outro,
+    `Abbestellen: ${cancel}`,
+  ].join('\n');
+  const html = `<p>${escapeHtml(intro)}</p>
+${films
+  .map(
+    (f) => `<p style="margin:14px 0 4px"><strong><a href="${escapeHtml(f.link)}" style="color:inherit">${escapeHtml(f.heading)}</a></strong></p>
+<ul style="margin:0;padding-left:18px">${f.shows.map((s) => `<li>${s.url ? `<a href="${escapeHtml(s.url)}">${escapeHtml(s.text)}</a>` : escapeHtml(s.text)}</li>`).join('')}${f.more > 0 ? `<li><a href="${escapeHtml(f.link)}">… und ${f.more} weitere</a></li>` : ''}</ul>`,
+  )
+  .join('\n')}
+${rest > 0 ? `<p><a href="${site.url}">… und ${rest} weitere Filme</a></p>` : ''}
+<p style="color:#666">${escapeHtml(outro)} · <a href="${cancel}" style="color:#666">Abbestellen</a></p>`;
+  const subject = matches.length === 1 ? `Aus deiner Watchlist: „${matches[0].title}“ läuft in ${site.name}` : `Aus deiner Watchlist: ${matches.length} Filme laufen in ${site.name}`;
+  return { to: email, subject, text, html, city };
+}
+
 // ---------- Anbindung (in Tests ersetzbar) ----------
 
 async function rpc(name, args = {}) {
@@ -223,6 +299,24 @@ const tokenOf = (req) => {
 };
 
 export function createAlertApi({ db = rpc, mail = sendMail, program = fetchProgram, isConfigured = configured, now = () => new Date() } = {}) {
+  /** Ganze Watchlist anmelden (oder eine bestätigte ersetzen – gilt erst nach erneuter Bestätigung). */
+  async function subscribeWatchlist(res, { email, city, watchlist }) {
+    const titles = cleanWatchlist(watchlist);
+    if (!titles || !city) return sendJson(res, 400, { error: 'Die Watchlist ist leer oder zu groß.' });
+    if (!isConfigured()) return sendJson(res, 503, { error: 'Benachrichtigungen sind noch nicht eingerichtet.' });
+    try {
+      const r = await db('kino_alert_subscribe_watchlist', { p_email: email, p_city: city, p_titles: titles });
+      if (r.status === 'limit') return sendJson(res, 429, { status: 'limit' });
+      if (r.status === 'pending') {
+        await mail(watchlistConfirmationMail({ email, city, token: r.token, count: titles.length, update: r.update }));
+      }
+      return sendJson(res, 200, { status: r.status, count: titles.length });
+    } catch (err) {
+      console.error(err);
+      return sendJson(res, 500, { error: 'Das hat leider nicht geklappt. Bitte später noch einmal versuchen.' });
+    }
+  }
+
   return {
     /** GET – kann die Seite das Formular anbieten? */
     async status(req, res) {
@@ -242,10 +336,11 @@ export function createAlertApi({ db = rpc, mail = sendMail, program = fetchProgr
       const body = typeof req.body === 'string' ? safeJson(req.body) : (req.body ?? {});
       if (body.website) return sendJson(res, 200, { status: 'pending' }); // Honigtopf-Feld: Bot
       const email = cleanEmail(body.email);
-      const query = cleanQuery(body.query);
       const city = SITES[body.city] ? body.city : null;
       if (!email) return sendJson(res, 400, { error: 'Bitte eine gültige E-Mail-Adresse angeben.' });
-      if (!query || !city) return sendJson(res, 400, { error: 'Ungültiger Suchbegriff.' });
+      if (body.watchlist !== undefined) return subscribeWatchlist(res, { email, city, watchlist: body.watchlist });
+      const query = cleanQuery(body.query);
+      if (!query || !city || query.toLowerCase() === WATCHLIST_QUERY.toLowerCase()) return sendJson(res, 400, { error: 'Ungültiger Suchbegriff.' });
       if (!isConfigured()) return sendJson(res, 503, { error: 'Benachrichtigungen sind noch nicht eingerichtet.' });
       try {
         const result = await db('kino_alert_subscribe', { p_email: email, p_query: query, p_city: city });
@@ -271,6 +366,13 @@ export function createAlertApi({ db = rpc, mail = sendMail, program = fetchProgr
           return page(res, 404, { title: 'Nicht gefunden', body: '<p>Diese Anmeldung gibt es nicht mehr – vielleicht war sie älter als 7 Tage oder ist schon erledigt.</p>' });
         }
         const where = SITES[r.city]?.name ?? '';
+        if (r.watchlist) {
+          return page(res, 200, {
+            city: r.city,
+            title: 'Watchlist bestätigt',
+            body: `<p>Sobald einer der ${r.watchlist} Filme deiner Watchlist in ${where} läuft, bekommst du eine Mail – Filme, die schon laufen, gleich mit dem nächsten stündlichen Abgleich.</p><p><a href="${API_URL}/unsubscribe?token=${token}">Doch nicht? Abbestellen</a></p>`,
+          });
+        }
         return page(res, 200, {
           city: r.city,
           title: 'Bestätigt',
@@ -339,6 +441,23 @@ export function createAlertApi({ db = rpc, mail = sendMail, program = fetchProgr
           if (sent >= MAX_MAILS_PER_RUN) break;
           if (!SITES[alert.city]) continue;
           if (!programs.has(alert.city)) programs.set(alert.city, await program(alert.city));
+          if (alert.titles) {
+            // Watchlist: jeder Film einmal, sobald er im Programm ist – fällt er heraus und kommt wieder, erneut
+            const { date, time } = berlinNow(now());
+            const matches = watchlistMatches(programs.get(alert.city), alert.titles, date, time);
+            const known = new Set(alert.known ?? []);
+            const fresh = matches.filter((m) => !known.has(m.film));
+            if (!fresh.length) continue;
+            try {
+              await mail(watchlistMail(alert, fresh, programs.get(alert.city)));
+              sent++;
+              await db('kino_alert_seen', { p_id: alert.id, p_keys: matches.map((m) => m.film) });
+            } catch (err) {
+              failed++;
+              console.error(`Watchlist ${alert.id}:`, err);
+            }
+            continue;
+          }
           const matches = matchingShows(programs.get(alert.city), alert.query, now());
           // Wer "erneut" gewählt hat, bekommt nur Termine, die in der letzten Mail noch nicht standen
           const known = new Set(alert.known ?? []);
