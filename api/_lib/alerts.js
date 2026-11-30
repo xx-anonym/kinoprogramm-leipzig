@@ -6,7 +6,9 @@
 //   Mailversand  Gmail mit App-Passwort (GMAIL_USER, GMAIL_APP_PASSWORD)
 //
 // Ablauf: Anmelden → Bestätigungsmail (Double-Opt-in) → stündlich prüft notify, ob der Titel im
-// Programm aufgetaucht ist → eine Mail mit den Terminen → Anmeldung wird gelöscht.
+// Programm aufgetaucht ist → eine Mail mit den Terminen → die Anmeldung ruht 30 Tage und wird dann
+// gelöscht – außer jemand wählt in der Mail "bei weiteren Terminen wieder benachrichtigen": Dann gibt
+// es die nächste Mail, sobald neue (noch nicht gemeldete) Termine dazukommen.
 
 export const SITES = {
   leipzig: { name: 'Leipzig', url: 'https://kinoprogramm-leipzig.vercel.app' },
@@ -58,6 +60,9 @@ function berlinNow(now = new Date()) {
 const WEEKDAYS = ['So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa'];
 const dayText = (iso) => `${WEEKDAYS[new Date(`${iso}T12:00:00Z`).getUTCDay()]} ${iso.slice(8, 10)}.${iso.slice(5, 7)}.`;
 
+/** Eine Vorstellung eindeutig benennen – um schon gemeldete Termine wiederzuerkennen. */
+export const showKey = (s) => `${s.cinema}|${s.date}|${s.time}|${s.film}`;
+
 /** Kommende Vorstellungen, auf die der Suchbegriff passt – dieselbe Regel wie die Suche der Seite. */
 export function matchingShows(program, query, now = new Date()) {
   const tokens = fold(query).split(/\s+/).filter(Boolean);
@@ -96,8 +101,12 @@ export function confirmationMail({ email, query, city, token }) {
   return { to: email, subject: `Bitte bestätigen: Benachrichtigung für „${query}“`, text, html, city };
 }
 
-export function notificationMail({ email, query, city }, shows, program) {
+/** Mail mit den (neuen) Terminen. Wer schon einmal benachrichtigt wurde (known), bekommt "Neue Termine". */
+export function notificationMail({ email, query, city, token, known = [] }, shows, program) {
   const site = SITES[city];
+  const repeat = known.length > 0;
+  const again = `${API_URL}/again?token=${token}`;
+  const cancel = `${API_URL}/unsubscribe?token=${token}`;
   const cinemas = new Map((program.cinemas ?? []).map((c) => [c.id, c.name]));
   const listed = shows.slice(0, MAX_SHOWS_IN_MAIL).map((s) => {
     const film = program.films?.[s.film]?.title ?? s.film;
@@ -112,14 +121,15 @@ export function notificationMail({ email, query, city }, shows, program) {
   const more = shows.length - listed.length;
   const link = `${site.url}/?q=${encodeURIComponent(query)}`;
   const text = [
-    `Gute Nachricht: Für „${query}“ gibt es Termine in ${site.name}:`,
+    repeat ? `Neue Termine für „${query}“ in ${site.name}:` : `Gute Nachricht: Für „${query}“ gibt es Termine in ${site.name}:`,
     '',
     ...listed.map((l) => `${l.when}  ${l.what} – ${l.where}`),
     ...(more > 0 ? [`… und ${more} weitere`] : []),
     '',
     `Alle Termine: ${link}`,
     '',
-    `Das war die einzige Benachrichtigung zu „${query}“ – deine Adresse ist jetzt gelöscht.`,
+    `Bei weiteren Terminen wieder benachrichtigen: ${again}`,
+    `Sonst kommt keine weitere Mail, und deine Adresse wird in 30 Tagen gelöscht. Sofort löschen: ${cancel}`,
   ].join('\n');
   const rows = listed
     .map(
@@ -127,12 +137,15 @@ export function notificationMail({ email, query, city }, shows, program) {
         `<tr><td style="padding:3px 12px 3px 0;white-space:nowrap">${l.url ? `<a href="${escapeHtml(l.url)}">${escapeHtml(l.when)}</a>` : escapeHtml(l.when)}</td><td style="padding:3px 12px 3px 0">${escapeHtml(l.what)}</td><td style="padding:3px 0;color:#666">${escapeHtml(l.where)}</td></tr>`,
     )
     .join('');
-  const html = `<p>Gute Nachricht: Für <strong>„${escapeHtml(query)}“</strong> gibt es Termine in ${site.name}:</p>
+  const intro = repeat ? 'Neue Termine für' : 'Gute Nachricht: Für';
+  const html = `<p>${intro} <strong>„${escapeHtml(query)}“</strong> ${repeat ? 'in' : 'gibt es Termine in'} ${site.name}:</p>
 <table style="border-collapse:collapse">${rows}</table>
 ${more > 0 ? `<p>… und ${more} weitere</p>` : ''}
 <p><a href="${escapeHtml(link)}">Alle Termine im Kinoprogramm ${site.name}</a></p>
-<p style="color:#666">Das war die einzige Benachrichtigung zu „${escapeHtml(query)}“ – deine Adresse ist jetzt gelöscht.</p>`;
-  return { to: email, subject: `„${query}“ läuft jetzt in ${site.name}`, text, html, city };
+<p><a href="${again}" style="display:inline-block;padding:10px 16px;background:#b3261e;color:#fff;border-radius:6px;text-decoration:none">Bei weiteren Terminen wieder benachrichtigen</a></p>
+<p style="color:#666">Sonst kommt keine weitere Mail, und deine Adresse wird in 30 Tagen gelöscht. <a href="${cancel}" style="color:#666">Sofort löschen</a></p>`;
+  const subject = repeat ? `Neue Termine: „${query}“ in ${site.name}` : `„${query}“ läuft jetzt in ${site.name}`;
+  return { to: email, subject, text, html, city };
 }
 
 // ---------- Anbindung (in Tests ersetzbar) ----------
@@ -261,7 +274,31 @@ export function createAlertApi({ db = rpc, mail = sendMail, program = fetchProgr
         return page(res, 200, {
           city: r.city,
           title: 'Bestätigt',
-          body: `<p>Sobald „${escapeHtml(r.query)}“ in ${where} im Programm auftaucht, bekommst du eine Mail – einmalig, danach wird die Adresse gelöscht.</p><p><a href="${API_URL}/unsubscribe?token=${token}">Doch nicht? Abbestellen</a></p>`,
+          body: `<p>Sobald „${escapeHtml(r.query)}“ in ${where} im Programm auftaucht, bekommst du eine Mail. Darin kannst du wählen, ob du auch bei weiteren Terminen Bescheid bekommen möchtest.</p><p><a href="${API_URL}/unsubscribe?token=${token}">Doch nicht? Abbestellen</a></p>`,
+        });
+      } catch (err) {
+        console.error(err);
+        return page(res, 500, { title: 'Fehler', body: '<p>Das hat leider nicht geklappt. Bitte später noch einmal versuchen.</p>' });
+      }
+    },
+
+    /** Link aus der Benachrichtigung: GET ?token= zeigt den Knopf, POST meldet wieder an (nur neue Termine). */
+    async again(req, res) {
+      const token = tokenOf(req);
+      if (!token) return page(res, 400, { title: 'Link ungültig', body: '<p>Dieser Link ist unvollständig.</p>' });
+      if (req.method !== 'POST') {
+        return page(res, 200, { title: 'Wieder benachrichtigen', body: `<p>Bei neuen Terminen noch einmal Bescheid bekommen?</p>${actionForm(token, 'Ja, bei weiteren Terminen benachrichtigen')}` });
+      }
+      try {
+        const r = await db('kino_alert_again', { p_token: token });
+        if (r.status === 'unknown') {
+          return page(res, 404, { title: 'Nicht gefunden', body: '<p>Diese Anmeldung gibt es nicht mehr – nach 30 Tagen wird sie gelöscht. Melde dich einfach über die Suche neu an.</p>' });
+        }
+        const where = SITES[r.city]?.name ?? '';
+        return page(res, 200, {
+          city: r.city,
+          title: 'Alles klar',
+          body: `<p>Sobald ein neuer Termin für „${escapeHtml(r.query)}“ in ${where} dazukommt, bekommst du wieder eine Mail – mit nur den neuen Terminen.</p><p><a href="${API_URL}/unsubscribe?token=${token}">Doch nicht? Abbestellen</a></p>`,
         });
       } catch (err) {
         console.error(err);
@@ -296,24 +333,27 @@ export function createAlertApi({ db = rpc, mail = sendMail, program = fetchProgr
       try {
         const due = await db('kino_alert_due');
         const programs = new Map();
-        const done = [];
+        let sent = 0;
         let failed = 0;
         for (const alert of due) {
-          if (done.length >= MAX_MAILS_PER_RUN) break;
+          if (sent >= MAX_MAILS_PER_RUN) break;
           if (!SITES[alert.city]) continue;
           if (!programs.has(alert.city)) programs.set(alert.city, await program(alert.city));
-          const shows = matchingShows(programs.get(alert.city), alert.query, now());
-          if (!shows.length) continue;
+          const matches = matchingShows(programs.get(alert.city), alert.query, now());
+          // Wer "erneut" gewählt hat, bekommt nur Termine, die in der letzten Mail noch nicht standen
+          const known = new Set(alert.known ?? []);
+          const fresh = matches.filter((s) => !known.has(showKey(s)));
+          if (!fresh.length) continue;
           try {
-            await mail(notificationMail(alert, shows, programs.get(alert.city)));
-            done.push(alert.id);
+            await mail(notificationMail(alert, fresh, programs.get(alert.city)));
+            sent++;
+            await db('kino_alert_notified', { p_id: alert.id, p_shows: matches.map(showKey) });
           } catch (err) {
             failed++;
-            console.error(`Mail an Anmeldung ${alert.id}:`, err);
+            console.error(`Benachrichtigung ${alert.id}:`, err);
           }
         }
-        if (done.length) await db('kino_alert_mark_notified', { p_ids: done });
-        return sendJson(res, failed ? 500 : 200, { due: due.length, sent: done.length, failed });
+        return sendJson(res, failed ? 500 : 200, { due: due.length, sent, failed });
       } catch (err) {
         console.error(err);
         return sendJson(res, 500, { error: String(err.message ?? err) });

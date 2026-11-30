@@ -742,7 +742,7 @@ function notifyBox(query) {
       <button type="submit">Benachrichtigen</button>
     </div>
     <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
-    <p class="notify-small">Zuerst kommt eine Mail zum Bestätigen. Danach höchstens eine Benachrichtigung – dann wird die Adresse gelöscht.</p>
+    <p class="notify-small">Zuerst kommt eine Mail zum Bestätigen. Danach eine Benachrichtigung, sobald der Film läuft – auf Wunsch auch bei weiteren Terminen.</p>
   </form>`;
 }
 

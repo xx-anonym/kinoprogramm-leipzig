@@ -141,9 +141,12 @@ Findet die Suche nichts, bietet die Seite an: „Mail bekommen, sobald „…“
 2. Bestätigen und Abbestellen laufen über Links in der Mail; erst ein Knopf auf der Seite löst die
    Aktion aus (Virenscanner in Postfächern öffnen Links von selbst).
 3. Nach jedem stündlichen Lauf ruft der Workflow `POST /api/alerts/notify` auf: Passt der Suchbegriff
-   (gleiche Regel wie die Suche der Seite) auf eine kommende Vorstellung, gibt es **eine** Mail mit den
-   Terminen, danach wird die Anmeldung gelöscht. Unbestätigte verschwinden nach 7 Tagen, alle
-   spätestens nach einem Jahr.
+   (gleiche Regel wie die Suche der Seite) auf eine kommende Vorstellung, gibt es eine Mail mit den
+   Terminen. Die gemeldeten Termine werden gemerkt, die Anmeldung ruht danach.
+4. In der Mail: „Bei weiteren Terminen wieder benachrichtigen“ (`/api/alerts/again`). Dann kommt die
+   nächste Mail, sobald Termine auftauchen, die noch nicht gemeldet wurden – mit nur diesen Terminen.
+   Ohne Klick wird die Anmeldung 30 Tage nach der Benachrichtigung gelöscht, unbestätigte nach 7 Tagen,
+   alle spätestens nach einem Jahr.
 
 Die Anmeldungen liegen in Supabase (Projekt „tauchlog“, eigener Bereich `kinoprogramm`, nicht über
 die API lesbar); die Funktionen `public.kino_alert_*` verlangen ein Geheimnis, das nur Vercel kennt.

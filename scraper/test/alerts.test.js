@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { cleanEmail, cleanQuery, createAlertApi, matchingShows, notificationMail } from '../../api/_lib/alerts.js';
+import { cleanEmail, cleanQuery, createAlertApi, matchingShows, notificationMail, showKey } from '../../api/_lib/alerts.js';
 
 const NOW = new Date('2026-11-30T18:00:00Z'); // 19:00 Uhr in Leipzig
 const TOKEN = 'a'.repeat(48);
@@ -138,12 +138,12 @@ test('Bestätigen und Abbestellen erst per Knopf (Virenscanner öffnen Links von
   assert.equal((await call(api.confirm, { query: { token: 'kaputt' } })).statusCode, 400);
 });
 
-test('Stündlicher Lauf: nur passende Anmeldungen bekommen eine Mail und werden gelöscht', async () => {
+test('Stündlicher Lauf: nur passende Anmeldungen bekommen eine Mail, die Termine werden gemerkt', async () => {
   const due = [
-    { id: 'id-avatar', email: 'a@example.org', query: 'Avatar', city: 'leipzig', token: TOKEN },
-    { id: 'id-dune', email: 'b@example.org', query: 'Dune', city: 'leipzig', token: TOKEN },
+    { id: 'id-avatar', email: 'a@example.org', query: 'Avatar', city: 'leipzig', token: TOKEN, known: [] },
+    { id: 'id-dune', email: 'b@example.org', query: 'Dune', city: 'leipzig', token: TOKEN, known: [] },
   ];
-  const { api, calls } = setup({ dbResults: { kino_alert_due: due, kino_alert_mark_notified: 1 } });
+  const { api, calls } = setup({ dbResults: { kino_alert_due: due, kino_alert_notified: 1 } });
   const res = await call(api.notify, { method: 'POST' });
   assert.deepEqual(res.json(), { due: 2, sent: 1, failed: 0 });
   assert.equal(calls.mail.length, 1);
@@ -151,14 +151,49 @@ test('Stündlicher Lauf: nur passende Anmeldungen bekommen eine Mail und werden 
   assert.match(calls.mail[0].subject, /„Avatar“ läuft jetzt in Leipzig/);
   assert.match(calls.mail[0].text, /Do 17\.12\. 20:00 {2}Avatar: Fire and Ash \(3D\) – CineStar Petersbogen/);
   assert.match(calls.mail[0].text, /\?q=Avatar/);
-  assert.deepEqual(calls.db.at(-1), ['kino_alert_mark_notified', { p_ids: ['id-avatar'] }]);
+  assert.match(calls.mail[0].text, new RegExp(`Bei weiteren Terminen wieder benachrichtigen: .*/api/alerts/again\\?token=${TOKEN}`));
+  assert.deepEqual(calls.db.at(-1), ['kino_alert_notified', { p_id: 'id-avatar', p_shows: ['cinestar|2026-12-17|20:00|avatar'] }]);
   assert.equal((await call(api.notify, { method: 'GET' })).statusCode, 405);
 
-  // Mail scheitert → Anmeldung bleibt für den nächsten Lauf
+  // Mail scheitert → nichts gemerkt, nächster Lauf versucht es erneut
   const failing = setup({ dbResults: { kino_alert_due: due }, mailFails: true });
   const r2 = await call(failing.api.notify, { method: 'POST' });
   assert.equal(r2.statusCode, 500);
-  assert.ok(!failing.calls.db.some(([name]) => name === 'kino_alert_mark_notified'));
+  assert.ok(!failing.calls.db.some(([name]) => name === 'kino_alert_notified'));
+});
+
+test('Erneut benachrichtigen: nur Termine, die in der letzten Mail noch nicht standen', async () => {
+  const known = program.shows.map(showKey); // alles schon gemeldet
+  const alert = { id: 'id-avatar', email: 'a@example.org', query: 'Avatar', city: 'leipzig', token: TOKEN, known };
+  const quiet = setup({ dbResults: { kino_alert_due: [alert] } });
+  assert.deepEqual((await call(quiet.api.notify, { method: 'POST' })).json(), { due: 1, sent: 0, failed: 0 });
+  assert.equal(quiet.calls.mail.length, 0, 'nichts Neues → keine Mail');
+
+  const newShow = { cinema: 'cinestar', film: 'avatar', date: '2026-12-18', time: '17:00' };
+  program.shows.push(newShow);
+  try {
+    const { api, calls } = setup({ dbResults: { kino_alert_due: [alert], kino_alert_notified: 1 } });
+    assert.deepEqual((await call(api.notify, { method: 'POST' })).json(), { due: 1, sent: 1, failed: 0 });
+    assert.match(calls.mail[0].subject, /^Neue Termine: „Avatar“ in Leipzig/);
+    assert.match(calls.mail[0].text, /Fr 18\.12\. 17:00/);
+    assert.doesNotMatch(calls.mail[0].text, /Do 17\.12\./, 'schon gemeldeter Termin fehlt');
+    // gemerkt werden alle aktuellen Termine, damit nichts doppelt kommt
+    assert.deepEqual(calls.db.at(-1)[1].p_shows.sort(), ['cinestar|2026-12-17|20:00|avatar', 'cinestar|2026-12-18|17:00|avatar']);
+  } finally {
+    program.shows.pop();
+  }
+});
+
+test('Link „wieder benachrichtigen“: erst Knopf, dann aktiv', async () => {
+  const { api, calls } = setup({ dbResults: { kino_alert_again: { status: 'armed', query: 'Avatar', city: 'hamburg' } } });
+  const view = await call(api.again, { query: { token: TOKEN } });
+  assert.match(view.body, /<form method="post">/);
+  assert.equal(calls.db.length, 0);
+  const done = await call(api.again, { method: 'POST', body: { token: TOKEN } });
+  assert.match(done.body, /neuer Termin für „Avatar“ in Hamburg/);
+  assert.deepEqual(calls.db.at(-1), ['kino_alert_again', { p_token: TOKEN }]);
+  const gone = setup({ dbResults: { kino_alert_again: { status: 'unknown' } } });
+  assert.equal((await call(gone.api.again, { method: 'POST', body: { token: TOKEN } })).statusCode, 404);
 });
 
 test('Benachrichtigung listet höchstens zwölf Termine', () => {
