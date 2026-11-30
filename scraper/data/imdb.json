@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-11-30T19:01:05.328Z",
+ "ratingsUpdated": "2026-11-30T23:00:57.753Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -1814,7 +1814,7 @@
   "checkertobi3dieheimlicheherrscherindererde": {
    "id": "tt39104671",
    "title": "Checker Tobi 3 – Die Heimliche Herrscherin der Erde",
-   "seen": "2026-11-16",
+   "seen": "2026-11-30",
    "rating": 6.8,
    "votes": 223,
    "names": [
@@ -4324,6 +4324,19 @@
    ],
    "released": 1974
   },
+  "grussevommars": {
+   "id": "tt32414401",
+   "title": "Grüsse vom Mars",
+   "year": 2024,
+   "names": [
+    "Greetings from Mars",
+    "Grüsse vom Mars"
+   ],
+   "released": 2024,
+   "seen": "2026-11-30",
+   "rating": 6.9,
+   "votes": 117
+  },
   "gupiundderkonigdernichtlachenkann": {
    "id": null,
    "title": "Gupi und der König, der nicht lachen kann",
@@ -5351,6 +5364,18 @@
    "attempts": 1,
    "seen": "2026-10-26"
   },
+  "ink": {
+   "id": "tt1071804",
+   "title": "Ink",
+   "year": 2009,
+   "names": [
+    "Ink"
+   ],
+   "released": 2009,
+   "seen": "2026-11-30",
+   "rating": 6.8,
+   "votes": 23025
+  },
   "inliebeeurehilde": {
    "id": "tt20420646",
    "title": "In Liebe, Eure Hilde",
@@ -5818,7 +5843,7 @@
    "id": "tt36987365",
    "title": "Kein Land für Niemand - Abschottung eines Einwanderungslandes",
    "year": 2025,
-   "seen": "2026-11-24",
+   "seen": "2026-11-30",
    "rating": 6.6,
    "votes": 226,
    "names": [
@@ -5836,6 +5861,17 @@
     "Kengur se vraca kuci"
    ],
    "released": 2026
+  },
+  "kevinalleininnewyork": {
+   "id": "tt0104431",
+   "title": "Kevin - Allein in New York",
+   "names": [
+    "Home Alone 2: Lost in New York"
+   ],
+   "released": 1992,
+   "seen": "2026-11-30",
+   "rating": 6.9,
+   "votes": 466510
   },
   "kevinalleinzuhaus": {
    "id": "tt0099785",
@@ -6764,6 +6800,13 @@
     "The Holiday"
    ],
    "released": 2006
+  },
+  "liebezumleben": {
+   "id": null,
+   "title": "Die Liebe zum Leben",
+   "checked": "2026-11-30",
+   "attempts": 1,
+   "seen": "2026-11-30"
   },
   "liebhaberinnen": {
    "id": "tt17678558",
@@ -8717,6 +8760,18 @@
    ],
    "released": 2026
   },
+  "peanutbutterfalcon": {
+   "id": "tt4364194",
+   "title": "The Peanut Butter Falcon",
+   "year": 2019,
+   "names": [
+    "The Peanut Butter Falcon"
+   ],
+   "released": 2019,
+   "seen": "2026-11-30",
+   "rating": 7.6,
+   "votes": 122505
+  },
   "perfektegeheimniscinestrickeninstade": {
    "id": null,
    "title": "Das perfekte Geheimnis - CineStricken in Stade",
@@ -8778,6 +8833,18 @@
     "Peterchens Mondfahrt"
    ],
    "released": 2021
+  },
+  "petterssonundfindus2dasschonsteweihnachtenuberhaupt": {
+   "id": "tt4764566",
+   "title": "Pettersson und Findus 2: Das schönste Weihnachten überhaupt",
+   "year": 2016,
+   "names": [
+    "Pettersson und Findus 2 - Das schönste Weihnachten überhaupt"
+   ],
+   "released": 2016,
+   "seen": "2026-11-30",
+   "rating": 5.5,
+   "votes": 524
   },
   "petterssonundfindusdasschonsteweihnachtenuberhaupt": {
    "id": "tt4764566",
@@ -8925,7 +8992,7 @@
    "id": "tt33041522",
    "title": "Der Prank - April, April",
    "year": 2025,
-   "seen": "2026-11-27",
+   "seen": "2026-11-30",
    "rating": 6.1,
    "votes": 79,
    "names": [
@@ -9671,6 +9738,19 @@
    "rating": 6.8,
    "votes": 3773
   },
+  "ronjaraubertochter": {
+   "id": "tt0088015",
+   "title": "Ronja Räubertochter",
+   "year": 1984,
+   "names": [
+    "Ronia: The Robber's Daughter",
+    "Ronja Rövardotter"
+   ],
+   "released": 1984,
+   "seen": "2026-11-30",
+   "rating": 7.3,
+   "votes": 13155
+  },
   "rosaluxemburg": {
    "id": "tt0091869",
    "title": "Rosa Luxemburg",
@@ -9951,7 +10031,7 @@
   "schonstemadchenderwelt": {
    "id": "tt7776838",
    "title": "Das schönste Mädchen der Welt",
-   "seen": "2026-10-15",
+   "seen": "2026-11-30",
    "rating": 7.2,
    "votes": 2513,
    "names": [
@@ -10092,7 +10172,7 @@
   "shaundasschaf3spukimkurbisfeld": {
    "id": "tt36841161",
    "title": "Shaun das Schaf 3 - Spuk im Kürbisfeld",
-   "seen": "2026-11-06",
+   "seen": "2026-11-30",
    "rating": 7.1,
    "votes": 4383,
    "names": [
@@ -12009,7 +12089,7 @@
   "watchingpeoplewatchingbirds": {
    "id": "tt14031106",
    "title": "Watching People Watching Birds",
-   "seen": "2026-11-26",
+   "seen": "2026-11-30",
    "rating": 8.3,
    "votes": 25,
    "names": [
