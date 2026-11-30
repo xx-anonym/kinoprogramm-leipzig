@@ -1083,6 +1083,62 @@ async function init() {
   render();
 }
 
+// ---------- Watchlist (geheim: Strg/⌘+Ö, siehe watchlist.js) ----------
+
+/** Wie filmKey im Scraper (scraper/src/lib/normalize.js) und in api/_lib/watchlist.js. */
+function filmKey(title) {
+  return String(title)
+    .toLowerCase()
+    .replace(/ß/g, 'ss')
+    .normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\(\s*(19|20)\d{2}\s*\)\s*$/, '')
+    .replace(/^\s*(der|die|das|the)\s+/, '')
+    .replace(/&|\s\+\s/g, 'und')
+    .replace(/[^a-z0-9]+/g, '');
+}
+
+/**
+ * Filme mit kommenden Vorstellungen, die auf der Watchlist ([{ n: Name, y: Jahr }]) stehen – gleiche Regel
+ * wie api/_lib/watchlist.js: deutscher Titel, IMDb-Titel (aka) oder Originaltitel, Jahr ±1; ohne Jahr nur
+ * bei langen Titeln.
+ */
+function watchlistMatches(entries) {
+  const wanted = new Map();
+  for (const { n, y } of entries) {
+    const k = filmKey(n);
+    if (k.length >= 2) wanted.set(k, [...(wanted.get(k) ?? []), y ?? null]);
+  }
+  const now = berlinNow();
+  const upcoming = groupBy(
+    state.data.shows.filter((s) => s.date > now.date || (s.date === now.date && s.time > now.time)),
+    (s) => s.film,
+  );
+  const fits = (wantedYear, year, key) => (wantedYear && year ? Math.abs(wantedYear - year) <= 1 : key.length >= 10);
+  const result = [];
+  for (const [film, shows] of upcoming) {
+    const f = state.data.films[film] ?? {};
+    const year = f.released ?? f.year ?? null;
+    const keys = new Set([film, filmKey(f.title ?? ''), ...(f.aka ?? []).map(filmKey), ...(f.original ? [filmKey(f.original)] : [])]);
+    if ([...keys].some((k) => (wanted.get(k) ?? []).some((y) => fits(y, year, k)))) {
+      result.push({ film, title: f.title ?? film, aka: f.aka ?? [], shows });
+    }
+  }
+  const first = (m) => `${m.shows[0].date} ${m.shows[0].time}`;
+  return result.sort((a, b) => first(a).localeCompare(first(b)));
+}
+
+/** Zum Film springen: Filmansicht, Suche nach dem Titel, erster Tag mit Vorstellung (oder „Demnächst“). */
+function showFilm(title, firstDate) {
+  state.view = 'film';
+  state.query = title;
+  $('#search').value = title;
+  state.day = firstDate && firstDate <= lastShownDay() ? (firstDate < state.today ? state.today : firstDate) : LATER;
+  saveSettings();
+  render();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
 // Für das Glücksrad (wheel.js): alle Filme des ausgewählten Tages (Kino-Auswahl gilt, die Suche nicht)
 window.kinoprogramm = {
   dayFilms() {
@@ -1101,6 +1157,18 @@ window.kinoprogramm = {
       titles: [...titles].sort((a, b) => a.localeCompare(b, 'de', { sensitivity: 'base' })),
       note: notes.filter(Boolean).join(', '),
     };
+  },
+  // Für den Watchlist-Dialog (watchlist.js)
+  watchlist: {
+    ready: () => Boolean(state.data),
+    matches: (entries) => (state.data ? watchlistMatches(entries) : []),
+    cinemaName: (id) => state.data?.cinemas.find((c) => c.id === id)?.name ?? id,
+    day: (iso) => `${weekday(iso)} ${shortDate(iso)}`,
+    show: showFilm,
+    city: CITY,
+    cityName: CITY_NAME,
+    api: ALERT_API,
+    emailKey: EMAIL_KEY,
   },
 };
 

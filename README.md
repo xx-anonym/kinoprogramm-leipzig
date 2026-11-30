@@ -161,6 +161,19 @@ Umgebungsvariablen im Vercel-Projekt **kinoprogramm-leipzig**:
 
 Solange eine Variable fehlt, zeigt die Seite das Formular nicht an (`GET /api/alerts/status`).
 
+### Geheim: Watchlist-Alarm (Strg+Ö bzw. ⌘+Ö)
+
+Nur über das Tastenkürzel öffnet sich ein Dialog (`public/watchlist.js`): Letterboxd-Export
+(`watchlist.csv`, Spalten „Name“ und „Year“) hochladen, sofort sehen, was davon schon läuft, und
+sich per Mail benachrichtigen lassen. Eine Watchlist ist eine Anmeldung mit allen Filmen (Spalte
+`titles`); sie bleibt aktiv und meldet jeden Film, sobald er ins Programm kommt (fällt er heraus und
+kommt wieder, erneut). Eine neue Liste ersetzt die alte erst nach erneuter Bestätigung.
+
+Abgleich (`api/_lib/watchlist.js`, gleiche Regel in `public/app.js`): Letterboxd nennt die Filme
+meist englisch, die Kinos deutsch. Deshalb zählen auch die IMDb-Titel des Films (`films[].aka` in
+`program.json`, aus `scraper/data/imdb.json`) und das Jahr (±1, `films[].released`); ohne Jahr nur bei
+langen Titeln – „Home“ oder „Us“ wären zu unsicher.
+
 ## Umkreis-Filter
 
 Jedes Kino hat in `scraper/src/cities/*.js` seine Koordinaten (`location`, aus kinoheld bzw.

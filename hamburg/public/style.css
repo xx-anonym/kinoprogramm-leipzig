@@ -830,6 +830,74 @@ a.time:hover {
   color: var(--text);
 }
 
+/* Watchlist-Alarm (geheim, Strg/⌘+Ö) */
+.wl-body {
+  padding: 4px 16px 16px;
+}
+
+.wl-drop {
+  display: block;
+  margin: 12px 0 6px;
+  padding: 18px 14px;
+  border: 2px dashed var(--border);
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.wl-drop:hover,
+.wl-drop.over {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.wl-drop input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.wl-help {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.wl-list {
+  margin: 0 0 12px;
+  padding-left: 18px;
+}
+
+.wl-list li {
+  margin: 4px 0;
+}
+
+.wl-list .link-button {
+  border: 0;
+  padding: 0;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.wl-form {
+  max-width: none;
+  margin: 12px 0 0;
+}
+
+.wl-message {
+  margin: 10px 0 0;
+}
+
+.wl-message:empty {
+  display: none;
+}
+
 /* Honigtopf gegen Bots: für Menschen unsichtbar */
 .hp {
   position: absolute;
