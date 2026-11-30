@@ -28,7 +28,7 @@ export const MIN_VOTES = 25;
 const DAY = 24 * 3600 * 1000;
 const RATINGS_MAX_AGE = 20 * 3600 * 1000; // Bewertungen etwa einmal am Tag auffrischen
 const RETRY_AFTER = 7 * DAY; // nicht gefundene Filme (oft noch ohne deutschen Titel bei IMDb) erneut versuchen …
-const MAX_ATTEMPTS = 4; // … aber nicht ewig
+const MAX_ATTEMPTS = 12; // … aber nicht ewig (Vorverkauf beginnt bis zu 60 Tage vor dem Start – vorher hat IMDb keine Bewertung)
 const FORGET_AFTER = 60 * DAY; // Filme, die lange nicht mehr laufen, aus dem Zwischenspeicher entfernen
 
 const MOVIE_TYPES = new Set(['movie', 'tvMovie', 'video', 'tvSpecial']);
