@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-11-30T12:01:01.262Z",
+ "ratingsUpdated": "2026-11-30T14:02:21.203Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -2885,7 +2885,7 @@
   "ebenezerachristmascarol": {
    "id": "tt38773219",
    "title": "Ebenezer: A Christmas Carol",
-   "seen": "2026-11-18",
+   "seen": "2026-11-30",
    "rating": 7.2,
    "votes": 17361,
    "names": [
@@ -5058,7 +5058,7 @@
   "hungergamessunriseonthereaping": {
    "id": "tt32558705",
    "title": "The Hunger Games: Sunrise on the Reaping",
-   "seen": "2026-11-29",
+   "seen": "2026-11-30",
    "rating": 7.5,
    "votes": 44925,
    "names": [
@@ -6195,9 +6195,9 @@
   "labolanegraspanischeovmitdtut": {
    "id": null,
    "title": "La Bola Negra (spanische OV mit dt. UT)",
-   "checked": "2026-11-23",
-   "attempts": 1,
-   "seen": "2026-11-29"
+   "checked": "2026-11-30",
+   "attempts": 2,
+   "seen": "2026-11-30"
   },
   "lacasa": {
    "id": "tt37366525",
@@ -6745,7 +6745,7 @@
   "lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamirstrickkino": {
    "id": "tt43598591",
    "title": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir (Strick-Kino)",
-   "seen": "2026-11-28",
+   "seen": "2026-11-30",
    "rating": 7.7,
    "votes": 205,
    "names": [
@@ -8158,6 +8158,13 @@
    ],
    "released": 2025
   },
+  "nurfurverruckte": {
+   "id": null,
+   "title": "Nur für Verrückte",
+   "checked": "2026-11-30",
+   "attempts": 1,
+   "seen": "2026-11-30"
+  },
   "nurnberg": {
    "id": "tt29567915",
    "title": "Nürnberg",
@@ -8482,6 +8489,24 @@
   "papaistamsamstaggestorben": {
    "id": null,
    "title": "Papa ist am Samstag Gestorben",
+   "checked": "2026-11-30",
+   "attempts": 1,
+   "seen": "2026-11-30"
+  },
+  "papayasgrossereise": {
+   "id": "tt38350704",
+   "title": "Papayas große Reise",
+   "names": [
+    "Papaya"
+   ],
+   "released": 2025,
+   "seen": "2026-11-30",
+   "rating": 6.5,
+   "votes": 46
+  },
+  "papayasgrossereiseohnedialoge": {
+   "id": null,
+   "title": "Papayas große Reise (ohne Dialoge)",
    "checked": "2026-11-30",
    "attempts": 1,
    "seen": "2026-11-30"
@@ -9161,6 +9186,17 @@
     "Druk"
    ],
    "released": 2020
+  },
+  "raygunn": {
+   "id": "tt18270542",
+   "title": "Ray Gunn",
+   "names": [
+    "Ray Gunn"
+   ],
+   "released": 2026,
+   "seen": "2026-11-30",
+   "rating": 7.5,
+   "votes": 403
   },
   "rbo202627dernussknackerroyalballet": {
    "id": null,
@@ -11296,6 +11332,18 @@
    "attempts": 1,
    "seen": "2026-11-30"
   },
+  "umamusumepuritidabishinjidainotobira": {
+   "id": "tt30648377",
+   "title": "Umamusume Puritidabi: Shinjidai no Tobira",
+   "names": [
+    "Uma Musume: Pretty Derby - Beginning of a New Era",
+    "Umamusume Puritî Dâbî Shinjidai no Tobira"
+   ],
+   "released": 2024,
+   "seen": "2026-11-30",
+   "rating": 7.7,
+   "votes": 1196
+  },
   "underpressureeintieferrissdurchdieusa": {
    "id": null,
    "title": "Under Pressure - Ein tiefer Riss durch die USA",
@@ -11324,6 +11372,17 @@
     "Das Ungesagte"
    ],
    "released": 2025
+  },
+  "unholynight": {
+   "id": "tt39386269",
+   "title": "Unholy Night",
+   "names": [
+    "Unholy Night"
+   ],
+   "released": 2026,
+   "seen": "2026-11-30",
+   "rating": 6.2,
+   "votes": 94
   },
   "unlesswedancequeerefilmezurlangstennacht": {
    "id": null,
@@ -11586,6 +11645,17 @@
    "title": "VHS Überraschungsfilm",
    "seen": "2026-10-22"
   },
+  "violentnight": {
+   "id": "tt12003946",
+   "title": "Violent Night",
+   "names": [
+    "Violent Night"
+   ],
+   "released": 2022,
+   "seen": "2026-11-30",
+   "rating": 6.7,
+   "votes": 124488
+  },
   "violentnight2einetodlichebescherung": {
    "id": null,
    "title": "Violent Night 2 - Eine Tödliche Bescherung",
@@ -11599,6 +11669,17 @@
    "checked": "2026-11-30",
    "attempts": 1,
    "seen": "2026-11-30"
+  },
+  "violentnighteinetodlichebescherung": {
+   "id": "tt12003946",
+   "title": "Violent Night - Eine Tödliche Bescherung",
+   "names": [
+    "Violent Night"
+   ],
+   "released": 2022,
+   "seen": "2026-11-30",
+   "rating": 6.7,
+   "votes": 124488
   },
   "virages": {
    "id": "tt41855444",
