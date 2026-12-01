@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-01T08:01:01.911Z",
+  "generatedAt": "2026-12-01T09:00:57.954Z",
   "days": ["2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":118},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":303},
-    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":422},
+    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":423},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":210},
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":171},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":52},
@@ -41,6 +41,7 @@
     "carriedessatansjungstetochter": {"title":"Carrie - Des Satans jüngste Tochter","duration":104,"original":"Carrie","year":1976,"imdb":{"id":"tt0074285","rating":7.4,"votes":239358},"aka":["Carrie"],"released":1976},
     "chajaundmimiundderklangderworte": {"title":"Chaja und Mimi + der Klang der Worte","duration":85},
     "chopineinesonateinparis": {"title":"Chopin - Eine Sonate in Paris","duration":114,"original":"Chopin, Chopin!","year":2025,"imdb":{"id":"tt33305572","rating":6.4,"votes":1112},"aka":["Chopin, Chopin!"],"released":2025},
+    "cinesneakovtheoriginalsurprisepreview": {"title":"CineSneak OV: The original surprise preview"},
     "comediefrancaise": {"title":"Comédie Francaise","duration":75,"imdb":{"id":"tt37846373","rating":6.8,"votes":1143},"aka":["De la Comédie-Française"],"released":2026},
     "corpusdelicti": {"title":"Corpus Delicti","duration":108,"imdb":{"id":"tt37804242","rating":5.8,"votes":284},"aka":["The Method"],"released":2026},
     "coward": {"title":"Coward","duration":127,"imdb":{"id":"tt39328391","rating":7.4,"votes":1943},"released":2026},
@@ -1007,6 +1008,7 @@
     {"cinema":"regina","film":"labolanegra","date":"2026-12-07","time":"20:00","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1114787%26apos%3B"},
     {"cinema":"regina","film":"raygunn","date":"2026-12-07","time":"20:00","version":"OV","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1115148%26apos%3B"},
     {"cinema":"uci","film":"gewisseetwas","date":"2026-12-07","time":"20:10"},
+    {"cinema":"cinestar","film":"cinesneakovtheoriginalsurprisepreview","date":"2026-12-07","time":"20:10","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186153"},
     {"cinema":"cinestar","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-07","time":"20:10","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186076"},
     {"cinema":"uci","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-07","time":"20:15"},
     {"cinema":"regina","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-07","time":"20:15","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1114713%26apos%3B"},
