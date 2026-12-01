@@ -2989,6 +2989,13 @@
    ],
    "released": 1990
   },
+  "eethahindihindiomu": {
+   "id": null,
+   "title": "Eetha (Hindi) (Hindi OmU)",
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "seen": "2026-12-01"
+  },
   "eichemeinzuhause": {
    "id": "tt10368758",
    "title": "Die Eiche - Mein Zuhause",
@@ -6318,7 +6325,7 @@
    "title": "La Bola Negra (spanische OV mit dt. UT)",
    "checked": "2026-11-30",
    "attempts": 2,
-   "seen": "2026-11-30"
+   "seen": "2026-12-01"
   },
   "lacasa": {
    "id": "tt37366525",
@@ -11566,7 +11573,7 @@
    "id": null,
    "skip": true,
    "title": "Überraschungspremiere",
-   "seen": "2026-11-30"
+   "seen": "2026-12-01"
   },
   "udtateer": {
    "id": null,
@@ -11621,7 +11628,7 @@
     "Umamusume Puritî Dâbî Shinjidai no Tobira"
    ],
    "released": 2024,
-   "seen": "2026-11-30",
+   "seen": "2026-12-01",
    "rating": 7.7,
    "votes": 1196
   },
@@ -11661,7 +11668,7 @@
     "Unholy Night"
    ],
    "released": 2026,
-   "seen": "2026-11-30",
+   "seen": "2026-12-01",
    "rating": 6.2,
    "votes": 94
   },
