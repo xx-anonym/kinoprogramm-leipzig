@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:01:03.644Z",
+  "generatedAt": "2026-12-01T03:02:46.614Z",
   "days": ["2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":42},
@@ -201,7 +201,7 @@
     "glaube": {"title":"Glaube","duration":118,"original":"Los domingos","year":2025,"imdb":{"id":"tt35513027","rating":7.3,"votes":5905},"aka":["Sundays","Los domingos"],"released":2025},
     "glennkilleinschafskrimiseniorenkino": {"title":"Glennkill: Ein Schafskrimi – Seniorenkino"},
     "godzillaminuszero": {"title":"Godzilla Minus Zero","duration":135,"original":"ゴジラ-0.0","year":2026,"imdb":{"id":"tt34384661","rating":7.8,"votes":34247},"released":2026},
-    "gohan": {"title":"Gohan","duration":145},
+    "gohan": {"title":"Gohan","duration":145,"imdb":{"id":"tt36958999","rating":7.4,"votes":1183},"released":2026},
     "gremlins": {"title":"Gremlins","duration":106,"imdb":{"id":"tt0087363","rating":7.3,"votes":280411},"released":1984},
     "gremlinskleinemonster": {"title":"Gremlins - Kleine Monster","duration":100,"original":"Gremlins","year":1984,"imdb":{"id":"tt0087363","rating":7.3,"votes":280411},"aka":["Gremlins"],"released":1984},
     "grosseskinodieverurteilten": {"title":"Grosses Kino: Die Verurteilten","duration":142,"original":"The Shawshank Redemption","imdb":{"id":"tt0111161","rating":9.3,"votes":3269565},"aka":["The Shawshank Redemption"],"released":1994},
