@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:01:24.111Z",
+  "generatedAt": "2026-12-01T11:01:52.306Z",
   "days": ["2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":42},
@@ -96,7 +96,7 @@
     "chopineinesonateinparis": {"title":"Chopin - Eine Sonate in Paris","duration":114,"original":"Chopin, Chopin!","year":2025,"imdb":{"id":"tt33305572","rating":6.4,"votes":1112},"aka":["Chopin, Chopin!"],"released":2025},
     "cinelutt": {"title":"Cinelütt","duration":45},
     "clayface": {"title":"Clayface","imdb":{"id":"tt34890576","rating":7.5,"votes":57191},"released":2026},
-    "clubkid": {"title":"Club Kid","duration":122,"imdb":{"id":"tt38058097","rating":8.1,"votes":4497},"released":2026},
+    "clubkid": {"title":"Club Kid","duration":122,"year":2026,"imdb":{"id":"tt38058097","rating":8.1,"votes":4497},"released":2026},
     "cocktailfureineleiche": {"title":"Cocktail für eine Leiche","duration":80,"original":"Rope","year":1948,"imdb":{"id":"tt0040746","rating":7.9,"votes":167612},"aka":["Rope"],"released":1948},
     "comediefrancaise": {"title":"Comédie Française","duration":85,"original":"De la Comédie-Française","year":2026,"imdb":{"id":"tt37846373","rating":6.8,"votes":1143},"aka":["De la Comédie-Française"],"released":2026},
     "coward": {"title":"Coward","duration":127,"year":2026,"imdb":{"id":"tt39328391","rating":7.4,"votes":1943},"released":2026},
@@ -179,7 +179,7 @@
     "einkafigvollernarren": {"title":"Ein Käfig voller Narren","duration":103},
     "einseltsamespaar": {"title":"Ein seltsames Paar","duration":100,"original":"The Odd Couple","imdb":{"id":"tt0063374","rating":7.6,"votes":40654},"aka":["The Odd Couple"],"released":1968},
     "eintalentfursmorden": {"title":"Ein Talent fürs Morden","duration":105,"original":"A Talent for Murder","year":2026,"imdb":{"id":"tt14129116","rating":6.3,"votes":3107},"aka":["A Talent for Murder"],"released":2026},
-    "eineletzterunde": {"title":"Eine letzte Runde","duration":98,"original":"Le città di pianura","imdb":{"id":"tt36491632","rating":7.1,"votes":3817},"aka":["The Last One for the Road","Le città di pianura"],"released":2025},
+    "eineletzterunde": {"title":"Eine letzte Runde","duration":98,"original":"Le città di pianura","year":2025,"imdb":{"id":"tt36491632","rating":7.1,"votes":3817},"aka":["The Last One for the Road","Le città di pianura"],"released":2025},
     "eisernewildnisheartofthebeast": {"title":"Eiserne Wildnis - Heart Of The Beast","duration":101,"original":"Heart of the Beast","year":2026,"imdb":{"id":"tt7526136","rating":7.1,"votes":70674},"aka":["Heart of the Beast"],"released":2026},
     "elolivoderolivenbaum": {"title":"El Olivo - Der Olivenbaum","duration":98,"original":"El olivo","year":2016,"imdb":{"id":"tt3655972","rating":6.8,"votes":4055},"aka":["The Olive Tree","El olivo"],"released":2016},
     "emilunddiedetektive": {"title":"Emil und die Detektive","duration":100,"year":2026,"imdb":{"id":"tt39381622","rating":7.2,"votes":94},"released":2026},
