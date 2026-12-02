@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:01:10.725Z",
+  "generatedAt": "2026-12-02T02:01:09.476Z",
   "days": ["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":39},
@@ -1027,7 +1027,7 @@
     {"cinema":"cinestar-stade","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-04","time":"19:30","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118157"},
     {"cinema":"burgkino","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-04","time":"19:30","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3733041808&bgswitch=false&resize=false"},
     {"cinema":"cinemotion-winsen","film":"tributevonpanemsunriseonthereaping","date":"2026-12-04","time":"19:30","url":"https://www.kinoheld.de/kino/winsen/kinocenter-winsen/vorstellung/77324"},
-    {"cinema":"blankenese","film":"paralleleleben","date":"2026-12-04","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/blankeneser-kino-hamburg/vorstellung/400040"},
+    {"cinema":"blankenese","film":"lieblingsmenschen","date":"2026-12-04","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/blankeneser-kino-hamburg/vorstellung/400336"},
     {"cinema":"passage","film":"youcanseeeverything","date":"2026-12-04","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/passage-kino-hamburg/vorstellung/7342921"},
     {"cinema":"uci-wandsbek","film":"iplayrocky","date":"2026-12-04","time":"19:45"},
     {"cinema":"uci-wandsbek","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-04","time":"19:45"},
@@ -1909,7 +1909,7 @@
     {"cinema":"burgkino","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-08","time":"19:30","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3733050188&bgswitch=false&resize=false"},
     {"cinema":"cinemotion-winsen","film":"tributevonpanemsunriseonthereaping","date":"2026-12-08","time":"19:30","url":"https://www.kinoheld.de/kino/winsen/kinocenter-winsen/vorstellung/77328"},
     {"cinema":"cinestar-stade","film":"tributevonpanemsunriseonthereaping","date":"2026-12-08","time":"19:40","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118276"},
-    {"cinema":"blankenese","film":"paralleleleben","date":"2026-12-08","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/blankeneser-kino-hamburg/vorstellung/400042"},
+    {"cinema":"blankenese","film":"lieblingsmenschen","date":"2026-12-08","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/blankeneser-kino-hamburg/vorstellung/400337"},
     {"cinema":"passage","film":"youcanseeeverything","date":"2026-12-08","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/passage-kino-hamburg/vorstellung/7342929"},
     {"cinema":"uci-wandsbek","film":"iplayrocky","date":"2026-12-08","time":"19:45"},
     {"cinema":"uci-wandsbek","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-08","time":"19:45"},
@@ -2062,7 +2062,7 @@
     {"cinema":"burgkino","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-09","time":"19:30","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3733050274&bgswitch=false&resize=false"},
     {"cinema":"cinemotion-winsen","film":"tributevonpanemsunriseonthereaping","date":"2026-12-09","time":"19:30","url":"https://www.kinoheld.de/kino/winsen/kinocenter-winsen/vorstellung/77329"},
     {"cinema":"abaton","film":"wildhorsenine","date":"2026-12-09","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595647"},
-    {"cinema":"blankenese","film":"paralleleleben","date":"2026-12-09","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/blankeneser-kino-hamburg/vorstellung/400044"},
+    {"cinema":"blankenese","film":"lieblingsmenschen","date":"2026-12-09","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/blankeneser-kino-hamburg/vorstellung/400338"},
     {"cinema":"passage","film":"youcanseeeverything","date":"2026-12-09","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/passage-kino-hamburg/vorstellung/7342930"},
     {"cinema":"cinestar-stade","film":"tatsachlichliebe","date":"2026-12-09","time":"19:45","label":"CineLady Special","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=116875"},
     {"cinema":"cinemotion-winsen","film":"perfekteurlaub","date":"2026-12-09","time":"19:45","url":"https://www.kinoheld.de/kino/winsen/kinocenter-winsen/vorstellung/77322"},
