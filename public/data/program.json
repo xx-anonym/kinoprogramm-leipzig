@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:01:03.724Z",
+  "generatedAt": "2026-12-02T11:00:56.728Z",
   "days": ["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":280},
@@ -1308,7 +1308,7 @@
     {"cinema":"cineding","film":"klubkinoklub","date":"2026-12-14","time":"20:00","url":"https://www.cineding-leipzig.de/veranstaltungen/klubkinoklub-20/"},
     {"cinema":"kinobar","film":"labolanegra","date":"2026-12-15","time":"13:00","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1627481494&showId=3737219197&bgswitch=false&resize=false"},
     {"cinema":"kinobar","film":"muppetsweihnachtsgeschichte","date":"2026-12-15","time":"16:00","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1627481494&showId=3737219217&bgswitch=false&resize=false"},
-    {"cinema":"schaubuehne","film":"aufbruchprostitutionuberwinden","date":"2026-12-15","time":"18:00","screen":"Grüner Salon","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1898834974&showId=3731570457&bgswitch=false&resize=false"},
+    {"cinema":"schaubuehne","film":"aufbruchprostitutionuberwinden","date":"2026-12-15","time":"18:15","screen":"Grüner Salon","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1898834974&showId=3731570457&bgswitch=false&resize=false"},
     {"cinema":"cineplex","film":"dunepartthree","date":"2026-12-15","time":"19:30","url":"https://tickets.cineplex.de/checkout/356/1F34FB00023FWBXJYB"},
     {"cinema":"cinestar","film":"dunepartthree","date":"2026-12-15","time":"19:30","extras":["IMAX"],"label":"Preview","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=182897"},
     {"cinema":"regina","film":"dunepartthree","date":"2026-12-15","time":"19:30","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1101883%26apos%3B"},
