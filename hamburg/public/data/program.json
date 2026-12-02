@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:01:08.390Z",
+  "generatedAt": "2026-12-02T07:02:19.452Z",
   "days": ["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":39},
@@ -289,7 +289,7 @@
     "morgenfinduswirdswasgeben": {"title":"Morgen Findus wird´s was geben","duration":77,"original":"Pettson och Findus 3 - Tomtemaskinen","year":2005,"imdb":{"id":"tt0493440","rating":6.4,"votes":476},"aka":["Pettson & Findus: The Santa Machine"],"released":2005},
     "musicisaframe": {"title":"Music is a Frame","duration":72},
     "nandauri": {"title":"Nandauri","duration":93,"imdb":{"id":"tt37497112","rating":7.2,"votes":88},"aka":["As If You Were Never Here"],"released":2025},
-    "napoleondarbagezardalo": {"title":"Napoleon dar Bage Zardalo","duration":79,"original":"Cats & Dogs: The Revenge of Kitty Galore"},
+    "napoleondarbagezardalo": {"title":"Napoleon dar Bage Zardalo","duration":79,"original":"Cats & Dogs: The Revenge of Kitty Galore","imdb":{"id":"tt1287468","rating":4.4,"votes":17620},"aka":["Cats & Dogs: The Revenge of Kitty Galore"],"released":2010},
     "naza": {"title":"Naza","duration":80,"year":2026,"imdb":{"id":"tt44766123","rating":8.3,"votes":8278},"released":2026},
     "newhollywoodtwolaneblacktop": {"title":"New Hollywood - TWO-LANE BLACKTOP","duration":99,"original":"TWO-LANE BLACKTOP","imdb":{"id":"tt0067893","rating":7.2,"votes":14695},"aka":["Two-Lane Blacktop"],"released":1971},
     "nightwatchnachtwache": {"title":"Nightwatch - Nachtwache","duration":107,"original":"NIGHTWATCH","imdb":{"id":"tt0110631","rating":7.1,"votes":21006},"aka":["Nightwatch","Nattevagten"],"released":1994},
@@ -380,7 +380,7 @@
     "weightimgoldrausch": {"title":"The Weight - Im Goldrausch","duration":115,"original":"The Weight","year":2026,"imdb":{"id":"tt10794054","rating":6.7,"votes":10948},"aka":["The Weight"],"released":2026},
     "thelmarachewarniesusser": {"title":"Thelma - Rache war nie Süsser","duration":99,"original":"Thelma","year":2024,"imdb":{"id":"tt23778968","rating":6.9,"votes":30635},"aka":["Thelma"],"released":2024},
     "tobiasschorchtpatagoniendurchdiewildnisbisnachfeuerland": {"title":"Tobias Schorcht – Patagonien – Durch die Wildnis bis nach Feuerland"},
-    "train": {"title":"Train","duration":153,"original":"ட்ரெயின்"},
+    "train": {"title":"Train","duration":153,"original":"ட்ரெயின்","imdb":{"id":"tt0059825","rating":7.8,"votes":22519},"released":1964},
     "truecollinstheaterveranstaltung": {"title":"True Collins Theaterveranstaltung","duration":98,"original":"True Calling","year":2021},
     "ubergang": {"title":"Übergang","duration":120,"year":2026,"aka":["Transition"],"released":2026},
     "uberraschungspremiere": {"title":"Überraschungspremiere"},

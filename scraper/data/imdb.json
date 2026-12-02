@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-02T00:00:56.163Z",
+ "ratingsUpdated": "2026-12-02T07:00:59.747Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -77,6 +77,13 @@
    "id": null,
    "title": "2 Aile Arasinda",
    "checked": "2026-11-30",
+   "attempts": 1,
+   "seen": "2026-12-02"
+  },
+  "2ailearasnda": {
+   "id": null,
+   "title": "2 Aile Arasında",
+   "checked": "2026-12-02",
    "attempts": 1,
    "seen": "2026-12-02"
   },
@@ -370,16 +377,17 @@
    "seen": "2026-12-02"
   },
   "alsderweihnachtsmannvomhimmelfielaugsburgerpuppenkiste": {
-   "id": "tt7708734",
+   "id": "tt1794725",
    "title": "Als der Weihnachtsmann vom Himmel fiel (Augsburger Puppenkiste)",
-   "year": 2017,
-   "seen": "2026-11-29",
-   "rating": 6.9,
-   "votes": 15,
+   "year": 2011,
    "names": [
-    "Augsburger Puppenkiste: Als der Weihnachtsmann vom Himmel fiel"
+    "When Santa Fell to Earth",
+    "Als der Weihnachtsmann vom Himmel fiel"
    ],
-   "released": 2017
+   "released": 2011,
+   "seen": "2026-12-02",
+   "rating": 5.6,
+   "votes": 320
   },
   "alswareesleicht": {
    "id": "tt35430837",
@@ -649,7 +657,7 @@
   "asktesaduflerisever3": {
    "id": "tt43641159",
    "title": "Ask Tesadüfleri Sever 3",
-   "seen": "2026-11-29",
+   "seen": "2026-12-02",
    "rating": 6.8,
    "votes": 124,
    "names": [
@@ -4387,7 +4395,7 @@
   "hadoota": {
    "id": "tt43638234",
    "title": "Hadoota",
-   "seen": "2026-12-01",
+   "seen": "2026-12-02",
    "rating": 8,
    "votes": 1272,
    "names": [
@@ -7218,6 +7226,13 @@
    "attempts": 1,
    "seen": "2026-10-26"
   },
+  "maatrubhumi": {
+   "id": null,
+   "title": "Maatrubhumi",
+   "checked": "2026-12-02",
+   "attempts": 1,
+   "seen": "2026-12-02"
+  },
   "macbethverdimet202627": {
    "id": null,
    "skip": true,
@@ -7430,6 +7445,13 @@
    "checked": "2026-11-21",
    "attempts": 2,
    "seen": "2026-11-21"
+  },
+  "mayan": {
+   "id": null,
+   "title": "Mayan",
+   "checked": "2026-12-02",
+   "attempts": 1,
+   "seen": "2026-12-02"
   },
   "mayerling": {
    "id": "tt0064645",
@@ -8019,6 +8041,17 @@
    "checked": "2026-11-15",
    "attempts": 2,
    "seen": "2026-11-15"
+  },
+  "napoleondarbagezardalo": {
+   "id": "tt1287468",
+   "title": "Napoleon dar Bage Zardalo",
+   "names": [
+    "Cats & Dogs: The Revenge of Kitty Galore"
+   ],
+   "released": 2010,
+   "seen": "2026-12-02",
+   "rating": 4.4,
+   "votes": 17620
   },
   "naszarewolucja": {
    "id": "tt35571123",
@@ -10488,6 +10521,18 @@
    ],
    "released": 2020
   },
+  "smykolaiundderverlorenebrief": {
+   "id": "tt0087042",
+   "title": "S. Mykolai und der verlorene Brief",
+   "names": [
+    "Cheech & Chong's: The Corsican Brothers",
+    "Cheech & Chong's The Corsican Brothers"
+   ],
+   "released": 1984,
+   "seen": "2026-12-02",
+   "rating": 4.6,
+   "votes": 4825
+  },
   "snakecharmer": {
    "id": "tt9359394",
    "title": "The Snake Charmer",
@@ -10503,7 +10548,7 @@
    "id": null,
    "skip": true,
    "title": "Sneak",
-   "seen": "2026-11-30"
+   "seen": "2026-12-02"
   },
   "sneakextreme": {
    "id": null,
@@ -10545,7 +10590,7 @@
    "id": null,
    "skip": true,
    "title": "Sneak Preview FSK 18",
-   "seen": "2026-11-29"
+   "seen": "2026-12-02"
   },
   "snegir": {
    "id": "tt22900230",
@@ -11372,6 +11417,17 @@
     "Shen tan zhi hen ji"
    ],
    "released": 2026
+  },
+  "train": {
+   "id": "tt0059825",
+   "title": "Train",
+   "names": [
+    "The Train"
+   ],
+   "released": 1964,
+   "seen": "2026-12-02",
+   "rating": 7.8,
+   "votes": 22519
   },
   "trainspotting": {
    "id": "tt0117951",
@@ -12527,6 +12583,13 @@
     "Willy Wonka & the Chocolate Factory"
    ],
    "released": 1971
+  },
+  "winterabenteuermitpetterssonundfindus": {
+   "id": null,
+   "title": "Winterabenteuer mit Pettersson und Findus",
+   "checked": "2026-12-02",
+   "attempts": 1,
+   "seen": "2026-12-02"
   },
   "wirdasorchester": {
    "id": "tt39183481",

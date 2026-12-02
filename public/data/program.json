@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:00:58.674Z",
+  "generatedAt": "2026-12-02T07:02:05.779Z",
   "days": ["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":280},
@@ -17,7 +17,7 @@
     "2026silvesterkonzertderberlinerphilharmoniker": {"title":"2026 Silvesterkonzert der Berliner Philharmoniker","duration":120,"original":"Berliner Philharmoniker: Silvesterkonzert 2026"},
     "amarbletravelogue": {"title":"A Marble Travelogue","imdb":{"id":"tt15734278","rating":7.4,"votes":63},"released":2021},
     "abovethebelow": {"title":"Above the Below"},
-    "alsderweihnachtsmannvomhimmelfielaugsburgerpuppenkiste": {"title":"Als der Weihnachtsmann vom Himmel fiel (Augsburger Puppenkiste)","duration":106,"original":"Als der Weihnachtsmann vom Himmel fiel","year":2011,"aka":["Augsburger Puppenkiste: Als der Weihnachtsmann vom Himmel fiel"],"released":2017},
+    "alsderweihnachtsmannvomhimmelfielaugsburgerpuppenkiste": {"title":"Als der Weihnachtsmann vom Himmel fiel (Augsburger Puppenkiste)","duration":106,"original":"Als der Weihnachtsmann vom Himmel fiel","year":2011,"imdb":{"id":"tt1794725","rating":5.6,"votes":320},"aka":["When Santa Fell to Earth","Als der Weihnachtsmann vom Himmel fiel"],"released":2011},
     "alswareesleichthorfilmfassung": {"title":"ALS WÄRE ES LEICHT (Hörfilmfassung)","duration":94},
     "andrerieusweihnachtskonzert2026letitsnowcinespecial": {"title":"André Rieu's Weihnachtskonzert 2026: Let it Snow - CineSpecial","duration":165},
     "andrerieusweihnachtskonzert2026letitsnow": {"title":"André Rieus Weihnachtskonzert 2026: Let it Snow","duration":165,"original":"Andre Rieu's 2026 Christmas Concert Let It Snow"},
@@ -142,7 +142,7 @@
     "raygunn": {"title":"Ray Gunn","duration":119,"imdb":{"id":"tt18270542","rating":7.5,"votes":412},"released":2026},
     "rbo2627dernussknackerroyalballetaufz": {"title":"RBO 26/27: Der Nussknacker (Royal Ballet) (Aufz.)","duration":165,"original":"Royal Ballet & Opera 2026/27: The Nutcracker","year":2026},
     "residentevil": {"title":"Resident Evil","duration":94,"imdb":{"id":"tt35538033","rating":7.4,"votes":184520},"released":2026},
-    "smykolaiundderverlorenebrief": {"title":"S. Mykolai und der verlorene Brief","duration":82,"original":"Cheech & Chong's The Corsican Brothers"},
+    "smykolaiundderverlorenebrief": {"title":"S. Mykolai und der verlorene Brief","duration":82,"original":"Cheech & Chong's The Corsican Brothers","imdb":{"id":"tt0087042","rating":4.6,"votes":4825},"aka":["Cheech & Chong's: The Corsican Brothers","Cheech & Chong's The Corsican Brothers"],"released":1984},
     "saintnicholasandthelostletterukromeu": {"title":"Saint Nicholas and the Lost Letter (ukr. OmeU)","duration":91},
     "satanstango": {"title":"Satanstango","duration":450,"imdb":{"id":"tt0111341","rating":8.1,"votes":14778},"aka":["Satantango","Sátántangó"],"released":1994},
     "schonebescherungcinespecial": {"title":"Schöne Bescherung - CineSpecial"},
