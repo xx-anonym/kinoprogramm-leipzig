@@ -684,6 +684,12 @@
    "attempts": 1,
    "seen": "2026-11-24"
   },
+  "asterixdergallierdasgrosseasterixkinofestival": {
+   "id": null,
+   "skip": true,
+   "title": "Asterix der Gallier: Das Grosse Asterix Kino-Festival",
+   "seen": "2026-12-03"
+  },
   "asteriximkonigreichnubien": {
    "id": null,
    "title": "Asterix im Königreich Nubien",
@@ -710,6 +716,12 @@
    "checked": "2026-11-29",
    "attempts": 2,
    "seen": "2026-11-29"
+  },
+  "asterixundkleopatradasgrosseasterixkinofestival": {
+   "id": null,
+   "skip": true,
+   "title": "Asterix und Kleopatra: Das Grosse Asterix Kino - Festival",
+   "seen": "2026-12-03"
   },
   "atalentformurder": {
    "id": "tt14129116",
