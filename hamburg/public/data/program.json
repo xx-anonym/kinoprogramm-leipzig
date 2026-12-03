@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:01:02.778Z",
+  "generatedAt": "2026-12-03T21:01:12.805Z",
   "days": ["2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":33},
@@ -19,7 +19,7 @@
     {"id":"koralle","name":"Koralle","address":"Kattjahren 1, 22359 Hamburg-Volksdorf","location":[53.6516,10.1633],"website":"https://www.korallekino.de/","source":"kinoheld.de","status":"ok","shows":52},
     {"id":"lichtmess","name":"Lichtmeß","address":"Gaußstraße 25, Hamburg-Ottensen","location":[53.5562,9.9329],"website":"https://www.lichtmess-kino.de/","source":"kinoheld.de","status":"ok","shows":2},
     {"id":"magazin","name":"Magazin Filmkunsttheater","address":"Fiefstücken 8a, 22299 Hamburg-Winterhude","location":[53.5997,10.0037],"website":"https://www.magazinfilmkunst.de/","source":"kinoheld.de","status":"ok","shows":39},
-    {"id":"metropolis","name":"Metropolis","address":"Kleine Theaterstraße 10, 20354 Hamburg-Neustadt","location":[53.5564,9.9885],"website":"https://www.metropoliskino.de/","source":"kinoheld.de","status":"ok","shows":74},
+    {"id":"metropolis","name":"Metropolis","address":"Kleine Theaterstraße 10, 20354 Hamburg-Neustadt","location":[53.5564,9.9885],"website":"https://www.metropoliskino.de/","source":"kinoheld.de","status":"ok","shows":73},
     {"id":"metropolis-harburg","name":"Metropolis im Planet Harburg","address":"Herbert-und-Greta-Wehner-Platz, 21073 Hamburg-Harburg","location":[53.4436,9.9842],"website":"https://www.metropoliskino.de/","source":"kinoheld.de","status":"ok","shows":3},
     {"id":"nestkino","name":"Nestkino","address":"Schulterblatt 73, 20357 Hamburg-Sternschanze","location":[53.5626,9.9608],"website":"https://nestkino.de/","source":"kinoheld.de","status":"ok","shows":0},
     {"id":"passage","name":"Passage Kino","address":"Mönckebergstraße 17, 20095 Hamburg","location":[53.5507,9.9983],"website":"https://www.das-passage.de/","source":"kinoheld.de","status":"ok","shows":63},
@@ -450,7 +450,6 @@
     {"cinema":"beluga","film":"perfekteurlaub","date":"2026-12-03","time":"20:30","screen":"Kino 5 - Lounge","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3734430467&bgswitch=false&resize=false"},
     {"cinema":"beluga","film":"iplayrocky","date":"2026-12-03","time":"20:30","screen":"Kino 6 - Arthouse","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3733020768&bgswitch=false&resize=false"},
     {"cinema":"beluga","film":"violentnight2einetodlichebescherung","date":"2026-12-03","time":"20:30","screen":"Kino 7","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3733020780&bgswitch=false&resize=false"},
-    {"cinema":"metropolis","film":"krampus","date":"2026-12-03","time":"21:30","version":"OV","url":"https://www.kinoheld.de/kino/hamburg/metropolis-kino/vorstellung/3716357371"},
     {"cinema":"cinemaxx-dammtor","film":"tributevonpanemsunriseonthereaping","date":"2026-12-03","time":"22:10","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001675/43333"},
     {"cinema":"abaton","film":"bearcave","date":"2026-12-03","time":"22:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595243"},
     {"cinema":"cinemaxx-dammtor","film":"tributevonpanemsunriseonthereaping","date":"2026-12-03","time":"22:30","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001675/43000"},
