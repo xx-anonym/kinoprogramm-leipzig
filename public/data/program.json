@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:00:55.355Z",
+  "generatedAt": "2026-12-03T08:01:08.264Z",
   "days": ["2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":256},
