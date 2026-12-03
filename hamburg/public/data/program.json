@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T09:01:01.533Z",
+  "generatedAt": "2026-12-03T10:01:01.349Z",
   "days": ["2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":36},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":119},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":118},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":1},
@@ -103,7 +103,7 @@
     "comediefrancaise": {"title":"Comédie Française","duration":85,"original":"De la Comédie-Française","year":2026,"imdb":{"id":"tt37846373","rating":6.8,"votes":1163},"aka":["De la Comédie-Française"],"released":2026},
     "coward": {"title":"Coward","duration":127,"year":2026,"imdb":{"id":"tt39328391","rating":7.4,"votes":1990},"released":2026},
     "boot": {"title":"Das Boot","duration":218},
-    "debutihrgrosserauftritt": {"title":"Das Debüt - Ihr großer Auftritt","duration":105,"original":"The Debut","year":2026,"imdb":{"id":"tt34718200","rating":7.8,"votes":909},"aka":["The Debut"],"released":2026},
+    "debutihrgrosserauftritt": {"title":"Das Debüt - Ihr großer Auftritt","duration":105,"original":"The Debut","imdb":{"id":"tt34718200","rating":7.8,"votes":909},"aka":["The Debut"],"released":2026},
     "fensterzumhof": {"title":"Das Fenster zum Hof","duration":112,"original":"REAR WINDOW","imdb":{"id":"tt0047396","rating":8.4,"votes":577640},"aka":["Rear Window"],"released":1954},
     "geheimestockwerk": {"title":"Das geheime Stockwerk","duration":95,"year":2025,"imdb":{"id":"tt27764052","rating":6.4,"votes":125},"aka":["The Secret Floor"],"released":2025},
     "geheimnisdergestohlenenmaske": {"title":"Das Geheimnis der gestohlenen Maske","duration":100,"year":2026,"released":2026},
@@ -113,7 +113,6 @@
     "massakervonkatyn": {"title":"Das Massaker von Katyn","duration":115,"original":"KATYN","imdb":{"id":"tt0879843","rating":7,"votes":18462},"aka":["Katyn"],"released":2007},
     "neinhorn": {"title":"Das Neinhorn","duration":72,"original":"Das NEINhorn – Der Film!","year":2027},
     "neinhornderfilm": {"title":"Das NEINhorn - Der Film!","duration":75,"year":2027},
-    "schonstemadchenderwelt": {"title":"Das schönste Mädchen der Welt","duration":102,"year":2018,"imdb":{"id":"tt7776838","rating":7.2,"votes":2513},"aka":["The Most Beautiful Girl in the World"],"released":2018},
     "singendeklingendebaumchen": {"title":"Das Singende, Klingende Bäumchen","duration":74,"imdb":{"id":"tt0052199","rating":7,"votes":1221},"aka":["The Singing Ringing Tree"],"released":1957},
     "verschwindendesjosefmengele": {"title":"Das Verschwinden des Josef Mengele","duration":135,"original":"La Disparition","year":2025,"imdb":{"id":"tt22852560","rating":6.9,"votes":2203},"aka":["The Disappearance of Josef Mengele"],"released":2025},
     "deluttenschietbuddelderkleineeisbar": {"title":"De Lütten Schietbüddel - DER KLEINE EISBÄR","duration":78},
@@ -233,7 +232,7 @@
     "jedefraubrauchteinenengel": {"title":"Jede Frau braucht einen Engel","duration":109,"original":"The Bishop's Wife","imdb":{"id":"tt0039190","rating":7.6,"votes":24238},"aka":["The Bishop's Wife"],"released":1947},
     "jumanjiopenworld": {"title":"Jumanji: Open World","duration":126,"year":2026},
     "justeuneillusion": {"title":"Juste Une Illusion","duration":119,"imdb":{"id":"tt36842933","rating":7.3,"votes":2616},"aka":["Just an Illusion"],"released":2026},
-    "kalendergirls": {"title":"Kalender Girls","imdb":{"id":"tt0337909","rating":6.9,"votes":28617},"aka":["Calendar Girls"],"released":2003},
+    "kalendergirls": {"title":"Kalender Girls","duration":108,"original":"Calendar Girls","imdb":{"id":"tt0337909","rating":6.9,"votes":28617},"aka":["Calendar Girls"],"released":2003},
     "keinlandfurniemandabschottungeineseinwanderungslandes": {"title":"Kein Land für Niemand - Abschottung eines Einwanderungslandes","duration":105,"year":2025,"imdb":{"id":"tt36987365","rating":6.6,"votes":226},"released":2025},
     "kevinalleininnewyork": {"title":"Kevin - Allein in New York","duration":120,"original":"Home Alone 2: Lost in New York","imdb":{"id":"tt0104431","rating":6.9,"votes":466729},"aka":["Home Alone 2: Lost in New York"],"released":1992},
     "kevinalleinzuhaus": {"title":"Kevin - Allein zu Haus","duration":103,"imdb":{"id":"tt0099785","rating":7.8,"votes":762622},"aka":["Home Alone"],"released":1990},
@@ -412,7 +411,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"schonstemadchenderwelt","date":"2026-12-03","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595233"},
     {"cinema":"abaton","film":"musicisaframe","date":"2026-12-03","time":"13:15","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595246"},
     {"cinema":"cinemaxx-dammtor","film":"regenbogenfisch","date":"2026-12-03","time":"13:15","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001674/43012"},
     {"cinema":"cinemaxx-dammtor","film":"wildwood","date":"2026-12-03","time":"13:15","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001671/42982"},
