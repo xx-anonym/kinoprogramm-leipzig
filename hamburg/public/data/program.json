@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T09:01:14.290Z",
+  "generatedAt": "2026-12-04T10:01:17.647Z",
   "days": ["2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":33},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":107},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":106},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":1},
@@ -63,7 +63,7 @@
     "asktesaduflerisever3": {"title":"Ask Tesadüfleri Sever 3","duration":101,"original":"Never Back Down: No Surrender","imdb":{"id":"tt43641159","rating":6.7,"votes":140},"aka":["Love Just a Coincidence 3"],"released":2026},
     "asterixdergallierdasgrosseasterixkinofestival": {"title":"Asterix der Gallier: Das Grosse Asterix Kino-Festival","duration":68,"original":"Astérix le Gaulois","year":1967},
     "asterixunddaskonigreichnubien": {"title":"Asterix und das Königreich Nubien","duration":88,"original":"Astérix - Le Royaume de Nubie","year":2026,"imdb":{"id":"tt32243339","rating":6.9,"votes":53},"aka":["Asterix: The Kingdom of Nubia","Astérix: Le Royaume de Nubie"],"released":2026},
-    "asterixundkleopatradasgrosseasterixkinofestival": {"title":"Asterix und Kleopatra: Das Grosse Asterix Kino - Festival","duration":80},
+    "asterixundkleopatradasgrosseasterixkinofestival": {"title":"Asterix und Kleopatra: Das Grosse Asterix Kino - Festival","duration":72,"original":"Astérix et Cléopâtre","year":1968},
     "aufdersuchenachderweihnachtswerkstatt": {"title":"Auf der Suche nach der Weihnachtswerkstatt","duration":75,"original":"Julenissens verksted","year":2026,"imdb":{"id":"tt41475646","rating":6.7,"votes":55},"aka":["Santa's Workshop","Julenissens verksted"],"released":2026},
     "ausgerechnetwolkenkratzer": {"title":"Ausgerechnet Wolkenkratzer!","duration":70,"original":"SAFETY LAST","imdb":{"id":"tt0014429","rating":8.1,"votes":25331},"aka":["Safety Last!"],"released":1923},
     "ausseratem": {"title":"Außer Atem","duration":90,"original":"À bout de souffle","imdb":{"id":"tt0053472","rating":7.6,"votes":97085},"aka":["Breathless","À bout de souffle"],"released":1960},
@@ -401,7 +401,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-04","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595187"},
     {"cinema":"abaton","film":"minotaurus","date":"2026-12-04","time":"12:10","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595884"},
     {"cinema":"abaton","film":"imumkreisdesparadieses","date":"2026-12-04","time":"12:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595263"},
     {"cinema":"abaton","film":"geister","date":"2026-12-04","time":"13:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595834"},
