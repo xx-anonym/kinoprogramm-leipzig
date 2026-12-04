@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T08:01:11.980Z",
+  "generatedAt": "2026-12-04T09:01:14.290Z",
   "days": ["2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":33},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":108},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":107},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":1},
@@ -19,7 +19,7 @@
     {"id":"koralle","name":"Koralle","address":"Kattjahren 1, 22359 Hamburg-Volksdorf","location":[53.6516,10.1633],"website":"https://www.korallekino.de/","source":"kinoheld.de","status":"ok","shows":52},
     {"id":"lichtmess","name":"Lichtmeß","address":"Gaußstraße 25, Hamburg-Ottensen","location":[53.5562,9.9329],"website":"https://www.lichtmess-kino.de/","source":"kinoheld.de","status":"ok","shows":2},
     {"id":"magazin","name":"Magazin Filmkunsttheater","address":"Fiefstücken 8a, 22299 Hamburg-Winterhude","location":[53.5997,10.0037],"website":"https://www.magazinfilmkunst.de/","source":"kinoheld.de","status":"ok","shows":39},
-    {"id":"metropolis","name":"Metropolis","address":"Kleine Theaterstraße 10, 20354 Hamburg-Neustadt","location":[53.5564,9.9885],"website":"https://www.metropoliskino.de/","source":"kinoheld.de","status":"ok","shows":73},
+    {"id":"metropolis","name":"Metropolis","address":"Kleine Theaterstraße 10, 20354 Hamburg-Neustadt","location":[53.5564,9.9885],"website":"https://www.metropoliskino.de/","source":"kinoheld.de","status":"ok","shows":74},
     {"id":"metropolis-harburg","name":"Metropolis im Planet Harburg","address":"Herbert-und-Greta-Wehner-Platz, 21073 Hamburg-Harburg","location":[53.4436,9.9842],"website":"https://www.metropoliskino.de/","source":"kinoheld.de","status":"ok","shows":3},
     {"id":"nestkino","name":"Nestkino","address":"Schulterblatt 73, 20357 Hamburg-Sternschanze","location":[53.5626,9.9608],"website":"https://nestkino.de/","source":"kinoheld.de","status":"ok","shows":0},
     {"id":"passage","name":"Passage Kino","address":"Mönckebergstraße 17, 20095 Hamburg","location":[53.5507,9.9983],"website":"https://www.das-passage.de/","source":"kinoheld.de","status":"ok","shows":63},
@@ -161,6 +161,7 @@
     "dreihaselnussefuraschenbrodel": {"title":"Drei Haselnüsse für Aschenbrödel","duration":83,"original":"Tři oříšky pro Popelku","year":1973,"imdb":{"id":"tt0070832","rating":7.6,"votes":13891},"aka":["Three Wishes for Cinderella","Tri orísky pro Popelku"],"released":1973},
     "dreihaselnussefuraschenbrodeldefa": {"title":"Drei Haselnüsse für Aschenbrödel - DEFA","duration":83,"original":"DREI HASELNÜSSE FÜR ASCHENBRÖDEL","imdb":{"id":"tt0070832","rating":7.6,"votes":13891},"aka":["Three Wishes for Cinderella","Tri orísky pro Popelku"],"released":1973},
     "dreihaselnussefuraschenbrodelcinespecial": {"title":"Drei Haselnüsse für Aschenbrödel – CineSpecial"},
+    "dreikameradinnen": {"title":"Drei Kameradinnen","duration":93,"imdb":{"id":"tt43548654","rating":6.3,"votes":30},"aka":["Sisters in Arms"],"released":2026},
     "dune": {"title":"Dune","imdb":{"id":"tt1160419","rating":8,"votes":1107480},"aka":["Dune: Part One"],"released":2021},
     "dune1und2englisch": {"title":"Dune 1 & 2 (Englisch)","duration":110,"original":"Violent Night 2","year":2026},
     "dunepartthree": {"title":"Dune: Part Three","duration":150,"year":2026},
@@ -360,7 +361,6 @@
     "biglebowski": {"title":"The Big Lebowski","duration":117,"imdb":{"id":"tt0118715","rating":8.1,"votes":929169},"released":1998},
     "lastunicorn": {"title":"The Last Unicorn","duration":90,"imdb":{"id":"tt0084237","rating":7.3,"votes":34056},"released":1982},
     "onlylivingpickpocketinnewyork": {"title":"The Only Living Pickpocket In New York","duration":88,"year":2026,"imdb":{"id":"tt36482679","rating":7.3,"votes":3714},"released":2026},
-    "peanutbutterfalcon": {"title":"The Peanut Butter Falcon","duration":97,"year":2019,"imdb":{"id":"tt4364194","rating":7.6,"votes":122565},"released":2019},
     "sadness": {"title":"The Sadness","duration":99,"imdb":{"id":"tt13872248","rating":6.5,"votes":28836},"aka":["Ku bei"],"released":2021},
     "storyofthebalticuniversity": {"title":"The Story of the Baltic University"},
     "weightimgoldrausch": {"title":"The Weight - Im Goldrausch","duration":115,"original":"The Weight","year":2026,"imdb":{"id":"tt10794054","rating":6.7,"votes":11095},"aka":["The Weight"],"released":2026},
@@ -401,7 +401,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"peanutbutterfalcon","date":"2026-12-04","time":"10:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595256"},
     {"cinema":"abaton","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-04","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595187"},
     {"cinema":"abaton","film":"minotaurus","date":"2026-12-04","time":"12:10","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595884"},
     {"cinema":"abaton","film":"imumkreisdesparadieses","date":"2026-12-04","time":"12:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595263"},
@@ -3160,6 +3159,7 @@
     {"cinema":"city-buxtehude","film":"einfastperfekterantrag","date":"2027-01-12","time":"20:15","screen":"City 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=478350805&showId=3563598903&bgswitch=false&resize=false"},
     {"cinema":"beluga","film":"hakelbuddelclubfrauwinklerverlasstdashaus","date":"2027-01-14","time":"19:30","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3707871400&bgswitch=false&resize=false"},
     {"cinema":"burgkino","film":"hakelbuddelclubfrauwinklerverlasstdashaus","date":"2027-01-14","time":"19:30","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3707871897&bgswitch=false&resize=false"},
+    {"cinema":"metropolis","film":"dreikameradinnen","date":"2027-01-15","time":"18:00","url":"https://www.kinoheld.de/kino/hamburg/metropolis-kino/vorstellung/3739947948"},
     {"cinema":"zeise","film":"zeiseshortfilmslam","date":"2027-01-15","time":"22:30","url":"https://www.zeise.de/show/428866/booking"},
     {"cinema":"beluga","film":"disneyjuniormitmachkinojan2027","date":"2027-01-16","time":"13:00","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3733052206&bgswitch=false&resize=false"},
     {"cinema":"burgkino","film":"disneyjuniormitmachkinojan2027","date":"2027-01-16","time":"13:00","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3733051375&bgswitch=false&resize=false"},
