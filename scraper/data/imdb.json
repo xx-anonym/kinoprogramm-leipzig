@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-03T15:00:56.253Z",
+ "ratingsUpdated": "2026-12-04T03:00:53.130Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -1230,6 +1230,17 @@
    "skip": true,
    "title": "Bingo Sneak Preview",
    "seen": "2026-12-04"
+  },
+  "bintiesgibtmich": {
+   "id": "tt6922062",
+   "title": "Binti - Es gibt mich!",
+   "names": [
+    "Binti"
+   ],
+   "released": 2019,
+   "seen": "2026-12-04",
+   "rating": 6.4,
+   "votes": 272
   },
   "birkartanesininomru": {
    "id": "tt23180916",

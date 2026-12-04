@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:00:57.782Z",
+  "generatedAt": "2026-12-04T03:02:20.370Z",
   "days": ["2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":33},
@@ -82,7 +82,7 @@
     "bibiblocksbergdietotalverhextezeitreise": {"title":"Bibi Blocksberg - Die total verhexte Zeitreise","duration":90,"year":2026,"imdb":{"id":"tt42205677","rating":6,"votes":58},"released":2026},
     "biermann": {"title":"Biermann","duration":120,"year":2026,"imdb":{"id":"tt40205719","rating":7.3,"votes":44},"released":2026},
     "bingosneakpreview": {"title":"Bingo Sneak Preview","original":"Sneak Preview","year":2038},
-    "bintiesgibtmich": {"title":"Binti - Es gibt mich!","duration":82,"original":"Binti"},
+    "bintiesgibtmich": {"title":"Binti - Es gibt mich!","duration":82,"original":"Binti","imdb":{"id":"tt6922062","rating":6.4,"votes":272},"aka":["Binti"],"released":2019},
     "blackchristmas": {"title":"Black Christmas","duration":98,"year":2019,"imdb":{"id":"tt10481868","rating":3.5,"votes":22104},"released":2019},
     "bliss": {"title":"Bliss","duration":80,"imdb":{"id":"tt9026524","rating":5.9,"votes":6618},"released":2019},
     "block10": {"title":"Block 10","duration":108,"imdb":{"id":"tt38640121","rating":7.5,"votes":70},"released":2026},
