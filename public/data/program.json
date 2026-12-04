@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:00:55.574Z",
+  "generatedAt": "2026-12-04T07:02:23.339Z",
   "days": ["2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":234},
@@ -17,7 +17,7 @@
     "2026silvesterkonzertderberlinerphilharmoniker": {"title":"2026 Silvesterkonzert der Berliner Philharmoniker","duration":120,"original":"Berliner Philharmoniker: Silvesterkonzert 2026"},
     "amarbletravelogue": {"title":"A Marble Travelogue","imdb":{"id":"tt15734278","rating":7.4,"votes":63},"released":2021},
     "abovethebelow": {"title":"Above the Below"},
-    "alsderweihnachtsmannvomhimmelfielaugsburgerpuppenkiste": {"title":"Als der Weihnachtsmann vom Himmel fiel (Augsburger Puppenkiste)","duration":64,"original":"Augsburger Puppenkiste: Als der Weihnachtsmann vom Himmel fiel","year":2017,"imdb":{"id":"tt1794725","rating":5.6,"votes":320},"aka":["When Santa Fell to Earth","Als der Weihnachtsmann vom Himmel fiel"],"released":2011},
+    "alsderweihnachtsmannvomhimmelfielaugsburgerpuppenkiste": {"title":"Als der Weihnachtsmann vom Himmel fiel (Augsburger Puppenkiste)","duration":64,"original":"Augsburger Puppenkiste: Als der Weihnachtsmann vom Himmel fiel","year":2017,"aka":["Augsburger Puppenkiste: Als der Weihnachtsmann vom Himmel fiel"],"released":2017},
     "andrerieusweihnachtskonzert2026letitsnowcinespecial": {"title":"André Rieu's Weihnachtskonzert 2026: Let it Snow - CineSpecial","duration":165},
     "andrerieusweihnachtskonzert2026letitsnow": {"title":"André Rieus Weihnachtskonzert 2026: Let it Snow","duration":165,"original":"Andre Rieu's 2026 Christmas Concert Let It Snow"},
     "asterixunddaskonigreichnubien": {"title":"Asterix und das Königreich Nubien","duration":88,"original":"Astérix - Le Royaume de Nubie","year":2026,"imdb":{"id":"tt32243339","rating":6.9,"votes":53},"aka":["Asterix: The Kingdom of Nubia","Astérix: Le Royaume de Nubie"],"released":2026},

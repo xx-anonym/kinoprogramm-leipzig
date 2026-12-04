@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:01:03.204Z",
+  "generatedAt": "2026-12-04T07:02:43.015Z",
   "days": ["2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":33},
@@ -92,7 +92,7 @@
     "boundderweihnachtsstern": {"title":"Bo und der Weihnachtsstern","duration":86,"original":"The Star","year":2017,"imdb":{"id":"tt4587656","rating":6.3,"votes":11121},"aka":["The Star"],"released":2017},
     "btsworldtourariranginjakartaliveviewing": {"title":"Bts World Tour 'Arirang' in Jakarta: Live Viewing"},
     "byanymeans": {"title":"By Any Means","duration":107,"year":2026,"imdb":{"id":"tt34379051","rating":6.5,"votes":10509},"released":2026},
-    "callemalagaeinzuhauseintanger": {"title":"Calle Malaga - Ein Zuhause in Tanger","duration":116,"original":"Calle Málaga","year":2025},
+    "callemalagaeinzuhauseintanger": {"title":"Calle Malaga - Ein Zuhause in Tanger","duration":116,"original":"Calle Málaga","year":2025,"imdb":{"id":"tt32429174","rating":7.1,"votes":2761},"aka":["Calle Málaga"],"released":2025},
     "carmen": {"title":"Carmen","duration":215,"original":"Royal Ballet & Opera 2026/27: Carmen","year":2026},
     "carol": {"title":"Carol","duration":118,"year":2015,"imdb":{"id":"tt2402927","rating":7.3,"votes":155905},"released":2015},
     "carriedessatansjungstetochter": {"title":"Carrie – Des Satans jüngste Tochter","imdb":{"id":"tt0074285","rating":7.4,"votes":239443},"aka":["Carrie"],"released":1976},
@@ -403,7 +403,7 @@
     "youcanseeeverything": {"title":"You Can See Everything","duration":174,"year":2026,"imdb":{"id":"tt45368240","rating":8.8,"votes":67901},"released":2026},
     "zeiseshortfilmslam": {"title":"Zeise Shortfilm Slam","original":"Shortfilm Slam"},
     "ziemlichbestefreundecinestrickeninstade": {"title":"Ziemlich beste Freunde - CineStricken in Stade"},
-    "zumknallerpreisderperfekteurlaub": {"title":"Zum Knallerpreis: Der perfekte Urlaub","duration":125,"original":"Der perfekte Urlaub","year":2026},
+    "zumknallerpreisderperfekteurlaub": {"title":"Zum Knallerpreis: Der perfekte Urlaub","duration":125,"original":"Der perfekte Urlaub","year":2026,"imdb":{"id":"tt37801321","rating":5.7,"votes":654},"aka":["The Perfect Holiday","Der perfekte Urlaub"],"released":2026},
     "zusammenistmanwenigergetrennt": {"title":"zusammen ist man weniger getrennt.","duration":95,"year":2026,"released":2025},
     "zwischendenwelten": {"title":"Zwischen den Welten","duration":54,"year":2006},
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}

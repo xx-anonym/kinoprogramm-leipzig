@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-04T03:00:53.130Z",
+ "ratingsUpdated": "2026-12-04T07:00:51.447Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -388,17 +388,16 @@
    "seen": "2026-12-04"
   },
   "alsderweihnachtsmannvomhimmelfielaugsburgerpuppenkiste": {
-   "id": "tt1794725",
+   "id": "tt7708734",
    "title": "Als der Weihnachtsmann vom Himmel fiel (Augsburger Puppenkiste)",
-   "year": 2011,
+   "year": 2017,
    "names": [
-    "When Santa Fell to Earth",
-    "Als der Weihnachtsmann vom Himmel fiel"
+    "Augsburger Puppenkiste: Als der Weihnachtsmann vom Himmel fiel"
    ],
-   "released": 2011,
+   "released": 2017,
    "seen": "2026-12-04",
-   "rating": 5.6,
-   "votes": 320
+   "rating": 6.9,
+   "votes": 15
   },
   "alswareesleicht": {
    "id": "tt35430837",
@@ -1723,6 +1722,18 @@
     "Çakallarla Dans 8"
    ],
    "released": 2026
+  },
+  "callemalagaeinzuhauseintanger": {
+   "id": "tt32429174",
+   "title": "Calle Malaga - Ein Zuhause in Tanger",
+   "year": 2025,
+   "names": [
+    "Calle Málaga"
+   ],
+   "released": 2025,
+   "seen": "2026-12-04",
+   "rating": 7.1,
+   "votes": 2761
   },
   "callmebyyourname": {
    "id": "tt5726616",
@@ -13006,6 +13017,19 @@
     "Day of the Dead"
    ],
    "released": 1985
+  },
+  "zumknallerpreisderperfekteurlaub": {
+   "id": "tt37801321",
+   "title": "Zum Knallerpreis: Der perfekte Urlaub",
+   "year": 2026,
+   "names": [
+    "The Perfect Holiday",
+    "Der perfekte Urlaub"
+   ],
+   "released": 2026,
+   "seen": "2026-12-04",
+   "rating": 5.7,
+   "votes": 654
   },
   "zuruckausdersommerpausepitchyourfriend": {
    "id": "tt0758781",
