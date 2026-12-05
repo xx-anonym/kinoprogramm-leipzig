@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:00:56.713Z",
+  "generatedAt": "2026-12-05T05:01:01.050Z",
   "days": ["2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":30},
@@ -878,7 +878,7 @@
     {"cinema":"cinemaxx-wandsbek","film":"tributevonpanemsunriseonthereaping","date":"2026-12-06","time":"13:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1208/HO00001675/20799"},
     {"cinema":"studio","film":"sternbruckeforever","date":"2026-12-06","time":"13:00","url":"https://www.kinoheld.de/kino/hamburg/studio-kino-hamburg/vorstellung/399905"},
     {"cinema":"kts-geesthacht","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-06","time":"13:00","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1351094445&showId=3735145262&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"missionmausejagdchaosuntermweihnachtsbaum","date":"2026-12-06","time":"13:00","screen":"Kino 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3712430902&bgswitch=false&resize=false"},
+    {"cinema":"beluga","film":"missionmausejagdchaosuntermweihnachtsbaum","date":"2026-12-06","time":"13:00","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3574624124&bgswitch=false&resize=false"},
     {"cinema":"burgkino","film":"asterixunddaskonigreichnubien","date":"2026-12-06","time":"13:00","screen":"Saal 3","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3733050342&bgswitch=false&resize=false"},
     {"cinema":"burgkino","film":"missionmausejagdchaosuntermweihnachtsbaum","date":"2026-12-06","time":"13:00","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3574624841&bgswitch=false&resize=false"},
     {"cinema":"koralle","film":"lieblingsmenschen","date":"2026-12-06","time":"13:15","url":"https://www.kinoheld.de/kino/hamburg/koralle-lichtspielhaus/vorstellung/399818"},
@@ -2125,7 +2125,7 @@
     {"cinema":"magazin","film":"weihnachtsspezial14magazinkultfilmnachtdergrinch","date":"2026-12-12","time":"20:00","url":"http://www.magazinfilmkunst.de/"},
     {"cinema":"daskino","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-12","time":"20:00","url":"https://kinotickets.express/wulmstorf-das-kino/booking/5307"},
     {"cinema":"blankenese","film":"lieblingsmenschen","date":"2026-12-12","time":"20:15","url":"https://www.kinoheld.de/kino/hamburg/blankeneser-kino-hamburg/vorstellung/400644"},
-    {"cinema":"beluga","film":"hilfeesweihnachtetsehrdeluxecateringab1930uhr","date":"2026-12-12","time":"20:15","screen":"Kino 6 - Arthouse","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3574176503&bgswitch=false&resize=false"},
+    {"cinema":"beluga","film":"hilfeesweihnachtetsehrdeluxecateringab1930uhr","date":"2026-12-12","time":"20:15","screen":"Kino 7","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3574176774&bgswitch=false&resize=false"},
     {"cinema":"elbe","film":"iplayrocky","date":"2026-12-12","time":"20:30","url":"https://www.kinoheld.de/kino/hamburg/elbe-filmtheater-hamburg/vorstellung/400584"},
     {"cinema":"koralle","film":"wildhorsenine","date":"2026-12-12","time":"20:30","url":"https://www.kinoheld.de/kino/hamburg/koralle-lichtspielhaus/vorstellung/400459"},
     {"cinema":"city-buxtehude","film":"schonebescherung","date":"2026-12-12","time":"21:30","screen":"City 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=478350805&showId=3640101271&bgswitch=false&resize=false"},
