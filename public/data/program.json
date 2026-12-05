@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:00:53.315Z",
+  "generatedAt": "2026-12-05T08:02:25.808Z",
   "days": ["2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":207},
@@ -9,7 +9,7 @@
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":116},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":31},
     {"id":"kinobar","name":"Kinobar Prager Frühling","address":"Bernhard-Göring-Str. 152, 04277 Leipzig","location":[51.311,12.3763],"website":"https://www.kinobar-leipzig.de/","source":"cinetixx.de","status":"ok","shows":62},
-    {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":12},
+    {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":13},
     {"id":"schaubuehne","name":"Schaubühne Lindenfels","address":"Karl-Heine-Str. 50, 04229 Leipzig","location":[51.3318,12.3346],"website":"https://www.schaubuehne.com/","source":"cinetixx.de","status":"ok","shows":57},
     {"id":"cineding","name":"Cineding","address":"Karl-Heine-Str. 83, 04229 Leipzig","location":[51.3309,12.3322],"website":"https://www.cineding-leipzig.de/","source":"cineding-leipzig.de","status":"ok","shows":14}
   ],
@@ -158,6 +158,7 @@
     "synonymes": {"title":"Synonymes","duration":123,"imdb":{"id":"tt7016254","rating":6.3,"votes":6649},"aka":["Synonyms"],"released":2019},
     "tabalugaundleoderweihnachtsfilm": {"title":"Tabaluga & Leo - Der Weihnachtsfilm","imdb":{"id":"tt10105358","rating":6.8,"votes":29},"aka":["Tabaluga and Leo","Tabaluga und Leo"],"released":2003},
     "tatsachlichliebe": {"title":"Tatsächlich… Liebe","duration":135,"imdb":{"id":"tt0314331","rating":7.5,"votes":588046},"aka":["Love Actually"],"released":2003},
+    "devilsdirectorscut": {"title":"The Devils – Director's Cut","duration":114},
     "holdovers": {"title":"The Holdovers","duration":134,"imdb":{"id":"tt14849194","rating":7.9,"votes":277519},"released":2023},
     "onlylivingpickpocketinnewyork": {"title":"The Only Living Pickpocket In New York","duration":89,"imdb":{"id":"tt36482679","rating":7.3,"votes":3746},"released":2026},
     "runningman": {"title":"The Running Man","duration":94,"year":1987,"imdb":{"id":"tt0093894","rating":6.6,"votes":194692},"released":1987},
@@ -907,6 +908,7 @@
     {"cinema":"schaubuehne","film":"unserbodenunsererbe","date":"2026-12-11","time":"18:30","screen":"Grüner Salon","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1898834974&showId=3731572575&bgswitch=false&resize=false"},
     {"cinema":"cineding","film":"fwends","date":"2026-12-11","time":"19:00","version":"OmU","label":"+ Gespräch","url":"https://www.cineding-leipzig.de/veranstaltungen/fwends-omu-gespraech/"},
     {"cinema":"cinestar","film":"schonebescherungcinespecial","date":"2026-12-11","time":"19:45","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=185607"},
+    {"cinema":"luru","film":"devilsdirectorscut","date":"2026-12-11","time":"21:00","version":"OmU","screen":"Luru Kino","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=2348716262&showId=3740653966&bgswitch=false&resize=false"},
     {"cinema":"schaubuehne","film":"minotaurus","date":"2026-12-11","time":"21:00","version":"OmU","screen":"Grüner Salon","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1898834974&showId=3731572962&bgswitch=false&resize=false"},
     {"cinema":"cineding","film":"jimqueen","date":"2026-12-11","time":"21:15","version":"OmU","url":"https://www.cineding-leipzig.de/veranstaltungen/jim-queen-omu/"},
     {"cinema":"cinestar","film":"umamusumeprettyderbybeginningofaneweracineanime","date":"2026-12-12","time":"13:45","version":"OmU","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=185597"},
