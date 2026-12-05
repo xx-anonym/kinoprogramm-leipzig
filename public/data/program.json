@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T09:00:55.266Z",
+  "generatedAt": "2026-12-05T10:00:58.355Z",
   "days": ["2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12"],
   "cinemas": [
-    {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":207},
+    {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":200},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":243},
     {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":344},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":133},
@@ -50,7 +50,7 @@
     "getraumteabenteuer": {"title":"Das Geträumte Abenteuer","imdb":{"id":"tt21188986","rating":6.5,"votes":448},"aka":["The Dreamed Adventure"],"released":2026},
     "gewisseetwas": {"title":"Das gewisse Etwas","duration":105,"year":2026,"imdb":{"id":"tt37800509","rating":6.8,"votes":244},"released":2026},
     "neinhorn": {"title":"Das Neinhorn","duration":72},
-    "frechstetrollderwelt": {"title":"Der frechste Troll der Welt","duration":79,"original":"Krølle Bølle","year":2026,"imdb":{"id":"tt33334564","rating":6.3,"votes":89},"aka":["Curly Burly","Krølle Bølle"],"released":2026},
+    "frechstetrollderwelt": {"title":"Der frechste Troll der Welt","imdb":{"id":"tt33334564","rating":6.3,"votes":89},"aka":["Curly Burly","Krølle Bølle"],"released":2026},
     "grossewurf": {"title":"Der große Wurf","imdb":{"id":"tt0035211","rating":7.6,"votes":13124},"aka":["The Pride of the Yankees"],"released":1942},
     "katermithut": {"title":"Der Kater mit Hut","duration":107,"original":"The Cat in the Hat","year":2026,"imdb":{"id":"tt2321555","rating":6.5,"votes":2632},"aka":["The Cat in the Hat"],"released":2026},
     "perfekteurlaub": {"title":"Der perfekte Urlaub","duration":117,"year":2026,"imdb":{"id":"tt37801321","rating":5.7,"votes":657},"aka":["The Perfect Holiday"],"released":2026},
@@ -189,16 +189,9 @@
     "zusammenistmanwenigergetrennt": {"title":"Zusammen ist man weniger getrennt.","duration":99,"released":2025}
   },
   "shows": [
-    {"cinema":"cineplex","film":"alsderweihnachtsmannvomhimmelfielaugsburgerpuppenkiste","date":"2026-12-05","time":"10:30","url":"https://tickets.cineplex.de/checkout/356/50BA1C00023FWBXJYB"},
-    {"cinema":"cineplex","film":"asterixunddaskonigreichnubien","date":"2026-12-05","time":"10:30","url":"https://tickets.cineplex.de/checkout/356/39BA1C00023FWBXJYB"},
     {"cinema":"regina","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-05","time":"10:30","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1114792%26apos%3B"},
     {"cinema":"regina","film":"wieverhext","date":"2026-12-05","time":"10:30","extras":["3D"],"url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1115160%26apos%3B"},
-    {"cinema":"cineplex","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-05","time":"10:45","url":"https://tickets.cineplex.de/checkout/356/D2BA1C00023FWBXJYB"},
-    {"cinema":"cineplex","film":"wieverhext","date":"2026-12-05","time":"10:45","url":"https://tickets.cineplex.de/checkout/356/53BA1C00023FWBXJYB"},
     {"cinema":"regina","film":"asterixunddaskonigreichnubien","date":"2026-12-05","time":"10:45","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1114634%26apos%3B"},
-    {"cinema":"cineplex","film":"frechstetrollderwelt","date":"2026-12-05","time":"11:00","url":"https://tickets.cineplex.de/checkout/356/17BA1C00023FWBXJYB"},
-    {"cinema":"cineplex","film":"emilunddiedetektive","date":"2026-12-05","time":"11:00","url":"https://tickets.cineplex.de/checkout/356/9ABA1C00023FWBXJYB"},
-    {"cinema":"cineplex","film":"sinnundsinnlichkeit","date":"2026-12-05","time":"11:00","url":"https://tickets.cineplex.de/checkout/356/99D51C00023FWBXJYB"},
     {"cinema":"cinestar","film":"tributevonpanemsunriseonthereaping","date":"2026-12-05","time":"11:00","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186126"},
     {"cinema":"cinestar","film":"festtagsspassmitpeppadaskinoerlebnis","date":"2026-12-05","time":"11:00","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186132"},
     {"cinema":"regina","film":"regenbogenfisch","date":"2026-12-05","time":"11:00","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1114715%26apos%3B"},
