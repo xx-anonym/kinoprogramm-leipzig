@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:06:11.236Z",
+  "generatedAt": "2026-12-05T09:01:02.692Z",
   "days": ["2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":30},
@@ -15,7 +15,7 @@
     {"id":"filmraum","name":"Filmraum","address":"Müggenkampstraße 45, 20257 Hamburg-Eimsbüttel","location":[53.5799,9.9426],"website":"https://www.filmraum.net/","source":"kinoheld.de","status":"ok","shows":17},
     {"id":"hansa","name":"Hansa-Filmstudio","address":"Alte Holstenstraße 17-19, 21031 Hamburg-Bergedorf","location":[53.4934,10.2074],"website":"https://kino-bergedorf.de/","source":"kinoheld.de","status":"ok","shows":49},
     {"id":"holi","name":"Holi-Kino","address":"Schlankreye 69, 20144 Hamburg","location":[53.5772,9.9769],"website":"https://www.cinemaxx.de/kinoprogramm/hamburg-holi/","source":"kinoheld.de","status":"ok","shows":33},
-    {"id":"kinopolis","name":"Kinopolis HafenCity","address":"Überseeboulevard 11, 20457 Hamburg-HafenCity","location":[53.5424,9.9977],"website":"https://www.kinopolis.de/hh/","source":"kinoheld.de","status":"ok","shows":72},
+    {"id":"kinopolis","name":"Kinopolis HafenCity","address":"Überseeboulevard 11, 20457 Hamburg-HafenCity","location":[53.5424,9.9977],"website":"https://www.kinopolis.de/hh/","source":"kinoheld.de","status":"ok","shows":71},
     {"id":"koralle","name":"Koralle","address":"Kattjahren 1, 22359 Hamburg-Volksdorf","location":[53.6516,10.1633],"website":"https://www.korallekino.de/","source":"kinoheld.de","status":"ok","shows":99},
     {"id":"lichtmess","name":"Lichtmeß","address":"Gaußstraße 25, Hamburg-Ottensen","location":[53.5562,9.9329],"website":"https://www.lichtmess-kino.de/","source":"kinoheld.de","status":"ok","shows":2},
     {"id":"magazin","name":"Magazin Filmkunsttheater","address":"Fiefstücken 8a, 22299 Hamburg-Winterhude","location":[53.5997,10.0037],"website":"https://www.magazinfilmkunst.de/","source":"kinoheld.de","status":"ok","shows":36},
@@ -139,7 +139,6 @@
     "unsichtbaredritte": {"title":"Der unsichtbare dritte","duration":136,"original":"NORTH BY NORTHWEST","imdb":{"id":"tt0053125","rating":8.2,"votes":373855},"aka":["North by Northwest"],"released":1959},
     "waltheaterveranstaltung": {"title":"Der Wal - Theaterveranstaltung","duration":81,"original":"The Squid and the Whale"},
     "zauberervonoz": {"title":"Der Zauberer von Oz","duration":101,"original":"THE WIZARD OF OZ","imdb":{"id":"tt0032138","rating":8.1,"votes":475834},"aka":["The Wizard of Oz"],"released":1939},
-    "dfduneteil1und2vision": {"title":"DF: Dune: Teil 1 + 2 - Vision","duration":166,"original":"Dune: Part Two","year":2023,"imdb":{"id":"tt15239678","rating":8.4,"votes":811540},"aka":["Dune: Part Two"],"released":2024},
     "blutgrafin": {"title":"Die Blutgräfin","duration":119,"year":2026,"imdb":{"id":"tt28151657","rating":5.4,"votes":372},"aka":["The Blood Countess"],"released":2026},
     "buchsederpandora": {"title":"Die Büchse der Pandora","duration":132,"original":"Pandora'nın Kutusu","year":2008,"imdb":{"id":"tt0018737","rating":7.7,"votes":13177},"aka":["Pandora's Box"],"released":1929},
     "chronikenvonnarnia": {"title":"Die Chroniken von Narnia...","duration":138,"original":"THE CHRONICLES OF NARNIA:...","imdb":{"id":"tt0363771","rating":6.9,"votes":465890},"aka":["The Chronicles of Narnia: The Lion, the Witch and the Wardrobe"],"released":2005},
@@ -406,7 +405,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"kinopolis","film":"dfduneteil1und2vision","date":"2026-12-05","time":"10:00","url":"https://www.kinopolis.de/hh/programm/vorstellung/68360000023HXECDQG"},
     {"cinema":"cinemaxx-dammtor","film":"tributevonpanemsunriseonthereaping","date":"2026-12-05","time":"11:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001675/43175"},
     {"cinema":"cinemaxx-dammtor","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-05","time":"11:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001583/44456"},
     {"cinema":"cinemaxx-dammtor","film":"maatrubhumi","date":"2026-12-05","time":"11:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001813/43165"},
@@ -2384,7 +2382,7 @@
     {"cinema":"cinemaxx-wandsbek","film":"avengersdoomsday","date":"2026-12-16","time":"22:00","extras":["3D"],"url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1208/HO00001610/18186"},
     {"cinema":"kinopolis","film":"avengersdoomsday","date":"2026-12-16","time":"22:00","url":"https://www.kinopolis.de/hh/programm/vorstellung/8C060000023HXECDQG"},
     {"cinema":"uci-wandsbek","film":"avengersdoomsday","date":"2026-12-16","time":"23:00","url":"https://buchung.uci-kinowelt.de/?perf_id=A51E3000023CYUQWGE&site_id=54"},
-    {"cinema":"kinopolis","film":"avengersdoomsday","date":"2026-12-17","time":"00:01","extras":["3D"],"url":"https://www.kinopolis.de/hh/programm/vorstellung/4C060000023HXECDQG"},
+    {"cinema":"kinopolis","film":"avengersdoomsday","date":"2026-12-17","time":"00:01","extras":["3D"],"url":"https://www.kinopolis.de/hh/programm/vorstellung/3C060000023HXECDQG"},
     {"cinema":"zeise","film":"momo","date":"2026-12-17","time":"10:00","url":"https://www.zeise.de/index.php/show/465082/booking"},
     {"cinema":"savoy","film":"dunepartthree","date":"2026-12-17","time":"13:00","url":"https://savoy.premiumkino.de/vorstellung/dune-part-three/20261217/1300/awZSTDyiNwMVZn1Cee_ij21Z52Rn9lndSWS0t0SbG38~"},
     {"cinema":"uci-mundsburg","film":"avengersdoomsday","date":"2026-12-17","time":"13:30","url":"https://buchung.uci-kinowelt.de/?perf_id=1ED53000023NYFRLEA&site_id=52"},
