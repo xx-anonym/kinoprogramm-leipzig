@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:00:55.008Z",
+  "generatedAt": "2026-12-05T07:00:53.315Z",
   "days": ["2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":207},
@@ -9,7 +9,7 @@
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":116},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":31},
     {"id":"kinobar","name":"Kinobar Prager Frühling","address":"Bernhard-Göring-Str. 152, 04277 Leipzig","location":[51.311,12.3763],"website":"https://www.kinobar-leipzig.de/","source":"cinetixx.de","status":"ok","shows":62},
-    {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":11},
+    {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":12},
     {"id":"schaubuehne","name":"Schaubühne Lindenfels","address":"Karl-Heine-Str. 50, 04229 Leipzig","location":[51.3318,12.3346],"website":"https://www.schaubuehne.com/","source":"cinetixx.de","status":"ok","shows":57},
     {"id":"cineding","name":"Cineding","address":"Karl-Heine-Str. 83, 04229 Leipzig","location":[51.3309,12.3322],"website":"https://www.cineding-leipzig.de/","source":"cineding-leipzig.de","status":"ok","shows":14}
   ],
@@ -119,6 +119,7 @@
     "liveausdermetsaintsaenssamsonetdalila": {"title":"Live aus der MET: Saint-Saëns: Samson et Dalila","duration":240},
     "lostintranslation": {"title":"Lost in Translation","duration":102,"imdb":{"id":"tt0335266","rating":7.7,"votes":537683},"released":2003},
     "lugenubermeinemutter": {"title":"Lügen über meine Mutter","duration":101,"imdb":{"id":"tt36985296","rating":7.1,"votes":75},"released":2026},
+    "luruarchive35mmherzundschmerz": {"title":"Luru Archive 35mm Herz und Schmerz","duration":180},
     "manhunterroterdrache": {"title":"Manhunter - Roter Drache","imdb":{"id":"tt0091474","rating":7.2,"votes":94811},"aka":["Manhunter"],"released":1986},
     "marypoppins": {"title":"Mary Poppins","duration":139,"imdb":{"id":"tt0058331","rating":7.8,"votes":201726},"released":1964},
     "meinersterkinobesuchedmundundluziewinterabenteuer": {"title":"Mein erster Kinobesuch: Edmund und Luzie - Winterabenteuer","duration":45},
@@ -638,6 +639,7 @@
     {"cinema":"cinestar","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-07","time":"20:00","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186070"},
     {"cinema":"regina","film":"labolanegra","date":"2026-12-07","time":"20:00","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1114787%26apos%3B"},
     {"cinema":"regina","film":"raygunn","date":"2026-12-07","time":"20:00","version":"OV","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1115148%26apos%3B"},
+    {"cinema":"luru","film":"luruarchive35mmherzundschmerz","date":"2026-12-07","time":"20:00","screen":"Luru Kino","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=2348716262&showId=3740643203&bgswitch=false&resize=false"},
     {"cinema":"uci","film":"gewisseetwas","date":"2026-12-07","time":"20:10"},
     {"cinema":"cinestar","film":"cinesneakovtheoriginalsurprisepreview","date":"2026-12-07","time":"20:10","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186153"},
     {"cinema":"cinestar","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-07","time":"20:10","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186076"},
