@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:02:53.628Z",
+  "generatedAt": "2026-12-05T00:02:38.089Z",
   "days": ["2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":30},
@@ -263,7 +263,7 @@
     "madmaxfuryroad": {"title":"Mad Max: Fury Road","duration":120,"imdb":{"id":"tt1392190","rating":8.1,"votes":1229329},"released":2015},
     "magazinfilmkunstundkulturinwinterhudeseenotretterinschwerersee": {"title":"MAGAZIN Filmkunst&Kultur in Winterhude – Seenotretter in schwerer See"},
     "mama": {"title":"Mama","duration":95,"imdb":{"id":"tt35049002","rating":5.9,"votes":199},"released":2025},
-    "manhunterroterdrache": {"title":"Manhunter - Roter Drache"},
+    "manhunterroterdrache": {"title":"Manhunter - Roter Drache","imdb":{"id":"tt0091474","rating":7.2,"votes":94811},"aka":["Manhunter"],"released":1986},
     "mayan": {"title":"Mayan","duration":145,"original":"മായൻ - Chapter 1"},
     "meinersterkinobesuchedmundundluziewinterabenteuer": {"title":"Mein erster Kinobesuch: Edmund und Luzie - Winterabenteuer","duration":45},
     "meinersterkinobesuchwinterabenteuermitpetterssonundfindus": {"title":"Mein erster Kinobesuch: Winterabenteuer mit Pettersson und Findus"},
@@ -273,7 +273,7 @@
     "metopera202627samsonetdalilacamillesaintsaens": {"title":"Met Opera 2026-27: Samson et Dalila - Camille Saint-Saëns","original":"MET Opera  2026/27 Camille Saint-Saëns SAMSON ET DALILA","year":2026},
     "metoperalafanciulladelwest": {"title":"MET Opera: La Fanciulla del West","duration":195,"original":"The Metropolitan Opera: La Fanciulla del West","year":2027},
     "metoperasamsonetdalila": {"title":"MET Opera: Samson et Dalila","duration":240,"original":"The Metropolitan Opera: Samson et Dalila","year":2026},
-    "michael": {"title":"Michael","duration":127,"year":2026},
+    "michael": {"title":"Michael","duration":127,"year":2026,"imdb":{"id":"tt11378946","rating":7.3,"votes":203214},"released":2026},
     "michaelmartinaufzweiradernumdiewelt": {"title":"Michael Martin – Auf zwei Rädern um die Welt"},
     "michaelmartinterra": {"title":"Michael Martin – Terra","duration":73,"original":"Michael Moore in TrumpLand","imdb":{"id":"tt6163356","rating":5.8,"votes":4262},"aka":["Michael Moore in TrumpLand"],"released":2016},
     "minionsundmonster": {"title":"Minions & Monster","duration":90,"original":"Minions & Monsters","year":2026,"imdb":{"id":"tt32890033","rating":6.3,"votes":39350},"aka":["Minions & Monsters"],"released":2026},
