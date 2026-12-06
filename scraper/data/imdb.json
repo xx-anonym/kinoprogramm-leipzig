@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-06T07:00:50.805Z",
+ "ratingsUpdated": "2026-12-06T13:00:51.865Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -6752,6 +6752,18 @@
    "checked": "2026-10-24",
    "attempts": 2,
    "seen": "2026-10-25"
+  },
+  "lebewohlmeinekonkubine": {
+   "id": "tt0106332",
+   "title": "Lebewohl, meine Konkubine",
+   "names": [
+    "Farewell My Concubine",
+    "Ba wang bie ji"
+   ],
+   "released": 1993,
+   "seen": "2026-12-06",
+   "rating": 8.1,
+   "votes": 38107
   },
   "lecorset": {
    "id": "tt36639956",
