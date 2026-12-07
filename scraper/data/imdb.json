@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-07T16:00:57.216Z",
+ "ratingsUpdated": "2026-12-07T17:00:59.814Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -674,6 +674,17 @@
     "Arnie & Barney"
    ],
    "released": 2026
+  },
+  "arsa": {
+   "id": "tt33484317",
+   "title": "Arsa",
+   "names": [
+    "Arsa"
+   ],
+   "released": 2024,
+   "seen": "2026-12-07",
+   "rating": 6.8,
+   "votes": 36
   },
   "artandlifeofmargoovcharenko": {
    "id": null,
@@ -5194,7 +5205,7 @@
     "Holy Wood Dust"
    ],
    "released": 2026,
-   "seen": "2026-12-06",
+   "seen": "2026-12-07",
    "rating": 6.6,
    "votes": 31
   },
