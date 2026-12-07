@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:01:05.681Z",
+  "generatedAt": "2026-12-07T03:01:16.011Z",
   "days": ["2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":21},
@@ -1344,11 +1344,11 @@
     {"cinema":"zeise","film":"wiebeimerstenmal","date":"2026-12-13","time":"11:00","url":"https://www.zeise.de/show/427021/booking"},
     {"cinema":"metropolis","film":"oxygen","date":"2026-12-13","time":"12:00","url":"https://www.kinoheld.de/kino/hamburg/metropolis-kino/vorstellung/3724410466"},
     {"cinema":"savoy","film":"istdaslebennichtschon","date":"2026-12-13","time":"12:00","url":"https://savoy.premiumkino.de/vorstellung/ist-das-leben-nicht-schoen/20261213/1200/4L5fZQ2hCCIq0gG3EBt_JW7Wo-WeHOhrw-yxGvY1HNw~"},
+    {"cinema":"cinemotion-winsen","film":"rbo202627dernussknackerroyalballet","date":"2026-12-13","time":"12:00","url":"https://www.kinoheld.de/kino/winsen/kinocenter-winsen/vorstellung/77231"},
     {"cinema":"passage","film":"operadeparisschwanensee202627","date":"2026-12-13","time":"12:30","url":"https://www.kinoheld.de/kino/hamburg/passage-kino-hamburg/vorstellung/7268053"},
     {"cinema":"movieplexx","film":"chopineinesonateinparis","date":"2026-12-13","time":"12:30","url":"https://kinotickets.express/movieplex-buchholz/booking/34587"},
     {"cinema":"city-buxtehude","film":"grinch","date":"2026-12-13","time":"12:30","screen":"City 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=478350805&showId=3683399757&bgswitch=false&resize=false"},
     {"cinema":"spectrum","film":"rbo202627dernussknackerroyalballet","date":"2026-12-13","time":"12:30","url":"https://www.kinoheld.de/kino/norderstedt/spectrum-kino-center-norderstedt/vorstellung/83238"},
-    {"cinema":"cinemotion-winsen","film":"rbo202627dernussknackerroyalballet","date":"2026-12-13","time":"12:30","url":"https://www.kinoheld.de/kino/winsen/kinocenter-winsen/vorstellung/77231"},
     {"cinema":"beluga","film":"grinchnikolauskino","date":"2026-12-13","time":"13:00","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3574635734&bgswitch=false&resize=false"},
     {"cinema":"burgkino","film":"grinchnikolauskino","date":"2026-12-13","time":"13:00","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3574625714&bgswitch=false&resize=false"},
     {"cinema":"metropolis","film":"podiumsdiskussion","date":"2026-12-13","time":"14:15","url":"https://www.kinoheld.de/kino/hamburg/metropolis-kino/vorstellung/3726298295"},
