@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-07T12:00:53.565Z",
+ "ratingsUpdated": "2026-12-07T13:51:22.347Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -5325,7 +5325,7 @@
   "hungergamessunriseonthereaping": {
    "id": "tt32558705",
    "title": "The Hunger Games: Sunrise on the Reaping",
-   "seen": "2026-12-04",
+   "seen": "2026-12-07",
    "rating": 7.4,
    "votes": 58199,
    "names": [
@@ -5999,7 +5999,7 @@
   "katermithut": {
    "id": "tt2321555",
    "title": "Der Kater mit Hut",
-   "seen": "2026-12-06",
+   "seen": "2026-12-07",
    "rating": 6.5,
    "votes": 2777,
    "names": [
@@ -7930,6 +7930,18 @@
    "checked": "2026-10-18",
    "attempts": 2,
    "seen": "2026-10-19"
+  },
+  "misery": {
+   "id": "tt0100157",
+   "title": "Misery",
+   "year": 1990,
+   "names": [
+    "Misery"
+   ],
+   "released": 1990,
+   "seen": "2026-12-07",
+   "rating": 7.8,
+   "votes": 272773
   },
   "missionmausejagdchaosuntermweihnachtsbaum": {
    "id": "tt35727399",
