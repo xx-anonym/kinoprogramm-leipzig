@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-07T14:00:54.577Z",
+ "ratingsUpdated": "2026-12-07T15:01:08.484Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -10627,6 +10627,17 @@
     "Shaun the Sheep: The Beast of Mossy Bottom"
    ],
    "released": 2026
+  },
+  "shawshankredemption": {
+   "id": "tt0111161",
+   "title": "The Shawshank Redemption",
+   "names": [
+    "The Shawshank Redemption"
+   ],
+   "released": 1994,
+   "seen": "2026-12-07",
+   "rating": 9.3,
+   "votes": 3271635
   },
   "shestalkingdiereuniontour": {
    "id": "tt0068421",
