@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-07T11:00:57.336Z",
+ "ratingsUpdated": "2026-12-07T12:00:53.565Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -641,6 +641,17 @@
     "Arco"
    ],
    "released": 2025
+  },
+  "arizonajunior": {
+   "id": "tt0093822",
+   "title": "Arizona Junior",
+   "names": [
+    "Raising Arizona"
+   ],
+   "released": 1987,
+   "seen": "2026-12-07",
+   "rating": 7.3,
+   "votes": 163221
   },
   "arnieundbarneyrettendaswasser": {
    "id": "tt38582706",
@@ -1414,7 +1425,7 @@
    "id": "tt34735922",
    "title": "Bloody Tennis",
    "year": 2026,
-   "seen": "2026-11-14",
+   "seen": "2026-12-07",
    "rating": 4.7,
    "votes": 697,
    "names": [
@@ -3667,6 +3678,18 @@
    "rating": 8,
    "votes": 101533
   },
+  "festlander": {
+   "id": "tt36980182",
+   "title": "Der Festländer",
+   "year": 2026,
+   "names": [
+    "The Incomer"
+   ],
+   "released": 2026,
+   "seen": "2026-12-07",
+   "rating": 7,
+   "votes": 3696
+  },
   "festtagsspassmitpeppadaskinoerlebnis": {
    "id": "tt46666063",
    "title": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
@@ -5417,6 +5440,13 @@
     "Il bene comune"
    ],
    "released": 2026
+  },
+  "imaginepeace": {
+   "id": null,
+   "title": "Imagine Peace",
+   "checked": "2026-12-07",
+   "attempts": 1,
+   "seen": "2026-12-07"
   },
   "imkreisederlieben": {
    "id": "tt0102098",
@@ -10428,7 +10458,7 @@
   "schuledermagischentiere4": {
    "id": "tt35286242",
    "title": "Die Schule der magischen Tiere 4",
-   "seen": "2026-11-22",
+   "seen": "2026-12-07",
    "rating": 5.7,
    "votes": 399,
    "names": [
@@ -10922,6 +10952,13 @@
     "Rondallas"
    ],
    "released": 2025
+  },
+  "sondervorstellung": {
+   "id": null,
+   "title": "Sondervorstellung",
+   "checked": "2026-12-07",
+   "attempts": 1,
+   "seen": "2026-12-07"
   },
   "songsofhopeanddespair": {
    "id": null,
@@ -12128,6 +12165,13 @@
    "skip": true,
    "title": "Unsere Arthouse Sneak Preview",
    "seen": "2026-12-01"
+  },
+  "unseregeschichtenaufderleinwand": {
+   "id": null,
+   "title": "Unsere Geschichten auf der Leinwand",
+   "checked": "2026-12-07",
+   "attempts": 1,
+   "seen": "2026-12-07"
   },
   "unsereretrosneak": {
    "id": null,
