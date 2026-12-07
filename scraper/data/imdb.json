@@ -3526,7 +3526,7 @@
   "eyeswideshut": {
    "id": "tt0120663",
    "title": "Eyes Wide Shut",
-   "seen": "2026-11-14",
+   "seen": "2026-12-07",
    "rating": 7.5,
    "votes": 447076,
    "names": [
@@ -3701,6 +3701,13 @@
    "seen": "2026-12-07",
    "rating": 8,
    "votes": 744700
+  },
+  "filmquiz5bymonkeyquizsavoy": {
+   "id": null,
+   "title": "Film Quiz #5 by Monkey-Quiz (Savoy)",
+   "checked": "2026-12-07",
+   "attempts": 1,
+   "seen": "2026-12-07"
   },
   "finalgirlsberlinbestof2026kurzfilmprogramm": {
    "id": null,
@@ -10280,7 +10287,7 @@
    "id": null,
    "skip": true,
    "title": "SAVOY Sneak-Preview",
-   "seen": "2026-11-06"
+   "seen": "2026-12-07"
   },
   "scannersihregedankenkonnentoten": {
    "id": "tt0081455",
