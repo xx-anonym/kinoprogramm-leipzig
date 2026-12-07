@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:25:26.453Z",
+  "generatedAt": "2026-12-07T01:00:51.952Z",
   "days": ["2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":131},
@@ -7,7 +7,7 @@
     {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":279},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":72},
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":70},
-    {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"stale","message":"fetch failed (UND_ERR_CONNECT_TIMEOUT)","shows":12,"since":"2026-12-07T00:25:26.453Z"},
+    {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":12},
     {"id":"kinobar","name":"Kinobar Prager Frühling","address":"Bernhard-Göring-Str. 152, 04277 Leipzig","location":[51.311,12.3763],"website":"https://www.kinobar-leipzig.de/","source":"cinetixx.de","status":"ok","shows":55},
     {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":7},
     {"id":"schaubuehne","name":"Schaubühne Lindenfels","address":"Karl-Heine-Str. 50, 04229 Leipzig","location":[51.3318,12.3346],"website":"https://www.schaubuehne.com/","source":"cinetixx.de","status":"ok","shows":53},
@@ -153,7 +153,7 @@
     "westernztomu": {"title":"WESTERN (z.T. OmU)"},
     "wieverhext": {"title":"Wie verhext","duration":109,"original":"Hexed","year":2026,"imdb":{"id":"tt38077943","rating":6.6,"votes":4385},"aka":["Hexed"],"released":2026},
     "wienerbluestheloneliestmanintown": {"title":"Wiener Blues - The Loneliest Man in Town","duration":86,"imdb":{"id":"tt39382808","rating":7.3,"votes":267},"aka":["The Loneliest Man in Town"],"released":2026},
-    "wildhorsenine": {"title":"Wild Horse Nine","duration":117,"year":2026,"imdb":{"id":"tt15799564","rating":8.1,"votes":32989},"released":2026},
+    "wildhorsenine": {"title":"Wild Horse Nine","duration":117,"imdb":{"id":"tt15799564","rating":8.1,"votes":32989},"released":2026},
     "wildwood": {"title":"Wildwood","duration":131,"imdb":{"id":"tt2056785","rating":8.6,"votes":36597},"released":2026},
     "wildwoodsofi": {"title":"Wildwood (So-Fi)","duration":130},
     "youcanseeeverything": {"title":"You Can See Everything","duration":174,"year":2026,"imdb":{"id":"tt45368240","rating":8.7,"votes":73962},"released":2026},
