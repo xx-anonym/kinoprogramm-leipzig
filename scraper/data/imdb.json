@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-07T15:01:08.484Z",
+ "ratingsUpdated": "2026-12-07T16:00:57.216Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -596,6 +596,17 @@
    "skip": true,
    "title": "Animationskurzfilme",
    "seen": "2026-12-07"
+  },
+  "aprilx": {
+   "id": "tt30850718",
+   "title": "April X",
+   "names": [
+    "April X"
+   ],
+   "released": 2025,
+   "seen": "2026-12-07",
+   "rating": 4.8,
+   "votes": 1174
   },
   "aquiethouse": {
    "id": "tt8332922",
@@ -3705,7 +3716,7 @@
    "id": "tt46666063",
    "title": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
    "year": 2026,
-   "seen": "2026-12-06",
+   "seen": "2026-12-07",
    "rating": 4.8,
    "votes": 40,
    "names": [
@@ -4569,7 +4580,7 @@
    "title": "Hadoota (arab. OmeU)",
    "checked": "2026-12-06",
    "attempts": 5,
-   "seen": "2026-12-06"
+   "seen": "2026-12-07"
   },
   "hailmary": {
    "id": "tt6788512",
@@ -8791,7 +8802,7 @@
   "odyssee": {
    "id": "tt33764258",
    "title": "Die Odyssee",
-   "seen": "2026-11-24",
+   "seen": "2026-12-07",
    "rating": 8.3,
    "votes": 613386,
    "names": [
@@ -9797,7 +9808,7 @@
   "rausch": {
    "id": "tt10288566",
    "title": "Der Rausch",
-   "seen": "2026-11-24",
+   "seen": "2026-12-07",
    "rating": 7.7,
    "votes": 233662,
    "names": [
@@ -10264,7 +10275,7 @@
    "title": "Saint Nicholas and the Lost Letter (ukr. OmeU)",
    "checked": "2026-12-06",
    "attempts": 3,
-   "seen": "2026-12-06"
+   "seen": "2026-12-07"
   },
   "saintsaenssamsonetdalila": {
    "id": null,
