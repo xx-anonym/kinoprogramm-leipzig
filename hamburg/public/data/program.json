@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:01:05.543Z",
+  "generatedAt": "2026-12-07T02:01:05.681Z",
   "days": ["2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":21},
@@ -569,7 +569,7 @@
     {"cinema":"cinestar-stade","film":"tributevonpanemsunriseonthereaping","date":"2026-12-07","time":"19:40","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118261"},
     {"cinema":"cinemaxx-dammtor","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-07","time":"19:45","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001583/43241"},
     {"cinema":"cinemaxx-dammtor","film":"violentnighteinetodlichebescherung","date":"2026-12-07","time":"19:45","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001677/43247"},
-    {"cinema":"passage","film":"youcanseeeverything","date":"2026-12-07","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/passage-kino-hamburg/vorstellung/7342927"},
+    {"cinema":"passage","film":"youcanseeeverything","date":"2026-12-07","time":"19:45","version":"OmU","url":"https://www.kinoheld.de/kino/hamburg/passage-kino-hamburg/vorstellung/7342927"},
     {"cinema":"studio","film":"youcanseeeverything","date":"2026-12-07","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/studio-kino-hamburg/vorstellung/399881"},
     {"cinema":"uci-wandsbek","film":"iplayrocky","date":"2026-12-07","time":"19:45"},
     {"cinema":"uci-wandsbek","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-07","time":"19:45"},
@@ -854,7 +854,7 @@
     {"cinema":"cinestar-stade","film":"tributevonpanemsunriseonthereaping","date":"2026-12-08","time":"19:40","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118276"},
     {"cinema":"blankenese","film":"lieblingsmenschen","date":"2026-12-08","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/blankeneser-kino-hamburg/vorstellung/400337"},
     {"cinema":"cinemaxx-dammtor","film":"youcanseeeverything","date":"2026-12-08","time":"19:45","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001742/43239"},
-    {"cinema":"passage","film":"youcanseeeverything","date":"2026-12-08","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/passage-kino-hamburg/vorstellung/7342929"},
+    {"cinema":"passage","film":"youcanseeeverything","date":"2026-12-08","time":"19:45","version":"OmU","url":"https://www.kinoheld.de/kino/hamburg/passage-kino-hamburg/vorstellung/7342929"},
     {"cinema":"uci-wandsbek","film":"iplayrocky","date":"2026-12-08","time":"19:45"},
     {"cinema":"uci-wandsbek","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-08","time":"19:45"},
     {"cinema":"cineplex-elmshorn","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-08","time":"19:45","url":"https://tickets.cineplex.de/checkout/396/C48B1C00023FWBXJYB"},
@@ -1143,7 +1143,7 @@
     {"cinema":"abaton","film":"wildhorsenine","date":"2026-12-09","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595647"},
     {"cinema":"blankenese","film":"lieblingsmenschen","date":"2026-12-09","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/blankeneser-kino-hamburg/vorstellung/400338"},
     {"cinema":"cinemaxx-dammtor","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-09","time":"19:45","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001593/43237"},
-    {"cinema":"passage","film":"youcanseeeverything","date":"2026-12-09","time":"19:45","url":"https://www.kinoheld.de/kino/hamburg/passage-kino-hamburg/vorstellung/7342930"},
+    {"cinema":"passage","film":"youcanseeeverything","date":"2026-12-09","time":"19:45","version":"OmU","url":"https://www.kinoheld.de/kino/hamburg/passage-kino-hamburg/vorstellung/7342930"},
     {"cinema":"uci-wandsbek","film":"iplayrocky","date":"2026-12-09","time":"19:45"},
     {"cinema":"uci-wandsbek","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-09","time":"19:45"},
     {"cinema":"cineplex-elmshorn","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-09","time":"19:45","url":"https://tickets.cineplex.de/checkout/396/318B1C00023FWBXJYB"},
