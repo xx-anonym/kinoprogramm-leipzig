@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-08T03:00:58.727Z",
+ "ratingsUpdated": "2026-12-08T07:00:55.987Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -410,7 +410,7 @@
     "Augsburger Puppenkiste: Als der Weihnachtsmann vom Himmel fiel"
    ],
    "released": 2017,
-   "seen": "2026-12-06",
+   "seen": "2026-12-08",
    "rating": 6.9,
    "votes": 16
   },
@@ -552,6 +552,18 @@
    "seen": "2026-12-07",
    "rating": 5.9,
    "votes": 370
+  },
+  "amrum": {
+   "id": "tt22507216",
+   "title": "Amrum",
+   "year": 2025,
+   "names": [
+    "Amrum"
+   ],
+   "released": 2025,
+   "seen": "2026-12-08",
+   "rating": 7.2,
+   "votes": 5444
   },
   "andereseite": {
    "id": "tt42373658",
@@ -1504,7 +1516,7 @@
   "blutgrafin": {
    "id": "tt28151657",
    "title": "Die Blutgräfin",
-   "seen": "2026-12-07",
+   "seen": "2026-12-08",
    "rating": 5.4,
    "votes": 376,
    "names": [
@@ -3556,6 +3568,18 @@
    ],
    "released": 2026
   },
+  "extrawurst": {
+   "id": "tt36586751",
+   "title": "Extrawurst",
+   "year": 2026,
+   "names": [
+    "Extrawurst"
+   ],
+   "released": 2026,
+   "seen": "2026-12-08",
+   "rating": 6.2,
+   "votes": 2462
+  },
   "eyesofghana": {
    "id": "tt37815334",
    "title": "The Eyes of Ghana",
@@ -4061,6 +4085,13 @@
    "checked": "2026-10-11",
    "attempts": 1,
    "seen": "2026-10-12"
+  },
+  "gamesaufderleinwand4stunden": {
+   "id": null,
+   "title": "Games auf der Leinwand: 4 Stunden",
+   "checked": "2026-12-08",
+   "attempts": 1,
+   "seen": "2026-12-08"
   },
   "gamesaufderleinwand4stundenbigscreen": {
    "id": null,
@@ -7746,7 +7777,7 @@
    "title": "Mayan",
    "checked": "2026-12-02",
    "attempts": 1,
-   "seen": "2026-12-05"
+   "seen": "2026-12-08"
   },
   "mayerling": {
    "id": "tt0064645",
@@ -9221,6 +9252,18 @@
    ],
    "released": 2026
   },
+  "pawpatrolrubblesweihnachtswunsch": {
+   "id": "tt37671699",
+   "title": "Paw Patrol: Rubbles Weihnachtswunsch",
+   "year": 2025,
+   "names": [
+    "A PAW Patrol Christmas"
+   ],
+   "released": 2025,
+   "seen": "2026-12-08",
+   "rating": 5.2,
+   "votes": 337
+  },
   "peanutbutterfalcon": {
    "id": "tt4364194",
    "title": "The Peanut Butter Falcon",
@@ -9583,7 +9626,7 @@
   "przepisnaswieta": {
    "id": "tt35840784",
    "title": "Przepis na Święta",
-   "seen": "2026-12-06",
+   "seen": "2026-12-08",
    "rating": 5.3,
    "votes": 111,
    "names": [
@@ -10337,6 +10380,18 @@
    "attempts": 2,
    "seen": "2026-11-05"
   },
+  "salzundwasser": {
+   "id": "tt44428638",
+   "title": "Salz und Wasser",
+   "year": 2025,
+   "names": [
+    "Salz und Wasser"
+   ],
+   "released": 2026,
+   "seen": "2026-12-08",
+   "rating": 7.5,
+   "votes": 9
+  },
   "salzundwassermitderlegendarenpolarsternindieantarktis": {
    "id": null,
    "title": "Salz und Wasser - Mit der legendären Polarstern in die Antarktis",
@@ -10956,7 +11011,7 @@
     "Cheech & Chong's The Corsican Brothers"
    ],
    "released": 1984,
-   "seen": "2026-12-06",
+   "seen": "2026-12-08",
    "rating": 4.6,
    "votes": 4827
   },
@@ -10975,7 +11030,7 @@
    "id": null,
    "skip": true,
    "title": "Sneak",
-   "seen": "2026-12-07"
+   "seen": "2026-12-08"
   },
   "sneakextreme": {
    "id": null,
@@ -11017,7 +11072,7 @@
    "id": null,
    "skip": true,
    "title": "Sneak Preview FSK 18",
-   "seen": "2026-12-06"
+   "seen": "2026-12-08"
   },
   "snegir": {
    "id": "tt22900230",
@@ -12199,6 +12254,18 @@
     "Und es war Sommer - Dieter Thomas Kuhn & Band"
    ],
    "released": 2026
+  },
+  "undmorgendieganzewelt": {
+   "id": "tt7716120",
+   "title": "Und morgen die ganze Welt",
+   "names": [
+    "And Tomorrow the Entire World",
+    "Und morgen die ganze Welt"
+   ],
+   "released": 2020,
+   "seen": "2026-12-08",
+   "rating": 6,
+   "votes": 3932
   },
   "ungesagte": {
    "id": "tt37814717",
