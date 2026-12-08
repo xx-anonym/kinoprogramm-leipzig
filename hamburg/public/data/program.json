@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:01:09.431Z",
+  "generatedAt": "2026-12-08T11:02:24.167Z",
   "days": ["2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":37},
@@ -27,7 +27,7 @@
     {"id":"studio","name":"Studio-Kino","address":"Bernstorffstraße 93-95, 22767 Hamburg","location":[53.5574,9.9584],"website":"https://www.studio-kino.de/","source":"kinoheld.de","status":"ok","shows":53},
     {"id":"uci-mundsburg","name":"UCI Mundsburg","address":"Hamburger Straße 1-15, 22083 Hamburg-Barmbek","location":[53.5705,10.0272],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":333},
     {"id":"uci-wandsbek","name":"UCI Smart City Wandsbek","address":"Friedrich-Ebert-Damm 134, 22047 Hamburg-Wandsbek","location":[53.5883,10.0967],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":373},
-    {"id":"zeise","name":"Zeise Kinos","address":"Friedensallee 7-9, 22765 Hamburg-Ottensen","location":[53.5543,9.9278],"website":"https://www.zeise.de/","source":"kinoheld.de","status":"ok","shows":14},
+    {"id":"zeise","name":"Zeise Kinos","address":"Friedensallee 7-9, 22765 Hamburg-Ottensen","location":[53.5543,9.9278],"website":"https://www.zeise.de/","source":"kinoheld.de","status":"ok","shows":13},
     {"id":"cinema-paradiso","name":"Cinema Paradiso Bargteheide","address":"Hamburger Straße 3, 22941 Bargteheide","location":[53.7277,10.2587],"website":"https://www.kino-bargteheide.de/","source":"kinoheld.de","status":"ok","shows":40},
     {"id":"movieplexx","name":"Movieplexx Buchholz","address":"Bremer Straße 5, 21244 Buchholz in der Nordheide","location":[53.3273,9.8741],"website":"https://www.movieplexx.de/","source":"kinoheld.de","status":"ok","shows":11},
     {"id":"city-buxtehude","name":"City Kino Buxtehude","address":"Bahnhofstraße 11, 21614 Buxtehude","location":[53.4736,9.6953],"website":"https://www.citykino-buxtehude.de/","source":"citykino-buxtehude.de","status":"ok","shows":103},
@@ -270,7 +270,6 @@
     "minionsundmonster": {"title":"Minions & Monster","duration":90,"original":"Minions & Monsters","year":2026,"imdb":{"id":"tt32890033","rating":6.3,"votes":39598},"aka":["Minions & Monsters"],"released":2026},
     "minotaurus": {"title":"Minotaurus","duration":142,"original":"Minotaure","year":2026,"imdb":{"id":"tt37118301","rating":7.6,"votes":4025},"aka":["Minotaur"],"released":2026},
     "missionmausejagdchaosuntermweihnachtsbaum": {"title":"Mission: Mäusejagd - Chaos unterm Weihnachtsbaum","duration":80,"original":"Hvis Ingen Går I Fella","year":2025,"imdb":{"id":"tt35727399","rating":6,"votes":818},"aka":["A Mouse Hunt for Christmas","Hvis ingen går i fella"],"released":2025},
-    "mittagsstunde": {"title":"Mittagsstunde","duration":97,"imdb":{"id":"tt21148858","rating":6.9,"votes":531},"released":2022},
     "momo": {"title":"Momo","duration":92,"year":2024,"imdb":{"id":"tt26325131","rating":5.8,"votes":1405},"released":2025},
     "morgenfinduswirdswasgeben": {"title":"Morgen, Findus, wird's was geben","duration":74,"original":"Pettson och Findus 3 - Tomtemaskinen","year":2005,"imdb":{"id":"tt0493440","rating":6.4,"votes":480},"aka":["Pettson & Findus: The Santa Machine"],"released":2005},
     "nandauri": {"title":"Nandauri","duration":93,"imdb":{"id":"tt37497112","rating":7.2,"votes":91},"aka":["As If You Were Never Here"],"released":2025},
@@ -399,7 +398,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"zeise","film":"mittagsstunde","date":"2026-12-08","time":"12:00","url":"https://www.zeise.de/show/461924/booking"},
     {"cinema":"cinemaxx-dammtor","film":"tributevonpanemsunriseonthereaping","date":"2026-12-08","time":"13:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001675/43206"},
     {"cinema":"abaton","film":"eintalentfursmorden","date":"2026-12-08","time":"13:15","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595660"},
     {"cinema":"abaton","film":"holywooddust","date":"2026-12-08","time":"13:15","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595554"},
