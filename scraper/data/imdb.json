@@ -2107,7 +2107,7 @@
    "id": null,
    "skip": true,
    "title": "CineSneak - Die Überraschungspreview",
-   "seen": "2026-12-07"
+   "seen": "2026-12-08"
   },
   "cinesneakovtheoriginalsurprisepreview": {
    "id": null,
@@ -6460,6 +6460,13 @@
     "Komplizinnen"
    ],
    "released": 1987
+  },
+  "komplizinnenvernunftistkeinelosung": {
+   "id": null,
+   "title": "Komplizinnen - Vernunft ist keine Lösung",
+   "checked": "2026-12-08",
+   "attempts": 1,
+   "seen": "2026-12-08"
   },
   "koniginundderleibarzt": {
    "id": "tt1276419",

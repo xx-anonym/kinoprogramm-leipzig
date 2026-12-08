@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T12:00:53.603Z",
+  "generatedAt": "2026-12-08T13:02:11.195Z",
   "days": ["2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":288},
-    {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":299},
-    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":446},
+    {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":296},
+    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":442},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":195},
-    {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":191},
+    {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":188},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":52},
     {"id":"kinobar","name":"Kinobar Prager Frühling","address":"Bernhard-Göring-Str. 152, 04277 Leipzig","location":[51.311,12.3763],"website":"https://www.kinobar-leipzig.de/","source":"cinetixx.de","status":"ok","shows":51},
     {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":17},
@@ -181,16 +181,6 @@
     "zombie2dayofthedead": {"title":"Zombie 2 – Day of the Dead","imdb":{"id":"tt0088993","rating":7.1,"votes":81350},"aka":["Day of the Dead"],"released":1985}
   },
   "shows": [
-    {"cinema":"passage","film":"asterixunddaskonigreichnubien","date":"2026-12-08","time":"13:30","screen":"Astoria","url":"https://www.passage-kinos.de/asterix-und-das-koenigreich-nubien"},
-    {"cinema":"passage","film":"heleneweigelrevolutionarinimrampenlicht","date":"2026-12-08","time":"13:30","screen":"Wintergarten","url":"https://www.passage-kinos.de/helene-weigel-revolutionaerin-im-rampenlicht"},
-    {"cinema":"cinestar","film":"tributevonpanemsunriseonthereaping","date":"2026-12-08","time":"13:45","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186146"},
-    {"cinema":"cinestar","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-08","time":"13:45","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186077"},
-    {"cinema":"cinestar","film":"wildwood","date":"2026-12-08","time":"13:50","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186078"},
-    {"cinema":"uci","film":"asterixunddaskonigreichnubien","date":"2026-12-08","time":"14:00"},
-    {"cinema":"uci","film":"bibiblocksbergdietotalverhextezeitreise","date":"2026-12-08","time":"14:00"},
-    {"cinema":"uci","film":"tributevonpanemsunriseonthereaping","date":"2026-12-08","time":"14:00"},
-    {"cinema":"cinestar","film":"wieverhext","date":"2026-12-08","time":"14:00","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186079"},
-    {"cinema":"passage","film":"papayasgrossereise","date":"2026-12-08","time":"14:00","screen":"Filmeck","url":"https://www.passage-kinos.de/papayas-grosse-reise"},
     {"cinema":"uci","film":"wieverhext","date":"2026-12-08","time":"14:10"},
     {"cinema":"uci","film":"lieblingsmenschen","date":"2026-12-08","time":"14:20"},
     {"cinema":"cinestar","film":"perfekteurlaub","date":"2026-12-08","time":"14:20","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186093"},
