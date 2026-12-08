@@ -6262,6 +6262,13 @@
    "attempts": 2,
    "seen": "2026-12-08"
   },
+  "kinofurfrauenglennkilleinschafskrimi": {
+   "id": null,
+   "title": "Kino für Frauen: GLENNKILL: EIN SCHAFSKRIMI",
+   "checked": "2026-12-08",
+   "attempts": 1,
+   "seen": "2026-12-08"
+  },
   "kinofurfrauennohitwonder": {
    "id": null,
    "title": "Kino für Frauen: NO HIT WONDER",
@@ -6345,6 +6352,12 @@
     "Klara and the Sun"
    ],
    "released": 2026
+  },
+  "klassikersneakreview": {
+   "id": null,
+   "skip": true,
+   "title": "Klassiker Sneak Review",
+   "seen": "2026-12-08"
   },
   "klassikersneakreviewmiteinfuhrungundtrailervorprogramm": {
    "id": null,
