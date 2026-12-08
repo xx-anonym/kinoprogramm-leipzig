@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T11:02:10.107Z",
+  "generatedAt": "2026-12-08T12:00:53.603Z",
   "days": ["2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":288},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":299},
-    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":445},
+    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":446},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":195},
-    {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":192},
+    {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":191},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":52},
     {"id":"kinobar","name":"Kinobar Prager Frühling","address":"Bernhard-Göring-Str. 152, 04277 Leipzig","location":[51.311,12.3763],"website":"https://www.kinobar-leipzig.de/","source":"cinetixx.de","status":"ok","shows":51},
     {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":17},
@@ -36,6 +36,7 @@
     "butterflyruckkehrnachgrancanaria": {"title":"Butterfly – Rückkehr nach Gran Canaria","duration":121,"imdb":{"id":"tt37496603","rating":5.9,"votes":181},"aka":["Butterfly"],"released":2026},
     "carriedessatansjungstetochter": {"title":"Carrie - Des Satans jüngste Tochter","duration":94,"original":"Carrie","year":1976,"imdb":{"id":"tt0074285","rating":7.4,"votes":239612},"aka":["Carrie"],"released":1976},
     "chopineinesonateinparis": {"title":"Chopin - Eine Sonate in Paris","duration":114,"imdb":{"id":"tt33305572","rating":6.4,"votes":1122},"aka":["Chopin, Chopin!"],"released":2025},
+    "cinesneakdieuberraschungspreview": {"title":"CineSneak - Die Überraschungspreview"},
     "clayface": {"title":"Clayface","duration":108,"year":2026,"imdb":{"id":"tt34890576","rating":7.4,"votes":67717},"released":2026},
     "comediefrancaise": {"title":"Comédie Francaise","duration":75,"imdb":{"id":"tt37846373","rating":6.8,"votes":1221},"aka":["De la Comédie-Française"],"released":2026},
     "corpusdelicti": {"title":"Corpus Delicti","duration":108,"imdb":{"id":"tt37804242","rating":5.8,"votes":286},"aka":["The Method"],"released":2026},
@@ -180,7 +181,6 @@
     "zombie2dayofthedead": {"title":"Zombie 2 – Day of the Dead","imdb":{"id":"tt0088993","rating":7.1,"votes":81350},"aka":["Day of the Dead"],"released":1985}
   },
   "shows": [
-    {"cinema":"passage","film":"wieverhext","date":"2026-12-08","time":"13:00","screen":"Casino","url":"https://www.passage-kinos.de/wie-verhext"},
     {"cinema":"passage","film":"asterixunddaskonigreichnubien","date":"2026-12-08","time":"13:30","screen":"Astoria","url":"https://www.passage-kinos.de/asterix-und-das-koenigreich-nubien"},
     {"cinema":"passage","film":"heleneweigelrevolutionarinimrampenlicht","date":"2026-12-08","time":"13:30","screen":"Wintergarten","url":"https://www.passage-kinos.de/helene-weigel-revolutionaerin-im-rampenlicht"},
     {"cinema":"cinestar","film":"tributevonpanemsunriseonthereaping","date":"2026-12-08","time":"13:45","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186146"},
@@ -1124,6 +1124,7 @@
     {"cinema":"cineding","film":"klubkinoklub","date":"2026-12-14","time":"20:00","url":"https://www.cineding-leipzig.de/veranstaltungen/klubkinoklub-20/"},
     {"cinema":"uci","film":"perfekteurlaub","date":"2026-12-14","time":"20:10"},
     {"cinema":"uci","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-14","time":"20:10"},
+    {"cinema":"cinestar","film":"cinesneakdieuberraschungspreview","date":"2026-12-14","time":"20:10","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186327"},
     {"cinema":"cineplex","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-14","time":"20:15","url":"https://tickets.cineplex.de/checkout/356/36FD1C00023FWBXJYB"},
     {"cinema":"uci","film":"gewisseetwas","date":"2026-12-14","time":"20:15"},
     {"cinema":"cinestar","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-14","time":"20:15","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186305"},
