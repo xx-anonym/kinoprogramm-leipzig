@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-08T00:00:55.211Z",
+ "ratingsUpdated": "2026-12-08T03:00:58.727Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -634,7 +634,7 @@
    "id": "tt14883538",
    "title": "Arco - Eine fantastische Reise ...",
    "year": 2025,
-   "seen": "2026-11-17",
+   "seen": "2026-12-08",
    "rating": 7.2,
    "votes": 9972,
    "names": [
@@ -832,7 +832,7 @@
   "aufdemwegzurschule": {
    "id": "tt3013258",
    "title": "Auf dem Weg zur Schule",
-   "seen": "2026-10-23",
+   "seen": "2026-12-08",
    "rating": 7.3,
    "votes": 1398,
    "names": [
@@ -1797,7 +1797,7 @@
   "callmequeen": {
    "id": "tt10499972",
    "title": "Call Me Queen",
-   "seen": "2026-10-27",
+   "seen": "2026-12-08",
    "rating": 7.7,
    "votes": 36,
    "names": [
@@ -2574,7 +2574,7 @@
   "diesesbescheuerteherz": {
    "id": "tt6175820",
    "title": "Dieses bescheuerte Herz",
-   "seen": "2026-10-13",
+   "seen": "2026-12-08",
    "rating": 6.9,
    "votes": 4336,
    "names": [
@@ -4706,6 +4706,18 @@
    ],
    "released": 2026
   },
+  "hateugive": {
+   "id": "tt5580266",
+   "title": "The Hate U Give",
+   "year": 2019,
+   "names": [
+    "The Hate U Give"
+   ],
+   "released": 2018,
+   "seen": "2026-12-08",
+   "rating": 7.5,
+   "votes": 44508
+  },
   "haubi": {
    "id": null,
    "title": "Haubi",
@@ -5533,7 +5545,7 @@
    "id": "tt39368109",
    "title": "Im Umkreis des Paradieses",
    "year": 2026,
-   "seen": "2026-12-07",
+   "seen": "2026-12-08",
    "rating": 6.9,
    "votes": 29,
    "names": [
@@ -6637,7 +6649,7 @@
   "ladybird": {
    "id": "tt4925292",
    "title": "Lady Bird",
-   "seen": "2026-10-12",
+   "seen": "2026-12-08",
    "rating": 7.4,
    "votes": 371840,
    "names": [
@@ -8891,7 +8903,7 @@
   "olchiswillkommeninschmuddelfing": {
    "id": "tt11992904",
    "title": "Die Olchis - Willkommen in Schmuddelfing!",
-   "seen": "2026-11-10",
+   "seen": "2026-12-08",
    "rating": 5.1,
    "votes": 548,
    "names": [
@@ -9041,6 +9053,18 @@
     "Voor de meisjes"
    ],
    "released": 2025
+  },
+  "outrun": {
+   "id": "tt11687002",
+   "title": "The Outrun",
+   "year": 2024,
+   "names": [
+    "The Outrun"
+   ],
+   "released": 2024,
+   "seen": "2026-12-08",
+   "rating": 6.9,
+   "votes": 23987
   },
   "oxygen": {
    "id": "tt37496619",
@@ -11636,7 +11660,7 @@
   "teufel": {
    "id": "tt0066993",
    "title": "Die Teufel",
-   "seen": "2026-12-02",
+   "seen": "2026-12-08",
    "rating": 7.8,
    "votes": 27779,
    "names": [
@@ -12006,7 +12030,7 @@
   "tschick": {
    "id": "tt4911940",
    "title": "Tschick",
-   "seen": "2026-11-20",
+   "seen": "2026-12-08",
    "rating": 6.9,
    "votes": 12316,
    "names": [
@@ -12633,6 +12657,19 @@
    ],
    "released": 2026
   },
+  "wasistschonnormal": {
+   "id": "tt30795948",
+   "title": "Was ist schon normal?",
+   "year": 2024,
+   "names": [
+    "A Little Something Extra",
+    "Un p'tit truc en plus"
+   ],
+   "released": 2024,
+   "seen": "2026-12-08",
+   "rating": 6.9,
+   "votes": 7234
+  },
   "wassehenwirwennwirzumhimmelschauen": {
    "id": "tt14035154",
    "title": "Was sehen wir, wenn wir zum Himmel schauen?",
@@ -13152,6 +13189,30 @@
    ],
    "released": 1974
   },
+  "wonka": {
+   "id": "tt6166392",
+   "title": "Wonka",
+   "year": 2023,
+   "names": [
+    "Wonka"
+   ],
+   "released": 2023,
+   "seen": "2026-12-08",
+   "rating": 6.9,
+   "votes": 199728
+  },
+  "woodwalkers2": {
+   "id": "tt35708159",
+   "title": "Woodwalkers 2",
+   "year": 2026,
+   "names": [
+    "Woodwalkers 2"
+   ],
+   "released": 2026,
+   "seen": "2026-12-08",
+   "rating": 5.2,
+   "votes": 373
+  },
   "worstones": {
    "id": "tt19719862",
    "title": "The Worst Ones",
@@ -13405,6 +13466,19 @@
     "Zustand und Gelände"
    ],
    "released": 2019
+  },
+  "zuweitwegaberfreundefurimmer": {
+   "id": "tt9382140",
+   "title": "Zu weit weg - aber Freunde für immer!",
+   "year": 2019,
+   "names": [
+    "Too Far Away",
+    "Zu weit weg"
+   ],
+   "released": 2019,
+   "seen": "2026-12-08",
+   "rating": 6.4,
+   "votes": 249
   },
   "zweitland": {
    "id": "tt35668693",
