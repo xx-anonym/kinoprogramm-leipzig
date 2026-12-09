@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:01:08.580Z",
+  "generatedAt": "2026-12-09T08:01:08.168Z",
   "days": ["2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":34},
@@ -27,7 +27,7 @@
     {"id":"studio","name":"Studio-Kino","address":"Bernstorffstraße 93-95, 22767 Hamburg","location":[53.5574,9.9584],"website":"https://www.studio-kino.de/","source":"kinoheld.de","status":"ok","shows":49},
     {"id":"uci-mundsburg","name":"UCI Mundsburg","address":"Hamburger Straße 1-15, 22083 Hamburg-Barmbek","location":[53.5705,10.0272],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":331},
     {"id":"uci-wandsbek","name":"UCI Smart City Wandsbek","address":"Friedrich-Ebert-Damm 134, 22047 Hamburg-Wandsbek","location":[53.5883,10.0967],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":364},
-    {"id":"zeise","name":"Zeise Kinos","address":"Friedensallee 7-9, 22765 Hamburg-Ottensen","location":[53.5543,9.9278],"website":"https://www.zeise.de/","source":"kinoheld.de","status":"ok","shows":12},
+    {"id":"zeise","name":"Zeise Kinos","address":"Friedensallee 7-9, 22765 Hamburg-Ottensen","location":[53.5543,9.9278],"website":"https://www.zeise.de/","source":"kinoheld.de","status":"ok","shows":11},
     {"id":"cinema-paradiso","name":"Cinema Paradiso Bargteheide","address":"Hamburger Straße 3, 22941 Bargteheide","location":[53.7277,10.2587],"website":"https://www.kino-bargteheide.de/","source":"kinoheld.de","status":"ok","shows":39},
     {"id":"movieplexx","name":"Movieplexx Buchholz","address":"Bremer Straße 5, 21244 Buchholz in der Nordheide","location":[53.3273,9.8741],"website":"https://www.movieplexx.de/","source":"kinoheld.de","status":"ok","shows":8},
     {"id":"city-buxtehude","name":"City Kino Buxtehude","address":"Bahnhofstraße 11, 21614 Buxtehude","location":[53.4736,9.6953],"website":"https://www.citykino-buxtehude.de/","source":"citykino-buxtehude.de","status":"ok","shows":95},
@@ -68,7 +68,7 @@
     "aufdersuchenachderweihnachtswerkstatt": {"title":"Auf der Suche nach der Weihnachtswerkstatt","duration":72,"original":"Julenissens verksted","year":2026,"imdb":{"id":"tt41475646","rating":6.7,"votes":65},"aka":["Santa's Workshop","Julenissens verksted"],"released":2026},
     "ausgerechnetwolkenkratzer": {"title":"Ausgerechnet Wolkenkratzer!","duration":70,"original":"SAFETY LAST","imdb":{"id":"tt0014429","rating":8.1,"votes":25342},"aka":["Safety Last!"],"released":1923},
     "ausseratem": {"title":"Außer Atem","duration":90,"original":"À bout de souffle","imdb":{"id":"tt0053472","rating":7.6,"votes":97118},"aka":["Breathless","À bout de souffle"],"released":1960},
-    "avengersdoomsday": {"title":"Avengers: Doomsday","duration":165,"year":2026},
+    "avengersdoomsday": {"title":"Avengers: Doomsday","duration":150,"year":2026},
     "avengersdoomsdayenglisch": {"title":"AVENGERS: DOOMSDAY - englisch","duration":150},
     "avengersdoomsdaymegasound": {"title":"Avengers: Doomsday - Mega Sound","duration":150},
     "barriotriste": {"title":"Barrio Triste","duration":89,"year":2025,"imdb":{"id":"tt37660515","rating":6,"votes":377},"released":2025},
@@ -403,7 +403,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"zeise","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-09","time":"09:00","url":"https://www.zeise.de/show/465079/booking"},
     {"cinema":"abaton","film":"kevinalleininnewyork","date":"2026-12-09","time":"10:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595629"},
     {"cinema":"abaton","film":"chihirosreiseinszauberland","date":"2026-12-09","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595628"},
     {"cinema":"abaton","film":"watchingpeoplewatchingbirds","date":"2026-12-09","time":"12:50","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595644"},

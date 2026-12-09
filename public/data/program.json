@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:00:55.791Z",
+  "generatedAt": "2026-12-09T08:00:57.979Z",
   "days": ["2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":266},
@@ -22,7 +22,7 @@
     "asterixunddaskonigreichnubien": {"title":"Asterix und das Königreich Nubien","duration":88,"original":"Astérix - Le Royaume de Nubie","year":2026,"imdb":{"id":"tt32243339","rating":6.5,"votes":197},"aka":["Asterix: The Kingdom of Nubia","Astérix: Le Royaume de Nubie"],"released":2026},
     "aufdersuchenachderweihnachtswerkstatt": {"title":"Auf der Suche nach der Weihnachtswerkstatt","duration":72,"original":"Julenissens verksted","year":2026,"imdb":{"id":"tt41475646","rating":6.7,"votes":65},"aka":["Santa's Workshop","Julenissens verksted"],"released":2026},
     "aufbruchprostitutionuberwinden": {"title":"Aufbruch: Prostitution Überwinden","duration":140},
-    "avengersdoomsday": {"title":"Avengers: Doomsday","duration":165,"year":2026},
+    "avengersdoomsday": {"title":"Avengers: Doomsday","duration":150,"year":2026},
     "barriotriste": {"title":"Barrio Triste","duration":89,"imdb":{"id":"tt37660515","rating":6,"votes":377},"released":2025},
     "behemothstuckeeineslebens": {"title":"Behemoth! Stücke eines Lebens","duration":127,"imdb":{"id":"tt36415529","rating":7.2,"votes":2869},"aka":["Behemoth!"],"released":2026},
     "berlinerphilharmonikersilvesterkonzert2026": {"title":"Berliner Philharmoniker: Silvesterkonzert 2026"},
