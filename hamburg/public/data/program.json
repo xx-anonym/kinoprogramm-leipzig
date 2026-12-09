@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T11:01:08.878Z",
+  "generatedAt": "2026-12-09T12:01:01.979Z",
   "days": ["2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16"],
   "cinemas": [
-    {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":34},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":132},
+    {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":35},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":131},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":14},
@@ -376,7 +376,6 @@
     "violentnight2einetodlichebescherung": {"title":"Violent Night 2 - Eine tödliche Bescherung","duration":111,"imdb":{"id":"tt32432428","rating":6.4,"votes":2342},"aka":["Violent Night 2"],"released":2026},
     "violentnight2englischefassung": {"title":"VIOLENT NIGHT 2 - englische Fassung","duration":111,"imdb":{"id":"tt32432428","rating":6.4,"votes":2342},"aka":["Violent Night 2"],"released":2026},
     "wasistschonnormal": {"title":"Was ist schon normal?","duration":98,"original":"Un p'tit truc en plus","year":2024,"imdb":{"id":"tt30795948","rating":6.9,"votes":7235},"aka":["A Little Something Extra","Un p'tit truc en plus"],"released":2024},
-    "watchingpeoplewatchingbirds": {"title":"Watching People Watching Birds","duration":92,"year":2026,"imdb":{"id":"tt14031106","rating":8.3,"votes":25},"released":2026},
     "weihnachtendertiere": {"title":"Weihnachten der Tiere","duration":68,"original":"Le Grand Noël des animaux","year":2024,"imdb":{"id":"tt33077003","rating":6.7,"votes":133},"aka":["Animal Tales of Christmas Magic","Le grand Noël des animaux"],"released":2024},
     "weihnachtsspezial14magazinkultfilmnachtdergrinch": {"title":"Weihnachtsspezial – 14. MAGAZIN Kultfilmnacht: Der Grinch","year":2000},
     "weilesdichgibt": {"title":"Weil es dich gibt","duration":91,"original":"Serendipity","imdb":{"id":"tt0240890","rating":6.9,"votes":134146},"aka":["Serendipity"],"released":2001},
@@ -402,7 +401,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"watchingpeoplewatchingbirds","date":"2026-12-09","time":"12:50","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595644"},
     {"cinema":"abaton","film":"vaterland","date":"2026-12-09","time":"13:15","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595636"},
     {"cinema":"uci-mundsburg","film":"tributevonpanemsunriseonthereaping","date":"2026-12-09","time":"13:30"},
     {"cinema":"cinemaxx-wandsbek","film":"asterixunddaskonigreichnubien","date":"2026-12-09","time":"13:45","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1208/HO00001676/20868"},
@@ -3717,6 +3715,7 @@
     {"cinema":"uci-mundsburg","film":"avengersdoomsday","date":"2026-12-30","time":"20:00","extras":["3D"],"url":"https://buchung.uci-kinowelt.de/?perf_id=DDE53000023NYFRLEA&site_id=52"},
     {"cinema":"uci-wandsbek","film":"avengersdoomsday","date":"2026-12-30","time":"20:00","extras":["3D"],"url":"https://buchung.uci-kinowelt.de/?perf_id=162E3000023CYUQWGE&site_id=54"},
     {"cinema":"city-buxtehude","film":"avengersdoomsday","date":"2026-12-30","time":"20:00","extras":["3D"],"screen":"City 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=478350805&showId=3724798193&bgswitch=false&resize=false"},
+    {"cinema":"3001","film":"coward","date":"2026-12-30","time":"20:15","url":"https://www.kinoheld.de/kino/hamburg/3001-kino-hamburg/vorstellung/13262"},
     {"cinema":"cinemaxx-harburg","film":"avengersdoomsday","date":"2026-12-30","time":"20:30","extras":["3D"],"url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1207/HO00001610/29772"},
     {"cinema":"cinemaxx-wandsbek","film":"dunepartthree","date":"2026-12-30","time":"20:30","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1208/HO00001608/18890"},
     {"cinema":"uci-wandsbek","film":"avengersdoomsday","date":"2026-12-30","time":"21:00","url":"https://buchung.uci-kinowelt.de/?perf_id=352E3000023CYUQWGE&site_id=54"},
