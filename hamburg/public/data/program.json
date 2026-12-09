@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:02:46.762Z",
+  "generatedAt": "2026-12-09T11:01:08.878Z",
   "days": ["2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":34},
@@ -230,7 +230,7 @@
     "ink": {"title":"Ink","duration":106,"year":2009,"imdb":{"id":"tt1071804","rating":6.8,"votes":23028},"released":2009},
     "istdaslebennichtschon": {"title":"Ist das Leben nicht schön?","duration":130,"original":"It's a Wonderful Life","year":1947,"imdb":{"id":"tt0038650","rating":8.6,"votes":565044},"aka":["It's a Wonderful Life"],"released":1946},
     "jedefraubrauchteinenengel": {"title":"Jede Frau braucht einen Engel","duration":109,"original":"The Bishop's Wife","imdb":{"id":"tt0039190","rating":7.6,"votes":24339},"aka":["The Bishop's Wife"],"released":1947},
-    "jumanjiopenworld": {"title":"Jumanji: Open World","duration":126,"year":2026},
+    "jumanjiopenworld": {"title":"Jumanji: Open World","duration":122,"year":2026},
     "justeuneillusion": {"title":"Juste Une Illusion","duration":119,"imdb":{"id":"tt36842933","rating":7.3,"votes":2727},"aka":["Just an Illusion"],"released":2026},
     "kalendergirls": {"title":"Kalender Girls","duration":108,"original":"Calendar Girls","imdb":{"id":"tt0337909","rating":6.9,"votes":28632},"aka":["Calendar Girls"],"released":2003},
     "keinlandfurniemandabschottungeineseinwanderungslandes": {"title":"Kein Land für Niemand - Abschottung eines Einwanderungslandes","duration":105,"year":2025,"imdb":{"id":"tt36987365","rating":6.6,"votes":229},"released":2025},
@@ -398,7 +398,7 @@
     "zuweitwegaberfreundefurimmer": {"title":"Zu weit weg - aber Freunde für immer!","duration":88,"original":"Zu weit weg","year":2019,"imdb":{"id":"tt9382140","rating":6.4,"votes":249},"aka":["Too Far Away","Zu weit weg"],"released":2019},
     "zumknallerpreisderperfekteurlaub": {"title":"Zum Knallerpreis: Der perfekte Urlaub","duration":125,"original":"Der perfekte Urlaub","year":2026,"imdb":{"id":"tt37801321","rating":5.7,"votes":671},"aka":["The Perfect Holiday","Der perfekte Urlaub"],"released":2026},
     "zusammenistmanwenigergetrennt": {"title":"zusammen ist man weniger getrennt.","duration":95,"year":2026,"released":2025},
-    "zwischendenwelten": {"title":"Zwischen den Welten","duration":54,"year":2006},
+    "zwischendenwelten": {"title":"Zwischen den Welten","duration":103,"original":"Hijamat","year":2026},
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
