@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-09T00:00:55.190Z",
+ "ratingsUpdated": "2026-12-09T06:00:53.308Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -1587,6 +1587,18 @@
     "The Star"
    ],
    "released": 2017
+  },
+  "brazil": {
+   "id": "tt0088846",
+   "title": "Brazil",
+   "year": 1985,
+   "names": [
+    "Brazil"
+   ],
+   "released": 1985,
+   "seen": "2026-12-09",
+   "rating": 7.8,
+   "votes": 224483
   },
   "breakingaway": {
    "id": "tt0078902",
@@ -3619,7 +3631,7 @@
   "eyeswideshut": {
    "id": "tt0120663",
    "title": "Eyes Wide Shut",
-   "seen": "2026-12-08",
+   "seen": "2026-12-09",
    "rating": 7.5,
    "votes": 447308,
    "names": [
@@ -3702,6 +3714,18 @@
     "Fantasy"
    ],
    "released": 2025
+  },
+  "fargo": {
+   "id": "tt0382026",
+   "title": "Fargo",
+   "year": 2003,
+   "names": [
+    "Fargo"
+   ],
+   "released": 2003,
+   "seen": "2026-12-09",
+   "rating": 7.2,
+   "votes": 950
   },
   "fassaden": {
    "id": "tt32594469",
@@ -4739,6 +4763,18 @@
    ],
    "released": 1992
   },
+  "hardstirblangsam": {
+   "id": "tt0112864",
+   "title": "Die Hard - Stirb langsam",
+   "year": 1995,
+   "names": [
+    "Die Hard with a Vengeance"
+   ],
+   "released": 1995,
+   "seen": "2026-12-09",
+   "rating": 7.6,
+   "votes": 435559
+  },
   "harryundsally": {
    "id": "tt0098635",
    "title": "Harry und Sally",
@@ -4825,6 +4861,13 @@
     "Heavies tendres"
    ],
    "released": 2023
+  },
+  "heiligabendzusammeneinoffenerkinoabendaufstpauli": {
+   "id": null,
+   "title": "Heiligabend zusammen - Ein offener Kinoabend auf St. Pauli",
+   "checked": "2026-12-09",
+   "attempts": 1,
+   "seen": "2026-12-09"
   },
   "heilungeinegeschichtevomweitermachen": {
    "id": null,
@@ -5317,6 +5360,20 @@
     "Hoppers"
    ],
    "released": 2026
+  },
+  "horbarausklangfestival": {
+   "id": null,
+   "title": "HÖRBAR: Ausklangfestival",
+   "checked": "2026-12-09",
+   "attempts": 1,
+   "seen": "2026-12-09"
+  },
+  "horbarhorbarexchanges6": {
+   "id": null,
+   "title": "HÖRBAR: Hörbar Exchanges 6",
+   "checked": "2026-12-09",
+   "attempts": 1,
+   "seen": "2026-12-09"
   },
   "horfilmefurallemeinblinddatemitdemlebenmitaudiodeskription": {
    "id": null,
@@ -6391,6 +6448,19 @@
     "Der kleine Eisbär"
    ],
    "released": 2001
+  },
+  "kleineeisbarersterteil": {
+   "id": "tt0401559",
+   "title": "Der kleine Eisbär (erster Teil)",
+   "year": 2005,
+   "names": [
+    "The Little Polar Bear 2: The Mysterious Island",
+    "Der kleine Eisbär 2: Die geheimnisvolle Insel"
+   ],
+   "released": 2005,
+   "seen": "2026-12-09",
+   "rating": 5.7,
+   "votes": 325
   },
   "kleinegespenst": {
    "id": "tt2186566",
@@ -10890,6 +10960,17 @@
    ],
    "released": 2025
   },
+  "silentpartner": {
+   "id": "tt0078269",
+   "title": "The Silent Partner",
+   "names": [
+    "The Silent Partner"
+   ],
+   "released": 1978,
+   "seen": "2026-12-09",
+   "rating": 7.4,
+   "votes": 9610
+  },
   "silverlinings": {
    "id": "tt1045658",
    "title": "Silver Linings",
@@ -11694,6 +11775,17 @@
     "Tafiti: Across the Desert"
    ],
    "released": 2025
+  },
+  "taglichgrusstdasmurmeltier": {
+   "id": "tt0107048",
+   "title": "Täglich grüßt das Murmeltier",
+   "names": [
+    "Groundhog Day"
+   ],
+   "released": 1993,
+   "seen": "2026-12-09",
+   "rating": 8,
+   "votes": 744802
   },
   "tallybrownnewyork": {
    "id": "tt0163324",
@@ -13293,6 +13385,13 @@
     "Wo ist Coletti?"
    ],
    "released": 1913
+  },
+  "wolfenundmerkurio": {
+   "id": null,
+   "title": "Wolfen + Merkurio",
+   "checked": "2026-12-09",
+   "attempts": 1,
+   "seen": "2026-12-09"
   },
   "wolobougou": {
    "id": null,
