@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-09T14:00:58.579Z",
+ "ratingsUpdated": "2026-12-09T16:00:56.694Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -4637,7 +4637,7 @@
     "Grüsse vom Mars"
    ],
    "released": 2024,
-   "seen": "2026-12-07",
+   "seen": "2026-12-09",
    "rating": 6.9,
    "votes": 117
   },
@@ -8121,6 +8121,13 @@
    ],
    "released": 2016
   },
+  "michelindersuppenschussel": {
+   "id": null,
+   "title": "Michel in der Suppenschüssel",
+   "checked": "2026-12-09",
+   "attempts": 1,
+   "seen": "2026-12-09"
+  },
   "minionsundmonster": {
    "id": "tt32890033",
    "title": "Minions & Monster",
@@ -9007,6 +9014,17 @@
    "skip": true,
    "title": "Der Nussknacker - Tschaikowsky (Royal Ballet & Opera 2026/27)",
    "seen": "2026-12-09"
+  },
+  "oben": {
+   "id": "tt1049413",
+   "title": "Oben",
+   "names": [
+    "Up"
+   ],
+   "released": 2009,
+   "seen": "2026-12-09",
+   "rating": 8.3,
+   "votes": 1265970
   },
   "obsessiondusollstmichlieben": {
    "id": "tt37287335",
