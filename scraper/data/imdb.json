@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-09T16:00:56.694Z",
+ "ratingsUpdated": "2026-12-10T07:00:51.482Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -572,7 +572,7 @@
   "andereseite": {
    "id": "tt42373658",
    "title": "Die andere Seite",
-   "seen": "2026-11-18",
+   "seen": "2026-12-10",
    "rating": 6.6,
    "votes": 78,
    "names": [
@@ -1644,7 +1644,7 @@
     "Broken English"
    ],
    "released": 2025,
-   "seen": "2026-12-09",
+   "seen": "2026-12-10",
    "rating": 7.3,
    "votes": 451
   },
@@ -6327,6 +6327,17 @@
    "checked": "2026-11-13",
    "attempts": 2,
    "seen": "2026-11-13"
+  },
+  "king": {
+   "id": "tt7984766",
+   "title": "King",
+   "names": [
+    "The King"
+   ],
+   "released": 2019,
+   "seen": "2026-12-10",
+   "rating": 7.3,
+   "votes": 185657
   },
   "kingofcomedy": {
    "id": "tt0085794",
@@ -12646,7 +12657,7 @@
    "id": "tt37163509",
    "title": "Die Venus von Paris",
    "year": 1927,
-   "seen": "2026-11-19",
+   "seen": "2026-12-10",
    "rating": 6.6,
    "votes": 1107,
    "names": [
