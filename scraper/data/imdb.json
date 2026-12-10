@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-10T12:00:59.493Z",
+ "ratingsUpdated": "2026-12-10T14:01:10.882Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -406,6 +406,18 @@
    "title": "Alpen Film Festival 2026",
    "seen": "2026-12-10"
   },
+  "alraune": {
+   "id": "tt0044344",
+   "title": "Alraune",
+   "names": [
+    "Mandragore",
+    "Alraune"
+   ],
+   "released": 1952,
+   "seen": "2026-12-10",
+   "rating": 6,
+   "votes": 514
+  },
   "alsderweihnachtsmannvomhimmelfielaugsburgerpuppenkiste": {
    "id": "tt7708734",
    "title": "Als der Weihnachtsmann vom Himmel fiel (Augsburger Puppenkiste)",
@@ -634,6 +646,17 @@
     "A Quiet Place Part II"
    ],
    "released": 2020
+  },
+  "archenora": {
+   "id": "tt0040110",
+   "title": "Arche Nora",
+   "names": [
+    "Arche Nora"
+   ],
+   "released": 1948,
+   "seen": "2026-12-10",
+   "rating": 7.6,
+   "votes": 27
   },
   "arco": {
    "id": "tt14883538",
@@ -962,7 +985,7 @@
   "backrooms": {
    "id": "tt26657236",
    "title": "Backrooms",
-   "seen": "2026-10-30",
+   "seen": "2026-12-10",
    "rating": 6.7,
    "votes": 261813,
    "names": [
@@ -2422,6 +2445,17 @@
    "attempts": 2,
    "seen": "2026-11-08"
   },
+  "daysofheaveninderglutdessudens": {
+   "id": "tt0077405",
+   "title": "Days of Heaven - In der Glut des Südens",
+   "names": [
+    "Days of Heaven"
+   ],
+   "released": 1978,
+   "seen": "2026-12-10",
+   "rating": 7.7,
+   "votes": 70599
+  },
   "deadend": {
    "id": "tt28775047",
    "title": "Dead End",
@@ -2514,6 +2548,17 @@
    "title": "Denk Di doch Wat Anners Ut Theaterveranstaltung",
    "seen": "2026-10-24"
   },
+  "departures": {
+   "id": "tt35820335",
+   "title": "Departures",
+   "names": [
+    "Departures"
+   ],
+   "released": 2025,
+   "seen": "2026-12-10",
+   "rating": 6.4,
+   "votes": 604
+  },
   "desconectados2reconectados": {
    "id": "tt36164396",
    "title": "Desconectados 2: Reconectados",
@@ -2537,6 +2582,18 @@
     "Des journées entières dans les arbres"
    ],
    "released": 1977
+  },
+  "desteufelsgeneral": {
+   "id": "tt0047572",
+   "title": "Des Teufels General",
+   "names": [
+    "The Devil's General",
+    "Des Teufels General"
+   ],
+   "released": 1955,
+   "seen": "2026-12-10",
+   "rating": 7.2,
+   "votes": 1471
   },
   "detruireditelle": {
    "id": "tt0064272",
@@ -3494,6 +3551,17 @@
    "attempts": 2,
    "seen": "2026-10-21"
   },
+  "engel": {
+   "id": "tt0028575",
+   "title": "Engel",
+   "names": [
+    "Angel"
+   ],
+   "released": 1937,
+   "seen": "2026-12-10",
+   "rating": 7.2,
+   "votes": 3913
+  },
   "enhypenvrconcertdestiny": {
    "id": null,
    "skip": true,
@@ -4258,6 +4326,18 @@
    ],
    "released": 2026
   },
+  "gelbebriefe": {
+   "id": "tt32888226",
+   "title": "Gelbe Briefe",
+   "names": [
+    "Yellow Letters",
+    "Gelbe Briefe"
+   ],
+   "released": 2026,
+   "seen": "2026-12-10",
+   "rating": 7.2,
+   "votes": 2883
+  },
   "gentlemonster": {
    "id": "tt37020296",
    "title": "Gentle Monster",
@@ -4769,6 +4849,17 @@
    "attempts": 2,
    "seen": "2026-11-07"
   },
+  "hamnet": {
+   "id": "tt14905854",
+   "title": "Hamnet",
+   "names": [
+    "Hamnet"
+   ],
+   "released": 2025,
+   "seen": "2026-12-10",
+   "rating": 7.8,
+   "votes": 144559
+  },
   "hanami": {
    "id": "tt29344907",
    "title": "Hanami",
@@ -5158,6 +5249,17 @@
     "Die Herrin vom Sölderhof"
    ],
    "released": 1955
+  },
+  "herrinvonatlantis": {
+   "id": "tt0040794",
+   "title": "Die Herrin von Atlantis",
+   "names": [
+    "Siren of Atlantis"
+   ],
+   "released": 1948,
+   "seen": "2026-12-10",
+   "rating": 5.5,
+   "votes": 379
   },
   "herrschaftdesfeuers": {
    "id": "tt0253556",
@@ -5766,7 +5868,7 @@
   "inliebeeurehilde": {
    "id": "tt20420646",
    "title": "In Liebe, Eure Hilde",
-   "seen": "2026-11-10",
+   "seen": "2026-12-10",
    "rating": 7,
    "votes": 1746,
    "names": [
@@ -7571,6 +7673,17 @@
    "rating": 4.9,
    "votes": 12
   },
+  "lostboys": {
+   "id": "tt0093437",
+   "title": "The Lost Boys",
+   "names": [
+    "The Lost Boys"
+   ],
+   "released": 1987,
+   "seen": "2026-12-10",
+   "rating": 7.2,
+   "votes": 182770
+  },
   "lostintranslation": {
    "id": "tt0335266",
    "title": "Lost in Translation",
@@ -7705,6 +7818,17 @@
     "Madame DuBarry"
    ],
    "released": 1919
+  },
+  "madchenausdercherrybar": {
+   "id": "tt0060445",
+   "title": "Das Mädchen aus der Cherry-Bar",
+   "names": [
+    "Gambit"
+   ],
+   "released": 1966,
+   "seen": "2026-12-10",
+   "rating": 7.1,
+   "votes": 7680
   },
   "maddogofeurope": {
    "id": "tt38236278",
@@ -8291,6 +8415,17 @@
    ],
    "released": 2022
   },
+  "modernezeiten": {
+   "id": "tt0027977",
+   "title": "Moderne Zeiten",
+   "names": [
+    "Modern Times"
+   ],
+   "released": 1936,
+   "seen": "2026-12-10",
+   "rating": 8.5,
+   "votes": 289644
+  },
   "momo": {
    "id": "tt26325131",
    "title": "Momo",
@@ -8337,6 +8472,18 @@
     "Moon le panda"
    ],
    "released": 2025
+  },
+  "morderspiel": {
+   "id": "tt0055212",
+   "title": "Mörderspiel",
+   "names": [
+    "Murder Party",
+    "Mörderspiel"
+   ],
+   "released": 1961,
+   "seen": "2026-12-10",
+   "rating": 6.9,
+   "votes": 100
   },
   "morgenfinduswirdswasgeben": {
    "id": "tt0493440",
@@ -8693,6 +8840,13 @@
     "Das Neue Evangelium"
    ],
    "released": 2020
+  },
+  "neuejugendfilme2026": {
+   "id": null,
+   "title": "Neue Jugendfilme 2026",
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "seen": "2026-12-10"
   },
   "newhollywoodtwolaneblacktop": {
    "id": "tt0067893",
@@ -10334,6 +10488,13 @@
    "attempts": 3,
    "seen": "2026-11-03"
   },
+  "retrospektivegwpabstdieherrinvonatlantis": {
+   "id": null,
+   "title": "Retrospektive G.W. Pabst: DIE HERRIN VON ATLANTIS",
+   "checked": "2026-12-10",
+   "attempts": 1,
+   "seen": "2026-12-10"
+  },
   "reveillewithbeverly": {
    "id": "tt0036306",
    "title": "Reveille With Beverly",
@@ -10986,6 +11147,12 @@
    ],
    "released": 1972
   },
+  "shortcutxxviiikurzfilmreihederhawstudiengangmedientechnik": {
+   "id": null,
+   "skip": true,
+   "title": "Short Cut Xxviii – Kurzfilmreihe der Haw Studiengang Medientechnik",
+   "seen": "2026-12-10"
+  },
   "shortfilmspaststayspresent": {
    "id": null,
    "skip": true,
@@ -11544,6 +11711,18 @@
    ],
    "released": 2025
   },
+  "staatgegenfritzbauer": {
+   "id": "tt4193400",
+   "title": "Der Staat gegen Fritz Bauer",
+   "names": [
+    "The People Vs. Fritz Bauer",
+    "Der Staat gegen Fritz Bauer"
+   ],
+   "released": 2015,
+   "seen": "2026-12-10",
+   "rating": 7.1,
+   "votes": 6501
+  },
   "staatsschutz": {
    "id": "tt39213126",
    "title": "Staatsschutz",
@@ -11591,6 +11770,17 @@
    "checked": "2026-11-11",
    "attempts": 2,
    "seen": "2026-11-15"
+  },
+  "starsderufagold": {
+   "id": "tt1800302",
+   "title": "Stars der Ufa - GOLD",
+   "names": [
+    "Gold"
+   ],
+   "released": 2016,
+   "seen": "2026-12-10",
+   "rating": 6.7,
+   "votes": 75638
   },
   "startrekivzuruckindiegegenwart": {
    "id": "tt0092007",
@@ -11931,6 +12121,17 @@
    "attempts": 2,
    "seen": "2026-10-31"
   },
+  "teenwolf": {
+   "id": "tt0090142",
+   "title": "Teen Wolf",
+   "names": [
+    "Teen Wolf"
+   ],
+   "released": 1985,
+   "seen": "2026-12-10",
+   "rating": 6.1,
+   "votes": 67027
+  },
   "teresaeinlebenzwischenlichtundschatten": {
    "id": "tt18246200",
    "title": "Teresa - Ein Leben zwischen Licht und Schatten",
@@ -11976,10 +12177,21 @@
    ],
    "released": 1971
   },
+  "teufeltragtprada": {
+   "id": "tt0458352",
+   "title": "Der Teufel Trägt Prada",
+   "names": [
+    "The Devil Wears Prada"
+   ],
+   "released": 2006,
+   "seen": "2026-12-10",
+   "rating": 7,
+   "votes": 578882
+  },
   "teufeltragtprada2": {
    "id": "tt33612209",
    "title": "Der Teufel trägt Prada 2",
-   "seen": "2026-10-14",
+   "seen": "2026-12-10",
    "rating": 6.3,
    "votes": 126938,
    "names": [
@@ -12696,6 +12908,18 @@
    ],
    "released": 1989
   },
+  "verdammten": {
+   "id": "tt0064118",
+   "title": "Die Verdammten",
+   "names": [
+    "The Damned",
+    "La caduta degli dei"
+   ],
+   "released": 1969,
+   "seen": "2026-12-10",
+   "rating": 7.4,
+   "votes": 11231
+  },
   "verdimacbeth": {
    "id": null,
    "skip": true,
@@ -12755,6 +12979,18 @@
    "checked": "2026-10-12",
    "attempts": 1,
    "seen": "2026-10-13"
+  },
+  "verlobte": {
+   "id": "tt0034071",
+   "title": "Die Verlobte",
+   "names": [
+    "The Spirit and the Flesh",
+    "I promessi sposi"
+   ],
+   "released": 1941,
+   "seen": "2026-12-10",
+   "rating": 6.3,
+   "votes": 133
   },
   "verlorenesohn": {
    "id": "tt7008872",
