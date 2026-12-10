@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T02:01:04.796Z",
+  "generatedAt": "2026-12-10T03:00:59.296Z",
   "days": ["2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17"],
   "cinemas": [
-    {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":32},
+    {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":33},
     {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":120},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
@@ -3603,6 +3603,7 @@
     {"cinema":"beluga","film":"hakelbuddelclubfrauwinklerverlasstdashaus","date":"2027-01-14","time":"19:30","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3707871400&bgswitch=false&resize=false"},
     {"cinema":"burgkino","film":"hakelbuddelclubfrauwinklerverlasstdashaus","date":"2027-01-14","time":"19:30","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3707871897&bgswitch=false&resize=false"},
     {"cinema":"lichtmess","film":"gutenabendduschone","date":"2027-01-14","time":"20:00","url":"http://www.lichtmess-kino.de/"},
+    {"cinema":"3001","film":"bingosneakpreview","date":"2027-01-14","time":"20:30","url":"https://www.kinoheld.de/kino/hamburg/3001-kino-hamburg/vorstellung/13263"},
     {"cinema":"metropolis","film":"dreikameradinnen","date":"2027-01-15","time":"18:00","url":"https://www.kinoheld.de/kino/hamburg/metropolis-kino/vorstellung/3739947948"},
     {"cinema":"cinema-paradiso","film":"geister","date":"2027-01-15","time":"19:30","url":"http://www.kino-bargteheide.de/"},
     {"cinema":"zeise","film":"zeiseshortfilmslam","date":"2027-01-15","time":"22:30","url":"https://www.zeise.de/show/428866/booking"},
