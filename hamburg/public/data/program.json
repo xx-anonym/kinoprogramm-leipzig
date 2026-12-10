@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T08:02:11.115Z",
+  "generatedAt": "2026-12-10T09:01:11.087Z",
   "days": ["2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":33},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":120},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":119},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":13},
@@ -25,7 +25,7 @@
     {"id":"passage","name":"Passage Kino","address":"Mönckebergstraße 17, 20095 Hamburg","location":[53.5507,9.9983],"website":"https://www.das-passage.de/","source":"kinoheld.de","status":"ok","shows":73},
     {"id":"savoy","name":"Savoy Filmtheater","address":"Steindamm 54, 20099 Hamburg-St. Georg","location":[53.5543,10.0143],"website":"https://www.savoy-filmtheater.de/","source":"kinoheld.de","status":"ok","shows":60},
     {"id":"studio","name":"Studio-Kino","address":"Bernstorffstraße 93-95, 22767 Hamburg","location":[53.5574,9.9584],"website":"https://www.studio-kino.de/","source":"kinoheld.de","status":"ok","shows":43},
-    {"id":"uci-mundsburg","name":"UCI Mundsburg","address":"Hamburger Straße 1-15, 22083 Hamburg-Barmbek","location":[53.5705,10.0272],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":326},
+    {"id":"uci-mundsburg","name":"UCI Mundsburg","address":"Hamburger Straße 1-15, 22083 Hamburg-Barmbek","location":[53.5705,10.0272],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":325},
     {"id":"uci-wandsbek","name":"UCI Smart City Wandsbek","address":"Friedrich-Ebert-Damm 134, 22047 Hamburg-Wandsbek","location":[53.5883,10.0967],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":355},
     {"id":"zeise","name":"Zeise Kinos","address":"Friedensallee 7-9, 22765 Hamburg-Ottensen","location":[53.5543,9.9278],"website":"https://www.zeise.de/","source":"kinoheld.de","status":"ok","shows":11},
     {"id":"cinema-paradiso","name":"Cinema Paradiso Bargteheide","address":"Hamburger Straße 3, 22941 Bargteheide","location":[53.7277,10.2587],"website":"https://www.kino-bargteheide.de/","source":"kinoheld.de","status":"ok","shows":40},
@@ -387,14 +387,11 @@
     "youcanseeeverything": {"title":"You Can See Everything","duration":174,"year":2026,"imdb":{"id":"tt45368240","rating":8.7,"votes":80257},"released":2026},
     "zeiseshortfilmslam": {"title":"Zeise Shortfilm Slam","original":"Shortfilm Slam"},
     "ziemlichbestefreundecinestrickeninstade": {"title":"Ziemlich beste Freunde - CineStricken in Stade"},
-    "zuweitwegaberfreundefurimmer": {"title":"Zu weit weg - aber Freunde für immer!","duration":88,"original":"Zu weit weg","year":2019,"imdb":{"id":"tt9382140","rating":6.4,"votes":249},"aka":["Too Far Away","Zu weit weg"],"released":2019},
     "zumknallerpreisderperfekteurlaub": {"title":"Zum Knallerpreis: Der perfekte Urlaub","duration":125,"original":"Der perfekte Urlaub","year":2026,"imdb":{"id":"tt37801321","rating":5.7,"votes":674},"aka":["The Perfect Holiday","Der perfekte Urlaub"],"released":2026},
     "zwischendenwelten": {"title":"Zwischen den Welten","duration":103,"original":"Hijamat","year":2026},
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"uci-mundsburg","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-10","time":"09:45"},
-    {"cinema":"abaton","film":"zuweitwegaberfreundefurimmer","date":"2026-12-10","time":"10:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596344"},
     {"cinema":"abaton","film":"washabenwirgelacht","date":"2026-12-10","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598274"},
     {"cinema":"abaton","film":"holywooddust","date":"2026-12-10","time":"12:45","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/597478"},
     {"cinema":"abaton","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-10","time":"13:00","version":"OV","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596345"},
