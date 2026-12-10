@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:01:03.137Z",
+  "generatedAt": "2026-12-10T10:00:54.106Z",
   "days": ["2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":248},
@@ -144,7 +144,7 @@
     "raygunn": {"title":"Ray Gunn","duration":119,"imdb":{"id":"tt18270542","rating":7.6,"votes":869},"released":2026},
     "rbo2627gotterdammerungroyalopera": {"title":"RBO 26/27: Götterdämmerung (Royal Opera)","duration":370,"original":"Royal Ballet & Opera 2026/27: Götterdämmerung"},
     "rehearsalsofarevolution": {"title":"Rehearsals of a Revolution","duration":106},
-    "smykolaiundderverlorenebrief": {"title":"S. Mykolai und der verlorene Brief","duration":82,"original":"Cheech & Chong's The Corsican Brothers","year":1984,"imdb":{"id":"tt0087042","rating":4.6,"votes":4828},"aka":["Cheech & Chong's: The Corsican Brothers","Cheech & Chong's The Corsican Brothers"],"released":1984},
+    "smykolaiundderverlorenebrief": {"title":"S. Mykolai und der verlorene Brief","duration":90,"original":"S Миколай та загублений лист","year":2026,"imdb":{"id":"tt0087042","rating":4.6,"votes":4828},"aka":["Cheech & Chong's: The Corsican Brothers","Cheech & Chong's The Corsican Brothers"],"released":1984},
     "saintnicholasandthelostletterukromeu": {"title":"Saint Nicholas and the Lost Letter (ukr. OmeU)","duration":91},
     "satanstango": {"title":"Satanstango","duration":450,"imdb":{"id":"tt0111341","rating":8.1,"votes":14789},"aka":["Satantango","Sátántangó"],"released":1994},
     "schonebescherungcinespecial": {"title":"Schöne Bescherung - CineSpecial","duration":97,"imdb":{"id":"tt0097958","rating":7.5,"votes":252000},"aka":["National Lampoon's Christmas Vacation"],"released":1989},

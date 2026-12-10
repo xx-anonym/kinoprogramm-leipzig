@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T09:01:11.087Z",
+  "generatedAt": "2026-12-10T10:01:04.600Z",
   "days": ["2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":33},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":119},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":118},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":13},
@@ -367,7 +367,6 @@
     "vaterland": {"title":"Vaterland","duration":82,"original":"Fatherland","year":2026,"imdb":{"id":"tt37304295","rating":7.3,"votes":6486},"aka":["Fatherland"],"released":2026},
     "violentnighteinetodlichebescherung": {"title":"Violent Night - Eine Tödliche Bescherung","duration":110,"original":"Violent Night 2","year":2026,"imdb":{"id":"tt12003946","rating":6.7,"votes":126013},"aka":["Violent Night"],"released":2022},
     "violentnight2einetodlichebescherung": {"title":"Violent Night 2 - Eine tödliche Bescherung","duration":111,"imdb":{"id":"tt32432428","rating":6.4,"votes":2645},"aka":["Violent Night 2"],"released":2026},
-    "washabenwirgelacht": {"title":"Was haben wir gelacht","duration":96,"year":2026,"imdb":{"id":"tt43509005","rating":7.1,"votes":220},"released":2026},
     "wasistschonnormal": {"title":"Was ist schon normal?","duration":98,"original":"Un p'tit truc en plus","year":2024,"imdb":{"id":"tt30795948","rating":6.9,"votes":7238},"aka":["A Little Something Extra","Un p'tit truc en plus"],"released":2024},
     "weihnachtendertiere": {"title":"Weihnachten der Tiere","duration":68,"original":"Le Grand Noël des animaux","year":2024,"imdb":{"id":"tt33077003","rating":6.7,"votes":133},"aka":["Animal Tales of Christmas Magic","Le grand Noël des animaux"],"released":2024},
     "weihnachtsspezial14magazinkultfilmnachtdergrinch": {"title":"Weihnachtsspezial – 14. MAGAZIN Kultfilmnacht: Der Grinch","year":2000},
@@ -392,7 +391,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"washabenwirgelacht","date":"2026-12-10","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598274"},
     {"cinema":"abaton","film":"holywooddust","date":"2026-12-10","time":"12:45","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/597478"},
     {"cinema":"abaton","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-10","time":"13:00","version":"OV","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596345"},
     {"cinema":"cinemaxx-dammtor","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-10","time":"13:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001593/45071"},
