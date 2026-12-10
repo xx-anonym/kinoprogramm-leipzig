@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T10:01:04.600Z",
+  "generatedAt": "2026-12-10T11:01:05.660Z",
   "days": ["2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":33},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":118},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":119},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":13},
@@ -295,6 +295,7 @@
     "petterssonundfindusdasschonsteweihnachtenuberhaupt": {"title":"Pettersson und Findus - Das schönste Weihnachten überhaupt","duration":82,"original":"Pettersson und Findus 2 - Das schönste Weihnachten überhaupt","year":2016,"imdb":{"id":"tt4764566","rating":5.5,"votes":529},"aka":["Pettersson und Findus 2 - Das schönste Weihnachten überhaupt"],"released":2016},
     "petterssonundfindusdasschonsteweihnachtenuberhauptpetterssonundfindusdasschonsteweihnachtenuberhaupt": {"title":"Pettersson und Findus - Das schönste Weihnachten überhaupt / Pettersson & Findus: Das schönste Weihnachten überhaupt","duration":82,"original":"Pettersson und Findus 2 - Das schönste Weihnachten überhaupt","year":2016,"imdb":{"id":"tt4764566","rating":5.5,"votes":529},"aka":["Pettersson und Findus 2 - Das schönste Weihnachten überhaupt"],"released":2016},
     "piccadillystummfilmkonzertmittutenundblasen": {"title":"PICCADILLY Stummfilmkonzert mit Tuten&Blasen","duration":108,"original":"PICCADILLY"},
+    "planf": {"title":"Plan F","duration":85},
     "podiumsdiskussion": {"title":"Podiumsdiskussion","duration":90},
     "poetryslam": {"title":"Poetry Slam","duration":120,"original":"Poetry Slammed"},
     "pride": {"title":"Pride","duration":120,"year":2014,"imdb":{"id":"tt3169706","rating":7.8,"votes":66176},"released":2014},
@@ -3830,6 +3831,7 @@
     {"cinema":"cinestar-stade","film":"disneyjuniormitmachkino2027","date":"2027-01-17","time":"14:15","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118496"},
     {"cinema":"cinema-paradiso","film":"asterixunddaskonigreichnubien","date":"2027-01-17","time":"15:30","url":"http://www.kino-bargteheide.de/"},
     {"cinema":"cinema-paradiso","film":"sinnundsinnlichkeit","date":"2027-01-17","time":"19:30","url":"http://www.kino-bargteheide.de/"},
+    {"cinema":"abaton","film":"planf","date":"2027-01-18","time":"19:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598293"},
     {"cinema":"city-buxtehude","film":"sneakpreview","date":"2027-01-18","time":"20:30","screen":"City 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=478350805&showId=3719397689&bgswitch=false&resize=false"},
     {"cinema":"beluga","film":"sneakpreview0127","date":"2027-01-18","time":"20:30","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3658463671&bgswitch=false&resize=false"},
     {"cinema":"burgkino","film":"sneakpreview0127","date":"2027-01-18","time":"20:30","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3658464287&bgswitch=false&resize=false"},
