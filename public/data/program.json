@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:02:04.849Z",
+  "generatedAt": "2026-12-10T21:00:59.929Z",
   "days": ["2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":226},
@@ -11,7 +11,7 @@
     {"id":"kinobar","name":"Kinobar Prager Frühling","address":"Bernhard-Göring-Str. 152, 04277 Leipzig","location":[51.311,12.3763],"website":"https://www.kinobar-leipzig.de/","source":"cinetixx.de","status":"ok","shows":46},
     {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":15},
     {"id":"schaubuehne","name":"Schaubühne Lindenfels","address":"Karl-Heine-Str. 50, 04229 Leipzig","location":[51.3318,12.3346],"website":"https://www.schaubuehne.com/","source":"cinetixx.de","status":"ok","shows":79},
-    {"id":"cineding","name":"Cineding","address":"Karl-Heine-Str. 83, 04229 Leipzig","location":[51.3309,12.3322],"website":"https://www.cineding-leipzig.de/","source":"cineding-leipzig.de","status":"ok","shows":11}
+    {"id":"cineding","name":"Cineding","address":"Karl-Heine-Str. 83, 04229 Leipzig","location":[51.3309,12.3322],"website":"https://www.cineding-leipzig.de/","source":"cineding-leipzig.de","status":"ok","shows":10}
   ],
   "films": {
     "2026silvesterkonzertderberlinerphilharmoniker": {"title":"2026 Silvesterkonzert der Berliner Philharmoniker","duration":120,"original":"Berliner Philharmoniker: Silvesterkonzert 2026"},
@@ -200,7 +200,6 @@
     {"cinema":"schauburg","film":"wildhorsenine","date":"2026-12-10","time":"19:30","url":"https://www.schauburg-leipzig.de/filmdetails/wild-horse-nine"},
     {"cinema":"schauburg","film":"schoneseelen","date":"2026-12-10","time":"19:45","url":"https://www.schauburg-leipzig.de/filmdetails/schoene-seelen"},
     {"cinema":"schaubuehne","film":"labolanegra","date":"2026-12-10","time":"20:30","version":"OmU","screen":"Grüner Salon","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1898834974&showId=3731908973&bgswitch=false&resize=false"},
-    {"cinema":"cineding","film":"fwends","date":"2026-12-10","time":"21:15","version":"OmU","url":"https://www.cineding-leipzig.de/veranstaltungen/fwends-omu/"},
     {"cinema":"luru","film":"eichhornchen","date":"2026-12-10","time":"21:30","version":"OmU","screen":"Luru Kino","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=2348716262&showId=3742181338&bgswitch=false&resize=false"},
     {"cinema":"cinestar","film":"othermommy","date":"2026-12-10","time":"22:20","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186222"},
     {"cinema":"cinestar","film":"godzillaminuszero","date":"2026-12-10","time":"22:30","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186232"},
