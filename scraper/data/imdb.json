@@ -2629,6 +2629,13 @@
    "rating": 7.8,
    "votes": 27886
   },
+  "devilwearsdrag": {
+   "id": null,
+   "title": "The Devil Wears Drag",
+   "checked": "2026-12-11",
+   "attempts": 1,
+   "seen": "2026-12-11"
+  },
   "dfdunepartiundiivision": {
    "id": "tt15239678",
    "title": "DF: Dune Part I + II - Vision",
@@ -8902,6 +8909,13 @@
    "id": null,
    "title": "Neue Jugendfilme 2026",
    "checked": "2026-12-10",
+   "attempts": 1,
+   "seen": "2026-12-11"
+  },
+  "neujahrmetropolis": {
+   "id": null,
+   "title": "Neujahr - METROPOLIS",
+   "checked": "2026-12-11",
    "attempts": 1,
    "seen": "2026-12-11"
   },
