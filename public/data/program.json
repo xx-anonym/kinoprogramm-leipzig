@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:00:52.867Z",
+  "generatedAt": "2026-12-11T06:00:57.506Z",
   "days": ["2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":226},
@@ -33,7 +33,7 @@
     "block10": {"title":"Block 10","duration":108,"year":2026,"imdb":{"id":"tt38640121","rating":7.5,"votes":72},"released":2026},
     "brunellodersanftevisionar": {"title":"Brunello: Der Sanfte Visionär","duration":123,"imdb":{"id":"tt37107071","rating":6.8,"votes":140},"aka":["Brunello: The Gracious Visionary","Brunello, il visionario garbato"],"released":2025},
     "btsworldtourariranginjakartaliveviewing": {"title":"Bts World Tour 'Arirang' in Jakarta: Live Viewing"},
-    "btsworldtourarirangjakartaliveviewing": {"title":"BTS World Tour Arirang Jakarta: Live Viewing","original":"BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING"},
+    "btsworldtourarirangjakartaliveviewing": {"title":"BTS World Tour Arirang Jakarta: Live Viewing","duration":195,"original":"BTS WORLD TOUR 'ARIRANG' IN BUENOS AIRES: LIVE VIEWING","year":2026},
     "butterflyruckkehrnachgrancanaria": {"title":"Butterfly – Rückkehr nach Gran Canaria","duration":121,"imdb":{"id":"tt37496603","rating":5.9,"votes":181},"aka":["Butterfly"],"released":2026},
     "carriedessatansjungstetochter": {"title":"Carrie - Des Satans jüngste Tochter","duration":94,"original":"Carrie","year":1976,"imdb":{"id":"tt0074285","rating":7.4,"votes":239665},"aka":["Carrie"],"released":1976},
     "chopineinesonateinparis": {"title":"Chopin - Eine Sonate in Paris","duration":114,"original":"Chopin, Chopin!","year":2025,"imdb":{"id":"tt33305572","rating":6.4,"votes":1125},"aka":["Chopin, Chopin!"],"released":2025},
@@ -145,7 +145,7 @@
     "raygunn": {"title":"Ray Gunn","duration":120,"year":2026,"imdb":{"id":"tt18270542","rating":7.6,"votes":967},"released":2026},
     "rbo2627gotterdammerungroyalopera": {"title":"RBO 26/27: Götterdämmerung (Royal Opera)","duration":370,"original":"Royal Ballet & Opera 2026/27: Götterdämmerung"},
     "rehearsalsofarevolution": {"title":"Rehearsals of a Revolution","duration":106},
-    "smykolaiundderverlorenebrief": {"title":"S. Mykolai und der verlorene Brief","duration":90,"original":"S Миколай та загублений лист","year":2026,"imdb":{"id":"tt0087042","rating":4.6,"votes":4828},"aka":["Cheech & Chong's: The Corsican Brothers","Cheech & Chong's The Corsican Brothers"],"released":1984},
+    "smykolaiundderverlorenebrief": {"title":"S. Mykolai und der verlorene Brief","duration":82,"original":"Cheech & Chong's The Corsican Brothers","year":1984,"imdb":{"id":"tt0087042","rating":4.6,"votes":4828},"aka":["Cheech & Chong's: The Corsican Brothers","Cheech & Chong's The Corsican Brothers"],"released":1984},
     "saintnicholasandthelostletterukromeu": {"title":"Saint Nicholas and the Lost Letter (ukr. OmeU)","duration":91},
     "satanstango": {"title":"Satanstango","duration":450,"imdb":{"id":"tt0111341","rating":8.1,"votes":14792},"aka":["Satantango","Sátántangó"],"released":1994},
     "schonebescherungcinespecial": {"title":"Schöne Bescherung - CineSpecial","duration":97,"imdb":{"id":"tt0097958","rating":7.5,"votes":252129},"aka":["National Lampoon's Christmas Vacation"],"released":1989},
