@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-10T14:01:10.882Z",
+ "ratingsUpdated": "2026-12-11T04:00:53.182Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -1063,7 +1063,7 @@
   "bartonfink": {
    "id": "tt0101410",
    "title": "Barton Fink",
-   "seen": "2026-11-27",
+   "seen": "2026-12-11",
    "rating": 7.6,
    "votes": 137211,
    "names": [
@@ -5595,6 +5595,18 @@
    ],
    "released": 2026
   },
+  "hudsuckerproxy": {
+   "id": "tt0110074",
+   "title": "The Hudsucker Proxy",
+   "year": 1994,
+   "names": [
+    "The Hudsucker Proxy"
+   ],
+   "released": 1994,
+   "seen": "2026-12-11",
+   "rating": 7.2,
+   "votes": 91355
+  },
   "hungergamessunriseonthereaping": {
    "id": "tt32558705",
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -8228,6 +8240,17 @@
    "checked": "2026-12-09",
    "attempts": 1,
    "seen": "2026-12-11"
+  },
+  "millerscrossing": {
+   "id": "tt0100150",
+   "title": "Miller's Crossing",
+   "names": [
+    "Miller's Crossing"
+   ],
+   "released": 1990,
+   "seen": "2026-12-11",
+   "rating": 7.7,
+   "votes": 150051
   },
   "minionsundmonster": {
    "id": "tt32890033",
