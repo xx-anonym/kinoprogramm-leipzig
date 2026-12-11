@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T09:01:09.298Z",
+  "generatedAt": "2026-12-11T10:02:43.145Z",
   "days": ["2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":32},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":103},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":102},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":12},
@@ -413,7 +413,6 @@
   },
   "shows": [
     {"cinema":"city-buxtehude","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-11","time":"09:30","screen":"City 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=478350805&showId=3740882463&bgswitch=false&resize=false"},
-    {"cinema":"abaton","film":"kevinalleinzuhaus","date":"2026-12-11","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596360"},
     {"cinema":"abaton","film":"hateugive","date":"2026-12-11","time":"11:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596353"},
     {"cinema":"abaton","film":"imumkreisdesparadieses","date":"2026-12-11","time":"12:40","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/597506"},
     {"cinema":"cinemaxx-dammtor","film":"regenbogenfisch","date":"2026-12-11","time":"13:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001674/45099"},

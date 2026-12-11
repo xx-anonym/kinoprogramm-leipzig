@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:01:01.586Z",
+  "generatedAt": "2026-12-11T10:02:30.971Z",
   "days": ["2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":226},
@@ -168,7 +168,7 @@
     "onlylivingpickpocketinnewyork": {"title":"The Only Living Pickpocket in New York","duration":89,"imdb":{"id":"tt36482679","rating":7.3,"votes":3892},"released":2026},
     "runningman": {"title":"The Running Man","duration":94,"year":1987,"imdb":{"id":"tt0093894","rating":6.6,"votes":194798},"released":1987},
     "shawshankredemption": {"title":"The Shawshank Redemption","duration":142,"imdb":{"id":"tt0111161","rating":9.3,"votes":3272403},"released":1994},
-    "station": {"title":"The Station","duration":112},
+    "station": {"title":"The Station","duration":112,"imdb":{"id":"tt19516714","rating":7.2,"votes":71},"aka":["Al Mahatta"],"released":2026},
     "trainspotting": {"title":"Trainspotting","duration":94,"imdb":{"id":"tt0117951","rating":8.1,"votes":779270},"released":1996},
     "uberraschungspremiere": {"title":"Überraschungspremiere"},
     "umamusumepuritidabishinjidainotobira": {"title":"Umamusume Puritidabi: Shinjidai no Tobira","duration":108,"imdb":{"id":"tt30648377","rating":7.7,"votes":1204},"aka":["Uma Musume: Pretty Derby - Beginning of a New Era"],"released":2024},

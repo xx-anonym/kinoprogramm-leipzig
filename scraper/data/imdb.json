@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-11T04:00:53.182Z",
+ "ratingsUpdated": "2026-12-11T10:00:54.215Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -3073,7 +3073,7 @@
   "dune": {
    "id": "tt1160419",
    "title": "Dune",
-   "seen": "2026-12-05",
+   "seen": "2026-12-11",
    "rating": 8,
    "votes": 1110577,
    "names": [
@@ -3138,7 +3138,7 @@
   "duneparttwo": {
    "id": "tt15239678",
    "title": "Dune: Part Two",
-   "seen": "2026-12-05",
+   "seen": "2026-12-11",
    "rating": 8.4,
    "votes": 813535,
    "names": [
@@ -11787,6 +11787,18 @@
     "Star Trek IV: The Voyage Home"
    ],
    "released": 1986
+  },
+  "station": {
+   "id": "tt19516714",
+   "title": "The Station",
+   "names": [
+    "The Station",
+    "Al Mahatta"
+   ],
+   "released": 2026,
+   "seen": "2026-12-11",
+   "rating": 7.2,
+   "votes": 71
   },
   "steckerlfischfiasko": {
    "id": "tt38884015",
