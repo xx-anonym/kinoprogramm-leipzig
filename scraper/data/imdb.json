@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-12T02:37:33.210Z",
+ "ratingsUpdated": "2026-12-12T07:00:59.095Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -13726,6 +13726,19 @@
     "The Witches"
    ],
    "released": 1990
+  },
+  "witchontheholynight": {
+   "id": "tt31970593",
+   "title": "Witch On The Holy Night",
+   "year": 2024,
+   "names": [
+    "Witch on the Holy Night",
+    "Mahôtsukai no Yoru"
+   ],
+   "released": 2026,
+   "seen": "2026-12-12",
+   "rating": 7.9,
+   "votes": 77
   },
   "withmyopenlungs": {
    "id": null,

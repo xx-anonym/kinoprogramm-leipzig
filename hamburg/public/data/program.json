@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:01:05.991Z",
+  "generatedAt": "2026-12-12T07:04:24.872Z",
   "days": ["2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":28},
@@ -404,7 +404,7 @@
     "wildhorsenine": {"title":"Wild Horse Nine","duration":117,"year":2026,"imdb":{"id":"tt15799564","rating":8.1,"votes":34820},"released":2026},
     "wildwood": {"title":"Wildwood","duration":139,"year":2026,"imdb":{"id":"tt2056785","rating":8.5,"votes":39206},"released":2026},
     "williweitzelundwovontraumstdu": {"title":"Willi Weitzel – Und wovon träumst Du?","duration":91,"original":"Fatso","imdb":{"id":"tt1145446","rating":5.6,"votes":4674},"aka":["Fatso"],"released":2008},
-    "witchontheholynight": {"title":"Witch On The Holy Night","duration":130,"original":"魔法使いの夜","year":2024},
+    "witchontheholynight": {"title":"Witch On The Holy Night","duration":130,"original":"魔法使いの夜","year":2024,"imdb":{"id":"tt31970593","rating":7.9,"votes":77},"aka":["Mahôtsukai no Yoru"],"released":2026},
     "withmyopenlungs": {"title":"With My Open Lungs","duration":87},
     "wohinmitmir": {"title":"Wohin mit mir?","duration":79,"year":2025},
     "wolfenundmerkurio": {"title":"Wolfen + Merkurio","original":"Mercurio Retrogrado"},
