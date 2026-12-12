@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-12T10:00:51.012Z",
+ "ratingsUpdated": "2026-12-12T23:00:59.567Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -3148,6 +3148,13 @@
    "attempts": 2,
    "seen": "2026-12-05"
   },
+  "duneparttwounddunepartthree": {
+   "id": null,
+   "title": "Dune: Part Two & Dune: Part Three",
+   "checked": "2026-12-12",
+   "attempts": 1,
+   "seen": "2026-12-12"
+  },
   "duneundduneparttwocinespecial": {
    "id": null,
    "title": "Dune + Dune: Part Two - CineSpecial",
@@ -4542,6 +4549,17 @@
    ],
    "released": 2023
   },
+  "glennkilleinschafskrimi": {
+   "id": "tt32565993",
+   "title": "Glennkill: Ein Schafskrimi",
+   "names": [
+    "The Sheep Detectives"
+   ],
+   "released": 2026,
+   "seen": "2026-12-12",
+   "rating": 7.3,
+   "votes": 131046
+  },
   "glennkilleinschafskrimiseniorenkino": {
    "id": null,
    "title": "Glennkill: Ein Schafskrimi – Seniorenkino",
@@ -4598,7 +4616,7 @@
   "gremlins": {
    "id": "tt0087363",
    "title": "Gremlins",
-   "seen": "2026-12-11",
+   "seen": "2026-12-12",
    "rating": 7.3,
    "votes": 281264,
    "names": [
@@ -5164,6 +5182,18 @@
    "checked": "2026-11-22",
    "attempts": 2,
    "seen": "2026-11-22"
+  },
+  "herrderringedieruckkehrdeskonigsextendedversion": {
+   "id": "tt0120737",
+   "title": "Herr der Ringe - Die Rückkehr des Königs | Extended Version",
+   "year": 2001,
+   "names": [
+    "The Lord of the Rings: The Fellowship of the Ring"
+   ],
+   "released": 2001,
+   "seen": "2026-12-12",
+   "rating": 8.9,
+   "votes": 2258404
   },
   "herrderringedietrilogie": {
    "id": null,
@@ -6583,6 +6613,18 @@
    "title": "KLASSIKER SNEAK REVIEW (mit Einführung und Trailervorprogramm)",
    "seen": "2026-11-12"
   },
+  "kleinedrachekokosnuss": {
+   "id": "tt3726220",
+   "title": "Der kleine Drache Kokosnuss",
+   "names": [
+    "Coconut, the Little Dragon",
+    "Der kleine Drache Kokosnuss"
+   ],
+   "released": 2014,
+   "seen": "2026-12-12",
+   "rating": 4.6,
+   "votes": 273
+  },
   "kleineeisbar": {
    "id": "tt0293849",
    "title": "Der kleine Eisbär",
@@ -7167,6 +7209,18 @@
    "checked": "2026-11-14",
    "attempts": 2,
    "seen": "2026-11-14"
+  },
+  "leaningintothewindandygoldsworthy": {
+   "id": "tt6263828",
+   "title": "Leaning Into the Wind - Andy Goldsworthy",
+   "names": [
+    "Leaning Into The Wind",
+    "Leaning Into the Wind: Andy Goldsworthy"
+   ],
+   "released": 2017,
+   "seen": "2026-12-12",
+   "rating": 7,
+   "votes": 509
   },
   "lebensunwertunerwunscht": {
    "id": null,
@@ -8049,6 +8103,18 @@
    ],
    "released": 2026
   },
+  "maxbeckmanndeparture": {
+   "id": "tt2819862",
+   "title": "Max Beckmann - Departure",
+   "names": [
+    "Max Beckmann - Departure",
+    "Max Beckmann"
+   ],
+   "released": 2013,
+   "seen": "2026-12-12",
+   "rating": 6.3,
+   "votes": 10
+  },
   "maxholzeindeutscheslehrstuck": {
    "id": null,
    "title": "Max Hölz. ein Deutsches Lehrstück",
@@ -8084,6 +8150,18 @@
     "Meeting the Buddha"
    ],
    "released": 2025
+  },
+  "meinblinddatemitdemlebenmitaudiodeskription": {
+   "id": "tt4299300",
+   "title": "MEIN BLIND DATE MIT DEM LEBEN - mit Audiodeskription",
+   "names": [
+    "My Blind Date with Life",
+    "Mein Blind Date mit dem Leben"
+   ],
+   "released": 2017,
+   "seen": "2026-12-12",
+   "rating": 7.1,
+   "votes": 6265
   },
   "meinefrauunsereschwiegertochterundich": {
    "id": "tt34966140",
@@ -9806,6 +9884,24 @@
     "Pettersson und Findus 2 - Das schönste Weihnachten überhaupt"
    ],
    "released": 2016
+  },
+  "petterssonundfindusdasschonsteweihnachtenuberhauptcateringab1230uhr": {
+   "id": "tt0234458",
+   "title": "PETTERSSON UND FINDUS - DAS SCHÖNSTE WEIHNACHTEN ÜBERHAUPT (Catering ab 12:30 Uhr)",
+   "names": [
+    "Pettson & Findus - Katten och gubbens år"
+   ],
+   "released": 1999,
+   "seen": "2026-12-12",
+   "rating": 6.5,
+   "votes": 648
+  },
+  "petterssonundfindusdasschonsteweihnachtenuberhauptmitaudiodeskription": {
+   "id": null,
+   "title": "PETTERSSON UND FINDUS - DAS SCHÖNSTE WEIHNACHTEN ÜBERHAUPT mit Audiodeskription",
+   "checked": "2026-12-12",
+   "attempts": 1,
+   "seen": "2026-12-12"
   },
   "petterssonundfindusdasschonsteweihnachtenuberhauptpetterssonundfindusdasschonsteweihnachtenuberhaupt": {
    "id": "tt4764566",
@@ -12162,7 +12258,7 @@
   "tatsachlichliebe": {
    "id": "tt0314331",
    "title": "Tatsächlich… Liebe",
-   "seen": "2026-12-09",
+   "seen": "2026-12-12",
    "rating": 7.5,
    "votes": 589531,
    "names": [
@@ -12799,6 +12895,17 @@
    "rating": 6,
    "votes": 3933
   },
+  "undtaglichgrusstdasmurmeltier": {
+   "id": "tt0107048",
+   "title": "Und täglich grüßt das Murmeltier",
+   "names": [
+    "Groundhog Day"
+   ],
+   "released": 1993,
+   "seen": "2026-12-12",
+   "rating": 8,
+   "votes": 744960
+  },
   "ungesagte": {
    "id": "tt37814717",
    "title": "Das Ungesagte",
@@ -13087,6 +13194,17 @@
    ],
    "released": 2023
   },
+  "vermiglioital": {
+   "id": "tt28618488",
+   "title": "VERMIGLIO - ital.",
+   "names": [
+    "Vermiglio"
+   ],
+   "released": 2024,
+   "seen": "2026-12-12",
+   "rating": 6.9,
+   "votes": 7740
+  },
   "verschwindendesjosefmengele": {
    "id": "tt22852560",
    "title": "Das Verschwinden des Josef Mengele",
@@ -13098,6 +13216,17 @@
     "Das Verschwinden des Josef Mengele"
    ],
    "released": 2025
+  },
+  "verurteilten": {
+   "id": "tt0111161",
+   "title": "Die Verurteilten",
+   "names": [
+    "The Shawshank Redemption"
+   ],
+   "released": 1994,
+   "seen": "2026-12-12",
+   "rating": 9.3,
+   "votes": 3273057
   },
   "verwandten": {
    "id": "tt40924565",
@@ -13604,6 +13733,18 @@
    ],
    "released": 2026
   },
+  "wildenordseenaturdiesichnichtzahmenlasst": {
+   "id": "tt30264784",
+   "title": "Die wilde Nordsee - Natur, die sich nicht Zähmen lässt",
+   "names": [
+    "North Sea, Nature Untamed",
+    "De wilde Noordzee"
+   ],
+   "released": 2024,
+   "seen": "2026-12-12",
+   "rating": 7.3,
+   "votes": 431
+  },
   "wildesargentiniendiekraftdeswassers": {
    "id": null,
    "title": "Wildes Argentinien - Die Kraft des Wassers",
@@ -13700,9 +13841,9 @@
   "winterabenteuermitpetterssonundfindus": {
    "id": null,
    "title": "Winterabenteuer mit Pettersson und Findus",
-   "checked": "2026-12-02",
-   "attempts": 1,
-   "seen": "2026-12-06"
+   "checked": "2026-12-12",
+   "attempts": 2,
+   "seen": "2026-12-12"
   },
   "wirdasorchester": {
    "id": "tt39183481",
