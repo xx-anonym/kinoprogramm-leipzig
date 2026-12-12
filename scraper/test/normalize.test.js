@@ -67,6 +67,18 @@ test('splitEvent trennt Veranstaltungs-Zusätze vom Filmtitel', () => {
     ['Kaffeeklatsch – Vaterland', 'Vaterland', 'Kaffeeklatsch'],
     ['Matinée – Spaziergang nach Syrakus', 'Spaziergang nach Syrakus', 'Matinée'],
     ['Halloween - Die Nacht des Grauens', 'Halloween - Die Nacht des Grauens', null],
+    // Programmreihen (Passage Kinos u. a.): Stichwort oder Film in Großbuchstaben hinter dem Reihennamen
+    ['Soundcheck: BROKEN ENGLISH', 'BROKEN ENGLISH', 'Soundcheck'],
+    ['Horror Night at Passage: GREMLINS', 'GREMLINS', 'Horror Night at Passage'],
+    ['Weihnachten in der Passage: THE HOLDOVERS', 'THE HOLDOVERS', 'Weihnachten in der Passage'],
+    ['Weihnachten in der Passage - Strickkino: TATSÄCHLICH LIEBE', 'TATSÄCHLICH LIEBE', 'Weihnachten in der Passage - Strickkino'],
+    ['Kino für Frauen: GLENNKILL: EIN SCHAFSKRIMI', 'GLENNKILL: EIN SCHAFSKRIMI', 'Kino für Frauen'],
+    ['Soundcheck: Broken English', 'Broken English', 'Soundcheck'],
+    ['The Miracle Club - Strickkino', 'The Miracle Club', 'Strickkino'],
+    ['Glennkill: Ein Schafskrimi – Seniorenkino', 'Glennkill: Ein Schafskrimi', 'Seniorenkino'],
+    ['AVENGERS: DOOMSDAY', 'AVENGERS: DOOMSDAY', null],
+    ['Dune: Part Three', 'Dune: Part Three', null],
+    ['Blade Runner: 2049', 'Blade Runner: 2049', null],
     // unverändert: echte Titel mit Doppelpunkt, Sneaks, Doppelvorstellungen
     ['Avengers: Endgame', 'Avengers: Endgame', null],
     ['CineSneak OV: The original surprise preview', 'CineSneak OV: The original surprise preview', null],

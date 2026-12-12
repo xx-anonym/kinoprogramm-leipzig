@@ -95,13 +95,20 @@ export function parseTitle(raw) {
 // Veranstaltungs-Vorsätze vor dem Doppelpunkt, z. B. "Premiere: ALTE LIEBE" oder "Reihe Zeitlos: HARD BOILED".
 // Sneak-Previews bleiben unangetastet – dort ist der Vorsatz der eigentliche Titel.
 const EVENT_PREFIX =
-  /\b(premiere|special|spezial|cinespecial|screening|reihe|preview|kurzfilm|ladies night|trifft film|klassiker|halloween)\b/i;
+  /\b(premiere|special|spezial|cinespecial|screening|reihe|preview|kurzfilm|ladies night|trifft film|klassiker|halloween|soundcheck|horror night|(in der|at) passage|strickkino|seniorenkino|hörfilme?|kinobesuch|lieblingsfilm|knallerpreis|gro(ss|ß)es kino|filmfrühstück)\b/i;
+// Programmreihen ohne festes Stichwort erkennt man an der Schreibweise: Reihenname normal, der Film
+// danach in Großbuchstaben ("Kino für Frauen: GLENNKILL: EIN SCHAFSKRIMI", "Weihnachten in der Passage:
+// THE HOLDOVERS"). Steht beides in Großbuchstaben ("AVENGERS: DOOMSDAY"), ist es ein Titel mit Doppelpunkt.
+const isCaps = (s) => /\p{Lu}.*\p{Lu}/su.test(s) && s === s.toUpperCase();
+const capsAfterSeries = (series, rest) => isCaps(rest.split(/\s+(?:[(|]|[-–]\s)/)[0]) && !isCaps(series);
 const QUOTE = /["„“”‚‘’«»]/;
 const QUOTES = new RegExp(QUOTE.source, 'g');
 const EVENT_SUFFIX = /\s+(?:[-–]\s+(Best of Cinemas?)|\((Best of Cinemas?)\))\s*$/i;
 // Reihen, die mit Gedankenstrich vor dem Titel stehen: "Kaffeeklatsch – Vaterland", "Matinée – …"
 // (bewusst eine kurze Liste: "Halloween – Die Nacht des Grauens" ist ein Filmtitel)
 const DASH_EVENT_PREFIX = /^(Kaffeeklatsch|Matin[eé]e|Frühstückskino|Seniorenkino|Kinderkino)\s+[-–]\s+(.+)$/i;
+// … und dahinter: "The Miracle Club - Strickkino", "Glennkill: Ein Schafskrimi – Seniorenkino"
+const DASH_EVENT_SUFFIX = /\s+[-–]\s+(Strickkino|Seniorenkino)\s*$/i;
 const TALK_SUFFIX = /\s+\+\s+((?:Film|Publikums)?gespräch|Q&A|Einführung|Diskussion|Vortrag|Gäste?|Regisseur)(.*)$/i;
 
 /**
@@ -115,12 +122,17 @@ export function splitEvent(raw) {
   const labels = [];
   const prefix = /^(.+?):\s+(.+)$/.exec(title);
   const dashPrefix = DASH_EVENT_PREFIX.exec(title);
-  if (prefix && (QUOTE.test(prefix[1]) || EVENT_PREFIX.test(prefix[1]))) {
+  if (prefix && (QUOTE.test(prefix[1]) || EVENT_PREFIX.test(prefix[1]) || capsAfterSeries(prefix[1], prefix[2]))) {
     labels.push(prefix[1].replace(QUOTES, '').trim());
     title = prefix[2];
   } else if (dashPrefix) {
     labels.push(dashPrefix[1]);
     title = dashPrefix[2];
+  }
+  const dashSuffix = DASH_EVENT_SUFFIX.exec(title);
+  if (dashSuffix) {
+    labels.push(dashSuffix[1]);
+    title = title.slice(0, dashSuffix.index);
   }
   const suffix = EVENT_SUFFIX.exec(title);
   if (suffix) {
