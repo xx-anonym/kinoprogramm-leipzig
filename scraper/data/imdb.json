@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-12T08:00:56.439Z",
+ "ratingsUpdated": "2026-12-12T10:00:51.012Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -8341,6 +8341,17 @@
     "Mira"
    ],
    "released": 2025
+  },
+  "miracleclub": {
+   "id": "tt12712604",
+   "title": "The Miracle Club",
+   "names": [
+    "The Miracle Club"
+   ],
+   "released": 2023,
+   "seen": "2026-12-12",
+   "rating": 6.4,
+   "votes": 9297
   },
   "miracleclubstrickkino": {
    "id": null,
