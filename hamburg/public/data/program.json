@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:01:09.599Z",
+  "generatedAt": "2026-12-12T02:39:04.569Z",
   "days": ["2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":28},
@@ -190,7 +190,7 @@
     "extrawurst": {"title":"Extrawurst","duration":100,"year":2026,"imdb":{"id":"tt36586751","rating":6.2,"votes":2474},"released":2026},
     "eyeswideshut": {"title":"Eyes Wide Shut","duration":159,"year":1999,"imdb":{"id":"tt0120663","rating":7.5,"votes":447562},"released":1999},
     "fannyundalexander": {"title":"Fanny und Alexander","duration":189,"original":"Fanny och Alexander","imdb":{"id":"tt0083922","rating":8.1,"votes":72273},"aka":["Fanny and Alexander","Fanny och Alexander"],"released":1982},
-    "fargo": {"title":"Fargo","duration":98,"original":"Fargo (1996) (re)","year":1996,"imdb":{"id":"tt0382026","rating":7.2,"votes":951},"released":2003},
+    "fargo": {"title":"Fargo","duration":98,"original":"Fargo (1996) (re)","year":1996,"imdb":{"id":"tt0116282","rating":8.1,"votes":804897},"released":1996},
     "festtagsspassmitpeppadaskinoerlebnis": {"title":"Festtagsspaß mit Peppa – Das Kinoerlebnis","duration":60,"original":"Festive Fun with Peppa","year":2026,"imdb":{"id":"tt46666063","rating":4.8,"votes":40},"aka":["Festive Fun with Peppa Cinema Experience"],"released":2026},
     "filmquiz5bymonkeyquizsavoy": {"title":"Film Quiz #5 by Monkey-Quiz (Savoy)"},
     "filmfruhstuckimmagazinundtaglichgrusstdasmurmeltier": {"title":"Filmfrühstück im MAGAZIN: Und täglich grüßt das Murmeltier","duration":101,"original":"Groundhog Day","imdb":{"id":"tt0107048","rating":8,"votes":744907},"aka":["Groundhog Day"],"released":1993},

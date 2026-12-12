@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-11T13:00:58.787Z",
+ "ratingsUpdated": "2026-12-12T02:37:33.210Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -3806,16 +3806,16 @@
    "released": 2025
   },
   "fargo": {
-   "id": "tt0382026",
+   "id": "tt0116282",
    "title": "Fargo",
-   "year": 2003,
+   "year": 1996,
    "names": [
     "Fargo"
    ],
-   "released": 2003,
+   "released": 1996,
    "seen": "2026-12-12",
-   "rating": 7.2,
-   "votes": 951
+   "rating": 8.1,
+   "votes": 804897
   },
   "fassaden": {
    "id": "tt32594469",
