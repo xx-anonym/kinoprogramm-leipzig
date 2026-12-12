@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T08:02:38.918Z",
+  "generatedAt": "2026-12-12T09:00:49.356Z",
   "days": ["2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19"],
   "cinemas": [
-    {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":200},
+    {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":199},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":252},
     {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":344},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":136},
@@ -82,7 +82,6 @@
     "festtagsspassmitpeppadaskinoerlebnis": {"title":"Festtagsspaß mit Peppa - Das Kinoerlebnis","duration":58,"original":"Festive Fun with Peppa","year":2026,"imdb":{"id":"tt46666063","rating":4.8,"votes":40},"aka":["Festive Fun with Peppa Cinema Experience"],"released":2026},
     "fjord": {"title":"Fjord","duration":146,"imdb":{"id":"tt35410859","rating":7.5,"votes":13679},"released":2026},
     "frominsideoutdiearchitekturvonpeterzumthor": {"title":"From Inside Out - Die Architektur von Peter Zumthor","duration":118,"imdb":{"id":"tt43704808","rating":7.3,"votes":143},"aka":["From Inside Out: The Architecture of Peter Zumthor"],"released":2026},
-    "gamesaufderleinwand4stunden": {"title":"Games auf der Leinwand: 4 Stunden","duration":240},
     "gamingimkino3stunden": {"title":"Gaming im Kino - 3 Stunden","duration":145,"original":"3","year":2012},
     "glaube": {"title":"Glaube","duration":118,"original":"Los domingos","year":2025,"imdb":{"id":"tt35513027","rating":7.3,"votes":5961},"aka":["Sundays","Los domingos"],"released":2025},
     "glennkilleinschafskrimiseniorenkino": {"title":"Glennkill: Ein Schafskrimi – Seniorenkino"},
@@ -188,7 +187,6 @@
     "zombie2dayofthedead": {"title":"Zombie 2 – Day of the Dead","imdb":{"id":"tt0088993","rating":7.1,"votes":81369},"aka":["Day of the Dead"],"released":1985}
   },
   "shows": [
-    {"cinema":"cineplex","film":"gamesaufderleinwand4stunden","date":"2026-12-12","time":"10:00","url":"https://tickets.cineplex.de/checkout/356/C8FD1C00023FWBXJYB"},
     {"cinema":"cineplex","film":"alsderweihnachtsmannvomhimmelfielaugsburgerpuppenkiste","date":"2026-12-12","time":"10:30","url":"https://tickets.cineplex.de/checkout/356/2C391C00023FWBXJYB"},
     {"cinema":"cineplex","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-12","time":"10:30","url":"https://tickets.cineplex.de/checkout/356/F0FD1C00023FWBXJYB"},
     {"cinema":"regina","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-12","time":"10:30","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1115965%26apos%3B"},
