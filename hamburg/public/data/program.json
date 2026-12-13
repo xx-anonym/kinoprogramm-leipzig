@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T03:01:16.621Z",
+  "generatedAt": "2026-12-13T04:02:36.154Z",
   "days": ["2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":24},
@@ -148,7 +148,7 @@
     "herrinvonatlantis": {"title":"Die Herrin von Atlantis","duration":80,"imdb":{"id":"tt0040794","rating":5.5,"votes":379},"aka":["Siren of Atlantis"],"released":1948},
     "herrschaftdesfeuers": {"title":"Die Herrschaft des Feuers","duration":102,"imdb":{"id":"tt0253556","rating":6.2,"votes":155320},"aka":["Reign of Fire"],"released":2002},
     "ironiedesschicksals": {"title":"Die Ironie des Schicksals","duration":184,"original":"IRONIYA SUDBY, ILI S LEGKIM PAROM!","imdb":{"id":"tt0073179","rating":8,"votes":15322},"aka":["The Irony of Fate, or Enjoy Your Bath!","Ironiya sudby, ili S legkim parom!"],"released":1976},
-    "jahremitdir": {"title":"Die Jahre mit dir","duration":180,"original":"Über die Jahre","year":2015},
+    "jahremitdir": {"title":"Die Jahre mit dir","duration":180,"original":"Über die Jahre","year":2015,"imdb":{"id":"tt4769042","rating":7.7,"votes":70},"aka":["Over the Years","Über die Jahre"],"released":2015},
     "letztevorstellung": {"title":"Die letzte Vorstellung","duration":121,"original":"The Last Picture Show","year":1973,"imdb":{"id":"tt0067328","rating":8,"votes":58081},"aka":["The Last Picture Show"],"released":1971},
     "liebezumleben": {"title":"Die Liebe zum Leben","duration":63,"year":2023},
     "odyssee": {"title":"Die Odyssee","duration":172,"original":"The Odyssey","year":2026,"imdb":{"id":"tt33764258","rating":8.3,"votes":619934},"aka":["The Odyssey"],"released":2026},
