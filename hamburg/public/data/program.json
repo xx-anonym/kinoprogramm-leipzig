@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T06:01:11.322Z",
+  "generatedAt": "2026-12-13T07:02:30.501Z",
   "days": ["2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":24},
@@ -245,7 +245,7 @@
     "ladybird": {"title":"Lady Bird","duration":95,"year":2018,"imdb":{"id":"tt4925292","rating":7.4,"votes":371982},"released":2017},
     "leaningintothewindandygoldsworthy": {"title":"Leaning Into the Wind - Andy Goldsworthy","duration":90,"imdb":{"id":"tt6263828","rating":7,"votes":509},"aka":["Leaning Into The Wind"],"released":2017},
     "leicaeinjahrhundertinbildern": {"title":"Leica - Ein Jahrhundert in Bildern","duration":60,"original":"Strawalde","year":2021,"imdb":{"id":"tt42411549","rating":7.3,"votes":27},"aka":["Leica: A Century of Vision"],"released":2026},
-    "lianedasmadchenausdemurwald": {"title":"Liane, das Mädchen aus dem Urwald","duration":80},
+    "lianedasmadchenausdemurwald": {"title":"Liane, das Mädchen aus dem Urwald","duration":80,"imdb":{"id":"tt0049437","rating":5.1,"votes":529},"aka":["Liane, Jungle Goddess"],"released":1956},
     "lichterdergrossstadt": {"title":"LICHTER DER GROßSTADT","duration":87,"original":"CITY LIGHTS","imdb":{"id":"tt0021749","rating":8.5,"votes":219625},"aka":["City Lights"],"released":1931},
     "lieblingsmenschen": {"title":"Lieblingsmenschen","duration":108,"original":"Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir","year":2026,"imdb":{"id":"tt43598591","rating":7.7,"votes":267},"aka":["Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir"],"released":2026},
     "lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir": {"title":"Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir","duration":108,"year":2026,"imdb":{"id":"tt43598591","rating":7.7,"votes":267},"released":2026},
@@ -257,7 +257,7 @@
     "manhunterroterdrache": {"title":"Manhunter - Roter Drache","duration":119,"original":"Manhunter","year":1986,"imdb":{"id":"tt0091474","rating":7.2,"votes":94898},"aka":["Manhunter"],"released":1986},
     "maxbeckmanndeparture": {"title":"Max Beckmann - Departure","duration":97,"aka":["Max Beckmann"],"released":2013},
     "meinblinddatemitdemlebenmitaudiodeskription": {"title":"MEIN BLIND DATE MIT DEM LEBEN - mit Audiodeskription","duration":111,"imdb":{"id":"tt4299300","rating":7.1,"votes":6265},"aka":["My Blind Date with Life","Mein Blind Date mit dem Leben"],"released":2017},
-    "meinebrautunsereschwiegertochterundich": {"title":"Meine Braut, unsere Schwiegertochter und ich","duration":106,"original":"Focker-in-Law","year":2026},
+    "meinebrautunsereschwiegertochterundich": {"title":"Meine Braut, unsere Schwiegertochter und ich","duration":106,"original":"Focker-in-Law","year":2026,"imdb":{"id":"tt34966140","rating":6.3,"votes":9337},"aka":["Focker In-Law"],"released":2026},
     "meinefrauunsereschwiegertochterundich": {"title":"Meine Frau, unsere Schwiegertochter und ich","duration":106,"original":"Focker-in-Law","year":2026,"imdb":{"id":"tt34966140","rating":6.3,"votes":9337},"aka":["Focker In-Law"],"released":2026},
     "menschenohnemorgen": {"title":"Menschen ohne morgen","duration":82,"original":"LUDZIE BEZ JUTRA"},
     "metopera202627lafanciulladelwestgiacomopuccini": {"title":"Met Opera 2026-27: La Fanciulla del West - Giacomo Puccini","original":"MET 2026/27 Giacomo Puccini: La fanciulla del west","year":2026},
@@ -317,7 +317,7 @@
     "rbogotterdammerungroyaloperalive": {"title":"Rbo: Götterdämmerung (Royal Opera) - Live","duration":350},
     "refuge": {"title":"Refuge","imdb":{"id":"tt32810474","rating":4.5,"votes":574},"released":2026},
     "romeriadastagebuchmeinermutter": {"title":"Romería - Das Tagebuch meiner Mutter","duration":114,"original":"Romería","year":2026,"imdb":{"id":"tt32538648","rating":6.8,"votes":3803},"aka":["Romería"],"released":2025},
-    "rudolphmitderrotennasecan1998": {"title":"Rudolph mit der Roten Nase (Can 1998)","duration":83,"original":"Rudolph the Red-Nosed Reindeer: The Movie"},
+    "rudolphmitderrotennasecan1998": {"title":"Rudolph mit der Roten Nase (Can 1998)","duration":83,"original":"Rudolph the Red-Nosed Reindeer: The Movie","imdb":{"id":"tt0137201","rating":5.9,"votes":3656},"aka":["Rudolph the Red-Nosed Reindeer: The Movie"],"released":1998},
     "salzundwasser": {"title":"Salz und Wasser","duration":106,"year":2025,"released":2026},
     "schneeweisschenundrosenrot": {"title":"SCHNEEWEIßCHEN UND ROSENROT","duration":70,"imdb":{"id":"tt0210964","rating":6.6,"votes":565},"aka":["Snow White and Rose Red"],"released":1979},
     "schonebescherung": {"title":"Schöne Bescherung","duration":97,"original":"National Lampoon's Christmas Vacation","year":1990,"imdb":{"id":"tt0097958","rating":7.5,"votes":252387},"aka":["National Lampoon's Christmas Vacation"],"released":1989},

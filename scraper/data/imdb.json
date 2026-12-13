@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-13T04:00:59.327Z",
+ "ratingsUpdated": "2026-12-13T07:00:54.609Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -4407,7 +4407,7 @@
   "geschlossenegesellschaft": {
    "id": "tt0077606",
    "title": "Geschlossene Gesellschaft",
-   "seen": "2026-12-11",
+   "seen": "2026-12-13",
    "rating": 7.3,
    "votes": 101,
    "names": [
@@ -7431,6 +7431,18 @@
    ],
    "released": 1971
   },
+  "lianedasmadchenausdemurwald": {
+   "id": "tt0049437",
+   "title": "Liane, das Mädchen aus dem Urwald",
+   "names": [
+    "Liane, Jungle Goddess",
+    "Liane, das Mädchen aus dem Urwald"
+   ],
+   "released": 1956,
+   "seen": "2026-12-13",
+   "rating": 5.1,
+   "votes": 529
+  },
   "lichterdergrossstadt": {
    "id": "tt0021749",
    "title": "LICHTER DER GROßSTADT",
@@ -7932,6 +7944,13 @@
    "attempts": 2,
    "seen": "2026-11-01"
   },
+  "magazinfilmkunstundkulturinwinterhudehamburgsollgesundbleiben": {
+   "id": null,
+   "title": "MAGAZIN Filmkunst&Kultur in Winterhude – Hamburg soll gesund bleiben",
+   "checked": "2026-12-13",
+   "attempts": 1,
+   "seen": "2026-12-13"
+  },
   "magazinfilmkunstundkulturinwinterhudeseenotretterinschwerersee": {
    "id": null,
    "title": "MAGAZIN Filmkunst&Kultur in Winterhude – Seenotretter in schwerer See",
@@ -8153,6 +8172,18 @@
    "seen": "2026-12-13",
    "rating": 7.1,
    "votes": 6265
+  },
+  "meinebrautunsereschwiegertochterundich": {
+   "id": "tt34966140",
+   "title": "Meine Braut, unsere Schwiegertochter und ich",
+   "year": 2026,
+   "names": [
+    "Focker In-Law"
+   ],
+   "released": 2026,
+   "seen": "2026-12-13",
+   "rating": 6.3,
+   "votes": 9337
   },
   "meinefrauunsereschwiegertochterundich": {
    "id": "tt34966140",
@@ -10831,6 +10862,17 @@
    "skip": true,
    "title": "The Royal Ballet 2026/27: Der Nussknacker",
    "seen": "2026-11-29"
+  },
+  "rudolphmitderrotennasecan1998": {
+   "id": "tt0137201",
+   "title": "Rudolph mit der Roten Nase (Can 1998)",
+   "names": [
+    "Rudolph the Red-Nosed Reindeer: The Movie"
+   ],
+   "released": 1998,
+   "seen": "2026-12-13",
+   "rating": 5.9,
+   "votes": 3656
   },
   "runner": {
    "id": "tt31349844",
@@ -13768,15 +13810,15 @@
   "wirdasorchester": {
    "id": "tt39183481",
    "title": "Wir, das Orchester",
-   "year": 2025,
-   "seen": "2026-12-13",
-   "rating": 7.2,
-   "votes": 101,
+   "year": 2026,
    "names": [
     "We are the Orchestra",
     "Nous l'orchestre"
    ],
-   "released": 2026
+   "released": 2026,
+   "seen": "2026-12-13",
+   "rating": 7.2,
+   "votes": 101
   },
   "wirdiewolfs": {
    "id": "tt37211795",
