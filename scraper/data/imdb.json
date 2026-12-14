@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-14T00:00:53.719Z",
+ "ratingsUpdated": "2026-12-14T07:00:54.264Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -918,6 +918,18 @@
     "The Rocky Horror Picture Show: Let's Do the Time Warp Again"
    ],
    "released": 2016
+  },
+  "autokraten": {
+   "id": "tt48118405",
+   "title": "Autokraten",
+   "year": 2026,
+   "names": [
+    "Autokraten"
+   ],
+   "released": 2026,
+   "seen": "2026-12-14",
+   "rating": 4.8,
+   "votes": 6
   },
   "avengersdoomsday": {
    "id": null,

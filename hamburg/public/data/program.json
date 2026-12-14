@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:00:57.366Z",
+  "generatedAt": "2026-12-14T07:02:42.000Z",
   "days": ["2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":20},
@@ -65,7 +65,7 @@
     "aufdemwegzurschule": {"title":"Auf dem Weg zur Schule","duration":81,"original":"Sur le chemin de l'école","year":2013,"imdb":{"id":"tt3013258","rating":7.3,"votes":1399},"aka":["On the Way to School","Sur le chemin de l'école"],"released":2013},
     "aufdersuchenachderweihnachtswerkstatt": {"title":"Auf der Suche nach der Weihnachtswerkstatt","duration":72,"original":"Julenissens verksted","year":2026,"imdb":{"id":"tt41475646","rating":6.7,"votes":78},"aka":["Santa's Workshop","Julenissens verksted"],"released":2026},
     "ausgerechnetwolkenkratzer": {"title":"Ausgerechnet Wolkenkratzer!","duration":70,"original":"SAFETY LAST","imdb":{"id":"tt0014429","rating":8.1,"votes":25349},"aka":["Safety Last!"],"released":1923},
-    "autokraten": {"title":"Autokraten","duration":103,"year":2026},
+    "autokraten": {"title":"Autokraten","duration":103,"year":2026,"released":2026},
     "avengersdoomsday": {"title":"Avengers: Doomsday","duration":150,"year":2026},
     "avengersdoomsdayenglisch": {"title":"AVENGERS: DOOMSDAY - englisch","duration":150},
     "avengersdoomsdaymegasound": {"title":"Avengers: Doomsday - Mega Sound","duration":150},
