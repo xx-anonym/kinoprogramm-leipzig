@@ -1679,7 +1679,7 @@
   "brunellodersanftevisionar": {
    "id": "tt37107071",
    "title": "Brunello: Der sanfte Visionär",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "rating": 6.8,
    "votes": 142,
    "names": [
@@ -1935,7 +1935,7 @@
     "Carrie"
    ],
    "released": 1976,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "rating": 7.4,
    "votes": 239794
   },
@@ -3252,7 +3252,7 @@
    "id": "tt38773219",
    "title": "Ebenezer - Eine Weihnachtsge",
    "year": 2026,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "rating": 7.2,
    "votes": 22970,
    "names": [
@@ -3754,6 +3754,13 @@
    "attempts": 1,
    "seen": "2026-12-14"
   },
+  "exilshanghaiteil2": {
+   "id": null,
+   "title": "Exil Shanghai Teil 2",
+   "checked": "2026-12-14",
+   "attempts": 1,
+   "seen": "2026-12-14"
+  },
   "extrawurst": {
    "id": "tt36586751",
    "title": "Extrawurst",
@@ -3949,7 +3956,7 @@
    "id": "tt46666063",
    "title": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
    "year": 2026,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "rating": 4.6,
    "votes": 41,
    "names": [
@@ -7579,9 +7586,9 @@
   "lieblingsmenschendieaussergewohnlichefreundschaft": {
    "id": null,
    "title": "Lieblingsmenschen – Die außergewöhnliche Freundschaft.",
-   "checked": "2026-12-07",
-   "attempts": 2,
-   "seen": "2026-12-13"
+   "checked": "2026-12-14",
+   "attempts": 3,
+   "seen": "2026-12-14"
   },
   "lieblingsmenschendieaussergewohnlichefreundschaftstrickkino": {
    "id": null,
@@ -8504,7 +8511,7 @@
    "title": "The Miracle Club Strickkino",
    "checked": "2026-12-10",
    "attempts": 1,
-   "seen": "2026-12-13"
+   "seen": "2026-12-14"
   },
   "misanthropenationaltheatrelive2026": {
    "id": null,
