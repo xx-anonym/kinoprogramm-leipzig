@@ -588,11 +588,25 @@
    "attempts": 2,
    "seen": "2026-11-29"
   },
+  "angrybirds3": {
+   "id": null,
+   "title": "Angry Birds 3",
+   "checked": "2026-12-14",
+   "attempts": 1,
+   "seen": "2026-12-14"
+  },
   "angrybirds3derfilm": {
    "id": null,
    "title": "Angry Birds 3 - Der Film",
    "checked": "2026-12-14",
    "attempts": 3,
+   "seen": "2026-12-14"
+  },
+  "angrybirds3vorpremiere": {
+   "id": null,
+   "title": "ANGRY BIRDS 3 - Vorpremiere",
+   "checked": "2026-12-14",
+   "attempts": 1,
    "seen": "2026-12-14"
   },
   "animationskurzfilme": {
