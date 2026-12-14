@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:01:04.436Z",
+  "generatedAt": "2026-12-14T01:08:08.749Z",
   "days": ["2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":20},
@@ -205,7 +205,7 @@
     "hypno": {"title":"Hypno","duration":90,"original":"NIGHT OF THE EAGLE","imdb":{"id":"tt0056279","rating":6.9,"votes":5149},"aka":["Night of the Eagle"],"released":1962},
     "iammartinparr": {"title":"I Am Martin Parr","duration":70,"year":2024,"imdb":{"id":"tt33985496","rating":7.2,"votes":334},"released":2024},
     "iplayrocky": {"title":"I Play Rocky","duration":128,"year":2026,"imdb":{"id":"tt11995650","rating":8.2,"votes":20255},"released":2026},
-    "iceageamsiedepunkt": {"title":"Ice Age: Am Siedepunkt","duration":103,"original":"Ice Age: Boiling Point","year":2026},
+    "iceageamsiedepunkt": {"title":"Ice Age: Am Siedepunkt","duration":88,"original":"Ice Age: Boiling Point","year":2026},
     "iconicmovie": {"title":"Iconic Movie","original":"ICONIC","imdb":{"id":"tt31565932","rating":4.1,"votes":588},"aka":["Iconic"],"released":2024},
     "imaginepeace": {"title":"Imagine Peace","duration":95},
     "ineinemlandvorunsererzeit": {"title":"In einem Land vor unserer Zeit","duration":68,"imdb":{"id":"tt0095489","rating":7.4,"votes":109404},"aka":["The Land Before Time"],"released":1988},
