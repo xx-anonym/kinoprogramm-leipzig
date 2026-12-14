@@ -3132,6 +3132,13 @@
    "title": "DUNE: PART THREE Early Fan Preview",
    "seen": "2026-12-14"
   },
+  "dunepartthreeenglischefassung": {
+   "id": null,
+   "title": "DUNE: PART THREE - englische Fassung",
+   "checked": "2026-12-14",
+   "attempts": 1,
+   "seen": "2026-12-14"
+  },
   "dunepartthreeimax": {
    "id": null,
    "title": "Dune: Part Three (Imax)",
@@ -4649,7 +4656,7 @@
    "id": "tt2709692",
    "title": "Der Grinch",
    "year": 2018,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "rating": 6.4,
    "votes": 118373,
    "names": [
