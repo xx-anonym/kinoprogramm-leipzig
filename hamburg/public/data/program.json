@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T21:02:44.492Z",
+  "generatedAt": "2026-12-14T22:01:06.864Z",
   "days": ["2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":39},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":48},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":47},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":9},
@@ -410,7 +410,6 @@
     {"cinema":"burgkino","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-14","time":"20:15","screen":"Saal 3","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3742164994&bgswitch=false&resize=false"},
     {"cinema":"beluga","film":"perfekteurlaub","date":"2026-12-14","time":"20:30","screen":"Kino 3","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3740700692&bgswitch=false&resize=false"},
     {"cinema":"beluga","film":"violentnight2einetodlichebescherung","date":"2026-12-14","time":"20:30","screen":"Kino 5 - Lounge","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3740700716&bgswitch=false&resize=false"},
-    {"cinema":"abaton","film":"festlander","date":"2026-12-14","time":"22:10","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/597606"},
     {"cinema":"abaton","film":"ladybird","date":"2026-12-15","time":"09:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596388"},
     {"cinema":"abaton","film":"arcoeinefantastischereise","date":"2026-12-15","time":"10:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596392"},
     {"cinema":"abaton","film":"kevinalleinzuhaus","date":"2026-12-15","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598209"},
