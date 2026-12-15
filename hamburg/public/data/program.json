@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T10:01:01.051Z",
+  "generatedAt": "2026-12-15T11:01:09.711Z",
   "days": ["2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":39},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":143},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":141},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":2},
@@ -91,7 +91,7 @@
     "boundderweihnachtsstern": {"title":"Bo und der Weihnachtsstern","duration":86,"original":"The Star","year":2017,"imdb":{"id":"tt4587656","rating":6.3,"votes":11167},"aka":["The Star"],"released":2017},
     "brokenenglish": {"title":"Broken English","duration":99,"imdb":{"id":"tt37660889","rating":7.3,"votes":453},"released":2025},
     "brunoderjungekreisky": {"title":"Bruno - Der junge Kreisky","duration":118,"year":2017,"imdb":{"id":"tt36472663","rating":6.7,"votes":96},"released":2026},
-    "btsworldtourariranginjakartaliveviewing": {"title":"Bts World Tour 'Arirang' in Jakarta: Live Viewing","original":"BTS WORLD TOUR [ARIRANG] in Jakarta"},
+    "btsworldtourariranginjakartaliveviewing": {"title":"Bts World Tour 'Arirang' in Jakarta: Live Viewing","duration":195,"original":"BTS WORLD TOUR [ARIRANG] in Jakarta","year":2026},
     "callmequeen": {"title":"Call Me Queen","duration":105,"year":2026,"imdb":{"id":"tt10499972","rating":7.7,"votes":36},"released":2026},
     "carriedessatansjungstetochter": {"title":"Carrie - Des Satans jüngste Tochter","duration":94,"original":"Carrie","year":1976,"imdb":{"id":"tt0074285","rating":7.4,"votes":239820},"aka":["Carrie"],"released":1976},
     "charliestaubtmillionenab": {"title":"Charlie Staubt Millionen ab","duration":95,"original":"THE ITALIAN JOB","imdb":{"id":"tt0064505","rating":7.2,"votes":55997},"aka":["The Italian Job"],"released":1969},
@@ -330,7 +330,6 @@
     "biglebowski": {"title":"The Big Lebowski","duration":117,"imdb":{"id":"tt0118715","rating":8.1,"votes":929781},"released":1998},
     "circle": {"title":"The Circle","duration":109,"year":2017,"imdb":{"id":"tt4287320","rating":5.4,"votes":106696},"released":2017},
     "devilwearsdrag": {"title":"The Devil Wears Drag","duration":228,"original":"THE DEVIL WEARS PRADA"},
-    "hateugive": {"title":"The Hate U Give","duration":133,"year":2019,"imdb":{"id":"tt5580266","rating":7.5,"votes":44532},"released":2018},
     "hudsuckerproxy": {"title":"The Hudsucker Proxy","duration":111,"year":1994,"imdb":{"id":"tt0110074","rating":7.2,"votes":91384},"released":1994},
     "lastunicorn": {"title":"The Last Unicorn","duration":90,"imdb":{"id":"tt0084237","rating":7.3,"votes":34094},"released":1982},
     "lostboys": {"title":"The Lost Boys","duration":97,"imdb":{"id":"tt0093437","rating":7.2,"votes":182846},"released":1987},
@@ -352,7 +351,6 @@
     "violentnighteinetodlichebescherung": {"title":"Violent Night - Eine Tödliche Bescherung","duration":111,"original":"Violent Night 2","year":2026,"imdb":{"id":"tt12003946","rating":6.7,"votes":127050},"aka":["Violent Night"],"released":2022},
     "violentnight2einetodlichebescherung": {"title":"Violent Night 2 - Eine tödliche Bescherung","duration":111,"imdb":{"id":"tt32432428","rating":6.4,"votes":4605},"aka":["Violent Night 2"],"released":2026},
     "washabenwirgelacht": {"title":"Was haben wir gelacht","duration":98,"year":2026,"imdb":{"id":"tt43509005","rating":7.2,"votes":229},"released":2026},
-    "wasistschonnormal": {"title":"Was ist schon normal?","duration":98,"original":"Un p'tit truc en plus","year":2024,"imdb":{"id":"tt30795948","rating":6.9,"votes":7251},"aka":["A Little Something Extra","Un p'tit truc en plus"],"released":2024},
     "weareallstrangers": {"title":"We Are All Strangers","duration":157,"original":"我们不是陌生人","year":2026,"imdb":{"id":"tt13848364","rating":7.1,"votes":257},"aka":["Wo men bu shi mo sheng ren"],"released":2026},
     "weihnachtendertiere": {"title":"Weihnachten der Tiere","duration":68,"original":"Le Grand Noël des animaux","year":2024,"imdb":{"id":"tt33077003","rating":6.7,"votes":135},"aka":["Animal Tales of Christmas Magic","Le grand Noël des animaux"],"released":2024},
     "weilesdichgibt": {"title":"Weil es dich gibt","duration":91,"original":"Serendipity","imdb":{"id":"tt0240890","rating":6.9,"votes":134383},"aka":["Serendipity"],"released":2001},
@@ -374,8 +372,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"wasistschonnormal","date":"2026-12-15","time":"11:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596399"},
-    {"cinema":"abaton","film":"hateugive","date":"2026-12-15","time":"12:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596402"},
     {"cinema":"abaton","film":"odyssee","date":"2026-12-15","time":"12:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596408"},
     {"cinema":"cinemaxx-dammtor","film":"regenbogenfisch","date":"2026-12-15","time":"13:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001674/45117"},
     {"cinema":"cinemaxx-dammtor","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-15","time":"13:30","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001593/45062"},
