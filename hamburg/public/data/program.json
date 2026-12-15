@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T09:01:14.872Z",
+  "generatedAt": "2026-12-15T10:01:01.051Z",
   "days": ["2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":39},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":144},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":143},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":2},
@@ -36,7 +36,7 @@
     {"id":"daskino","name":"Das Kino Neu Wulmstorf","address":"Hauptstraße 32, 21629 Neu Wulmstorf","location":[53.4643,9.7997],"website":"https://www.service-kino.de/","source":"kinoheld.de","status":"ok","shows":36},
     {"id":"spectrum","name":"Spectrum Norderstedt","address":"Rathausallee 72, 22846 Norderstedt","location":[53.7076,9.9904],"website":"https://norderstedt.cinemotion-kino.de/","source":"kinoheld.de","status":"ok","shows":109},
     {"id":"beluga","name":"Beluga Kino","address":"Güttloh 1-5, 25451 Quickborn","location":[53.7214,9.9013],"website":"https://www.beluga-kino.de/","source":"cinetixx.de","status":"ok","shows":231},
-    {"id":"cinestar-stade","name":"CineStar Stade","address":"Kommandantendeich 1-3, 21680 Stade","location":[53.6021,9.4801],"website":"https://www.cinestar.de/kino-stade","source":"cinestar.de","status":"ok","shows":211},
+    {"id":"cinestar-stade","name":"CineStar Stade","address":"Kommandantendeich 1-3, 21680 Stade","location":[53.6021,9.4801],"website":"https://www.cinestar.de/kino-stade","source":"cinestar.de","status":"ok","shows":208},
     {"id":"burgkino","name":"Burg Kino Uetersen","address":"Marktstraße 24, 25436 Uetersen","location":[53.6833,9.6579],"website":"https://www.burgkino.de/","source":"cinetixx.de","status":"ok","shows":166},
     {"id":"cinemotion-winsen","name":"Cinemotion Winsen","address":"Nordertorstraße 6, 21423 Winsen (Luhe)","location":[53.3644,10.2085],"website":"https://winsen.cinemotion-kino.de/","source":"kinoheld.de","status":"ok","shows":102}
   ],
@@ -54,8 +54,8 @@
     "alraune": {"title":"Alraune","duration":100,"year":1930,"imdb":{"id":"tt0044344","rating":6,"votes":514},"aka":["Mandragore"],"released":1952},
     "alteliebe": {"title":"Alte Liebe","duration":111,"year":2026,"imdb":{"id":"tt44112686","rating":7.5,"votes":84},"released":2026},
     "amrum": {"title":"Amrum","duration":93,"year":2025,"imdb":{"id":"tt22507216","rating":7.2,"votes":5492},"released":2025},
-    "angrybirds3": {"title":"Angry Birds 3","duration":100},
-    "angrybirds3vorpremiere": {"title":"ANGRY BIRDS 3 - Vorpremiere","duration":100},
+    "angrybirds3": {"title":"Angry Birds 3","duration":98},
+    "angrybirds3vorpremiere": {"title":"ANGRY BIRDS 3 - Vorpremiere","duration":98},
     "animationskurzfilme": {"title":"Animationskurzfilme"},
     "archenora": {"title":"Arche Nora","duration":84,"imdb":{"id":"tt0040110","rating":7.5,"votes":28},"released":1948},
     "arizonajunior": {"title":"Arizona Junior","duration":90,"original":"Raising Arizona","imdb":{"id":"tt0093822","rating":7.3,"votes":163305},"aka":["Raising Arizona"],"released":1987},
@@ -171,7 +171,6 @@
     "ebenezereineweihnachtsgeschichte": {"title":"Ebenezer: Eine Weihnachtsgeschichte","duration":116,"original":"Ebenezer","year":2026,"imdb":{"id":"tt38773219","rating":7.2,"votes":23187},"aka":["Ebenezer"],"released":2026},
     "einbusvollerleben": {"title":"Ein Bus voller Leben","duration":89,"original":"Ein Leben lang","year":2026,"imdb":{"id":"tt27110882","rating":5.9,"votes":290},"aka":["El bus de la vida"],"released":2024},
     "einfastperfekterantrag": {"title":"Ein Fast perfekter Antrag","duration":105,"imdb":{"id":"tt39291213","rating":5.8,"votes":184},"released":2026},
-    "einjungenamensweihnacht": {"title":"Ein Junge namens Weihnacht","duration":104,"imdb":{"id":"tt10187208","rating":6.7,"votes":32080},"aka":["A Boy Called Christmas"],"released":2021},
     "einnobodygegenputin": {"title":"Ein Nobody gegen Putin","duration":90,"original":"Mr. Nobody mod Putin","year":2026,"imdb":{"id":"tt34965515","rating":7.3,"votes":14020},"aka":["Mr. Nobody Against Putin"],"released":2025},
     "eintalentfursmorden": {"title":"Ein Talent fürs Morden","duration":105,"original":"A Talent for Murder","year":2026,"imdb":{"id":"tt14129116","rating":6.2,"votes":4000},"aka":["A Talent for Murder"],"released":2026},
     "emilunddiedetektive": {"title":"Emil und die Detektive","duration":100,"year":2026,"imdb":{"id":"tt39381622","rating":7.1,"votes":98},"released":2026},
@@ -375,10 +374,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"kevinalleinzuhaus","date":"2026-12-15","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598209"},
-    {"cinema":"cinestar-stade","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-15","time":"10:30","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118490"},
-    {"cinema":"cinestar-stade","film":"einjungenamensweihnacht","date":"2026-12-15","time":"10:30","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118452"},
-    {"cinema":"cinestar-stade","film":"heimsuchungeinejahrhundertgeschichte","date":"2026-12-15","time":"10:30","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118497"},
     {"cinema":"abaton","film":"wasistschonnormal","date":"2026-12-15","time":"11:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596399"},
     {"cinema":"abaton","film":"hateugive","date":"2026-12-15","time":"12:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596402"},
     {"cinema":"abaton","film":"odyssee","date":"2026-12-15","time":"12:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596408"},
