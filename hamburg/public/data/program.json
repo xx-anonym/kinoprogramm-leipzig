@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T08:01:04.372Z",
+  "generatedAt": "2026-12-15T09:01:14.872Z",
   "days": ["2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":39},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":146},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":144},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":23},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":2},
@@ -58,7 +58,6 @@
     "angrybirds3vorpremiere": {"title":"ANGRY BIRDS 3 - Vorpremiere","duration":100},
     "animationskurzfilme": {"title":"Animationskurzfilme"},
     "archenora": {"title":"Arche Nora","duration":84,"imdb":{"id":"tt0040110","rating":7.5,"votes":28},"released":1948},
-    "arcoeinefantastischereise": {"title":"Arco - Eine fantastische Reise ...","duration":88,"original":"Arco","year":2025,"imdb":{"id":"tt14883538","rating":7.2,"votes":10022},"aka":["Arco"],"released":2025},
     "arizonajunior": {"title":"Arizona Junior","duration":90,"original":"Raising Arizona","imdb":{"id":"tt0093822","rating":7.3,"votes":163305},"aka":["Raising Arizona"],"released":1987},
     "asterixdergallierdasgrosseasterixkinofestival": {"title":"Asterix der Gallier: Das Grosse Asterix Kino-Festival","duration":68,"original":"Astérix le Gaulois","year":1967},
     "asterixerobertromdasgrosseasterixkinofestival": {"title":"Asterix erobert Rom: Das Grosse Asterix Kino-Festival","duration":82,"original":"Les 12 travaux d'Astérix","year":1976},
@@ -231,7 +230,6 @@
     "krampus": {"title":"Krampus","duration":98,"imdb":{"id":"tt3850590","rating":6.2,"votes":97750},"released":2015},
     "labolanegra": {"title":"La Bola negra","duration":160,"year":2026,"imdb":{"id":"tt35511966","rating":8.1,"votes":22751},"released":2026},
     "lafanciulladelwestpuccinimet202627": {"title":"La fanciulla del west - Puccini (MET 2026/27)","duration":195,"original":"The Metropolitan Opera: La Fanciulla del West"},
-    "ladybird": {"title":"Lady Bird","duration":95,"year":2018,"imdb":{"id":"tt4925292","rating":7.4,"votes":372058},"released":2017},
     "leaningintothewindandygoldsworthy": {"title":"Leaning Into the Wind - Andy Goldsworthy","duration":90,"imdb":{"id":"tt6263828","rating":7,"votes":509},"aka":["Leaning Into The Wind"],"released":2017},
     "lebewohlmeinekonkubine": {"title":"Lebewohl, meine Konkubine","duration":171,"original":"霸王别姬","year":1993,"imdb":{"id":"tt0106332","rating":8.1,"votes":38155},"aka":["Farewell My Concubine","Ba wang bie ji"],"released":1993},
     "leicaeinjahrhundertinbildern": {"title":"Leica - Ein Jahrhundert in Bildern","duration":60,"original":"Strawalde","year":2021,"imdb":{"id":"tt42411549","rating":7.3,"votes":30},"aka":["Leica: A Century of Vision"],"released":2026},
@@ -377,8 +375,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"ladybird","date":"2026-12-15","time":"09:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596388"},
-    {"cinema":"abaton","film":"arcoeinefantastischereise","date":"2026-12-15","time":"10:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596392"},
     {"cinema":"abaton","film":"kevinalleinzuhaus","date":"2026-12-15","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598209"},
     {"cinema":"cinestar-stade","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-15","time":"10:30","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118490"},
     {"cinema":"cinestar-stade","film":"einjungenamensweihnacht","date":"2026-12-15","time":"10:30","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118452"},
