@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:00:55.627Z",
+  "generatedAt": "2026-12-15T12:00:54.640Z",
   "days": ["2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":101},
@@ -83,7 +83,6 @@
     "heimsuchungeinejahrhundertgeschichte": {"title":"Heimsuchung - Eine Jahrhundertgeschichte","duration":121,"imdb":{"id":"tt38805050","rating":6.6,"votes":447},"aka":["Visitation","Heimsuchung"],"released":2026},
     "heleneweigelrevolutionarinimrampenlicht": {"title":"Helene Weigel - Revolutionärin im Rampenlicht","duration":107,"released":2026},
     "hokum": {"title":"Hokum","duration":107,"imdb":{"id":"tt35672862","rating":6.6,"votes":83924},"released":2026},
-    "holywooddustdaslebenderheiligenbaume": {"title":"Holy Wood Dust - Das Leben der Heiligen Bäume","duration":104,"imdb":{"id":"tt39567879","rating":6.6,"votes":31},"aka":["Holy Wood Dust"],"released":2026},
     "iplayrocky": {"title":"I Play Rocky","duration":128,"year":2026,"imdb":{"id":"tt11995650","rating":8.2,"votes":20842},"released":2026},
     "iceageamsiedepunkt": {"title":"Ice Age: Am Siedepunkt"},
     "ink": {"title":"Ink","duration":116,"imdb":{"id":"tt1071804","rating":6.8,"votes":23035},"released":2009},
@@ -146,6 +145,7 @@
     "violentnighteinetodlichebescherung": {"title":"Violent Night - Eine tödliche Bescherung","duration":111,"original":"Violent Night 2","year":2026,"imdb":{"id":"tt12003946","rating":6.7,"votes":127050},"aka":["Violent Night"],"released":2022},
     "washabenwirgelacht": {"title":"Was haben wir gelacht","duration":98,"imdb":{"id":"tt43509005","rating":7.2,"votes":229},"released":2026},
     "weareallstrangers": {"title":"We Are All Strangers","duration":157,"imdb":{"id":"tt13848364","rating":7.1,"votes":257},"aka":["Wo men bu shi mo sheng ren"],"released":2026},
+    "weihnachteninderschustergasse": {"title":"Weihnachten in der Schustergasse"},
     "werwulf": {"title":"Werwulf","duration":121},
     "wieverhext": {"title":"Wie verhext","duration":103,"original":"Hexed","year":2026,"imdb":{"id":"tt38077943","rating":6.6,"votes":5921},"aka":["Hexed"],"released":2026},
     "wienerbluestheloneliestmanintown": {"title":"Wiener Blues – The Loneliest Man in Town","imdb":{"id":"tt39382808","rating":7.3,"votes":277},"aka":["The Loneliest Man in Town"],"released":2026},
@@ -159,7 +159,6 @@
     "zwischendenwelten": {"title":"Zwischen den Welten","duration":103,"imdb":{"id":"tt37427426","rating":5.6,"votes":44},"aka":["Hijamat"],"released":2026}
   },
   "shows": [
-    {"cinema":"passage","film":"holywooddustdaslebenderheiligenbaume","date":"2026-12-15","time":"13:00","screen":"Universum","url":"https://www.passage-kinos.de/holy-wood-dust-das-leben-der-heiligen-baeume"},
     {"cinema":"passage","film":"wieverhext","date":"2026-12-15","time":"13:15","screen":"Astoria","url":"https://www.passage-kinos.de/wie-verhext"},
     {"cinema":"cinestar","film":"wildwood","date":"2026-12-15","time":"13:30","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186403"},
     {"cinema":"kinobar","film":"labolanegra","date":"2026-12-15","time":"13:30","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1627481494&showId=3737219197&bgswitch=false&resize=false"},
@@ -1168,6 +1167,7 @@
     {"cinema":"regina","film":"asterixunddaskonigreichnubien","date":"2026-12-23","time":"12:45","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1116882%26apos%3B"},
     {"cinema":"regina","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-23","time":"12:45","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1116849%26apos%3B"},
     {"cinema":"cinestar","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-23","time":"12:50","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186612"},
+    {"cinema":"passage","film":"weihnachteninderschustergasse","date":"2026-12-23","time":"13:00","screen":"Astoria","url":"https://www.passage-kinos.de/weihnachten-in-der-schustergasse"},
     {"cinema":"passage","film":"preisdeswiderstands","date":"2026-12-23","time":"13:15","screen":"Wintergarten","url":"https://www.passage-kinos.de/der-preis-des-widerstands"},
     {"cinema":"cinestar","film":"dunepartthree","date":"2026-12-23","time":"13:30","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=183550"},
     {"cinema":"regina","film":"dunepartthree","date":"2026-12-23","time":"13:30","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1116779%26apos%3B"},
