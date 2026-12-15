@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:03:00.012Z",
+  "generatedAt": "2026-12-15T08:01:04.372Z",
   "days": ["2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":39},
@@ -324,7 +324,7 @@
     "springsteendelivermefromnowhere": {"title":"Springsteen: Deliver Me From Nowhere","duration":120,"year":2025,"imdb":{"id":"tt31923069","rating":6.6,"votes":30274},"released":2025},
     "staatsschutz": {"title":"Staatsschutz","duration":113,"imdb":{"id":"tt39213126","rating":7.3,"votes":565},"aka":["Prosecution"],"released":2026},
     "starsderufagold": {"title":"Stars der Ufa - GOLD","duration":120,"original":"GOLD","imdb":{"id":"tt1800302","rating":6.7,"votes":75669},"aka":["Gold"],"released":2016},
-    "sterbenfuranfanger": {"title":"Sterben für Anfänger","imdb":{"id":"tt0795368","rating":7.3,"votes":129910},"aka":["Death at a Funeral"],"released":2007},
+    "sterbenfuranfanger": {"title":"Sterben für Anfänger","duration":92,"imdb":{"id":"tt0795368","rating":7.3,"votes":129910},"aka":["Death at a Funeral"],"released":2007},
     "sternbruckeforever": {"title":"Sternbrücke Forever","duration":98,"year":2026,"released":2026},
     "sublime": {"title":"Sublime","duration":90,"year":2025,"imdb":{"id":"tt0822858","rating":5.3,"votes":7237},"released":2007},
     "teenwolf": {"title":"Teen Wolf","duration":91,"imdb":{"id":"tt0090142","rating":6.1,"votes":67050},"released":1985},
