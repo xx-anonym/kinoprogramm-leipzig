@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T08:42:52.022Z",
+  "generatedAt": "2026-12-16T09:02:45.686Z",
   "days": ["2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":35},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":133},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":132},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":22},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":2},
@@ -94,7 +94,7 @@
     "callmequeen": {"title":"Call Me Queen","duration":105,"year":2026,"imdb":{"id":"tt10499972","rating":7.7,"votes":36},"released":2026},
     "carriedessatansjungstetochter": {"title":"Carrie - Des Satans jüngste Tochter","duration":94,"original":"Carrie","year":1976,"imdb":{"id":"tt0074285","rating":7.4,"votes":239866},"aka":["Carrie"],"released":1976},
     "charliestaubtmillionenab": {"title":"Charlie Staubt Millionen ab","duration":95,"original":"THE ITALIAN JOB","imdb":{"id":"tt0064505","rating":7.2,"votes":56018},"aka":["The Italian Job"],"released":1969},
-    "chihirosreiseinszauberland": {"title":"Chihiros Reise ins Zauberland","duration":125,"original":"千と千尋の神隠し","year":2003,"imdb":{"id":"tt0245429","rating":8.6,"votes":996951},"aka":["Spirited Away","Sen to Chihiro no kamikakushi"],"released":2001},
+    "chihirosreiseinszauberland": {"title":"Chihiros Reise ins Zauberland","duration":125,"original":"千と千尋の神隠し","imdb":{"id":"tt0245429","rating":8.6,"votes":996951},"aka":["Spirited Away","Sen to Chihiro no kamikakushi"],"released":2001},
     "chopineinesonateinparis": {"title":"Chopin - Eine Sonate in Paris","duration":114,"original":"CHOPIN, CHOPIN!","imdb":{"id":"tt33305572","rating":6.4,"votes":1134},"aka":["Chopin, Chopin!"],"released":2025},
     "cinelutt": {"title":"Cinelütt","duration":45},
     "clubkid": {"title":"Club Kid","duration":122,"year":2026,"imdb":{"id":"tt38058097","rating":8.1,"votes":7676},"released":2026},
@@ -371,7 +371,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"chihirosreiseinszauberland","date":"2026-12-16","time":"10:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596427"},
     {"cinema":"abaton","film":"circle","date":"2026-12-16","time":"10:10","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598280"},
     {"cinema":"savoy","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-16","time":"11:00","url":"https://savoy.premiumkino.de/vorstellung/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-und-amir/20261216/1100/hocth_1Zxl9PIVoe8dvC3VEruQYe7hVXiBc7tQOBDXs~"},
     {"cinema":"cinemaxx-wandsbek","film":"avengersdoomsday","date":"2026-12-16","time":"11:30","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1208/HO00001610/21772"},
