@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T08:01:10.369Z",
+  "generatedAt": "2026-12-16T08:42:52.022Z",
   "days": ["2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":35},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":134},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":133},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":22},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":2},
@@ -63,7 +63,6 @@
     "asterixerobertromdasgrosseasterixkinofestival": {"title":"Asterix erobert Rom: Das Grosse Asterix Kino-Festival","duration":82,"original":"Les 12 travaux d'Astérix","year":1976},
     "asterixunddaskonigreichnubien": {"title":"Asterix und das Königreich Nubien","duration":88,"original":"Astérix - Le Royaume de Nubie","year":2026,"imdb":{"id":"tt32243339","rating":6.5,"votes":368},"aka":["Asterix: The Kingdom of Nubia","Astérix: Le Royaume de Nubie"],"released":2026},
     "asterixundkleopatradasgrosseasterixkinofestival": {"title":"Asterix und Kleopatra: Das Grosse Asterix Kino - Festival","duration":72,"original":"Astérix et Cléopâtre","year":1968},
-    "aufdemwegzurschule": {"title":"Auf dem Weg zur Schule","duration":81,"original":"Sur le chemin de l'école","year":2013,"imdb":{"id":"tt3013258","rating":7.3,"votes":1399},"aka":["On the Way to School","Sur le chemin de l'école"],"released":2013},
     "aufdersuchenachderweihnachtswerkstatt": {"title":"Auf der Suche nach der Weihnachtswerkstatt","duration":75,"original":"Julenissens verksted","year":2026,"imdb":{"id":"tt41475646","rating":6.5,"votes":88},"aka":["Santa's Workshop","Julenissens verksted"],"released":2026},
     "ausgerechnetwolkenkratzer": {"title":"Ausgerechnet Wolkenkratzer!","duration":70,"original":"SAFETY LAST","imdb":{"id":"tt0014429","rating":8.1,"votes":25356},"aka":["Safety Last!"],"released":1923},
     "autokraten": {"title":"Autokraten","duration":103,"year":2026,"released":2026},
@@ -372,7 +371,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"aufdemwegzurschule","date":"2026-12-16","time":"09:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596422"},
     {"cinema":"abaton","film":"chihirosreiseinszauberland","date":"2026-12-16","time":"10:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596427"},
     {"cinema":"abaton","film":"circle","date":"2026-12-16","time":"10:10","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598280"},
     {"cinema":"savoy","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-16","time":"11:00","url":"https://savoy.premiumkino.de/vorstellung/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-und-amir/20261216/1100/hocth_1Zxl9PIVoe8dvC3VEruQYe7hVXiBc7tQOBDXs~"},
