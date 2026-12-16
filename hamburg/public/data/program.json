@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:01:16.942Z",
+  "generatedAt": "2026-12-16T03:02:57.540Z",
   "days": ["2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":35},
@@ -53,7 +53,7 @@
     "alpenfilmfestival2026": {"title":"Alpen Film Festival 2026","original":"How I Started A Film Festival","year":2026},
     "alraune": {"title":"Alraune","duration":100,"year":1930,"imdb":{"id":"tt0044344","rating":6,"votes":514},"aka":["Mandragore"],"released":1952},
     "alteliebe": {"title":"Alte Liebe","duration":111,"year":2026,"imdb":{"id":"tt44112686","rating":7.5,"votes":84},"released":2026},
-    "alterweissermann": {"title":"Alter weißer Mann","duration":114,"year":2024},
+    "alterweissermann": {"title":"Alter weißer Mann","duration":114,"year":2024,"imdb":{"id":"tt32216008","rating":6.1,"votes":1450},"released":2024},
     "amrum": {"title":"Amrum","duration":93,"year":2025,"imdb":{"id":"tt22507216","rating":7.2,"votes":5492},"released":2025},
     "angrybirds3": {"title":"Angry Birds 3","duration":98},
     "angrybirds3vorpremiere": {"title":"ANGRY BIRDS 3 - Vorpremiere","duration":98},

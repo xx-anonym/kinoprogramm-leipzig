@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-16T00:00:53.256Z",
+ "ratingsUpdated": "2026-12-16T03:00:58.213Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -434,6 +434,18 @@
     "Die Ältern"
    ],
    "released": 2026
+  },
+  "alterweissermann": {
+   "id": "tt32216008",
+   "title": "Alter weißer Mann",
+   "year": 2024,
+   "names": [
+    "Alter weißer Mann"
+   ],
+   "released": 2024,
+   "seen": "2026-12-16",
+   "rating": 6.1,
+   "votes": 1450
   },
   "amadeo": {
    "id": "tt11143850",
