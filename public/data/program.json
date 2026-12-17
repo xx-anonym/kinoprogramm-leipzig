@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T05:00:56.298Z",
+  "generatedAt": "2026-12-17T06:01:02.912Z",
   "days": ["2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24"],
   "cinemas": [
-    {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":214},
+    {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":215},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":299},
     {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":329},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":182},
@@ -774,6 +774,7 @@
     {"cinema":"cinestar","film":"violentnighteinetodlichebescherung","date":"2026-12-20","time":"22:55","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186618"},
     {"cinema":"cinestar","film":"dunepartthree","date":"2026-12-20","time":"23:10","extras":["IMAX"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=183505"},
     {"cinema":"cinestar","film":"othermommy","date":"2026-12-20","time":"23:20","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186607"},
+    {"cinema":"cineplex","film":"asterixunddaskonigreichnubien","date":"2026-12-21","time":"10:00","url":"https://tickets.cineplex.de/checkout/356/31BE3000023GNEIPFB"},
     {"cinema":"cineplex","film":"wieverhext","date":"2026-12-21","time":"10:00","url":"https://tickets.cineplex.de/checkout/356/59312C00023FWBXJYB"},
     {"cinema":"kinobar","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-21","time":"12:00","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1627481494&showId=3739215255&bgswitch=false&resize=false"},
     {"cinema":"cinestar","film":"dunepartthree","date":"2026-12-21","time":"12:10","extras":["IMAX"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=183521"},
