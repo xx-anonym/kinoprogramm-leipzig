@@ -11770,10 +11770,17 @@
   },
   "spidermanbrandnewbrandnewday": {
    "id": null,
-   "title": "Spider-Man: (Brand New) Brand New Day",
-   "checked": "2026-11-19",
+   "title": "Spider-man: (Brand New) Brand New Day",
+   "checked": "2026-12-17",
+   "attempts": 2,
+   "seen": "2026-12-17"
+  },
+  "spidermanbrandnewbrandnewdaymegasound": {
+   "id": null,
+   "title": "Spider-man: (Brand New) Brand New Day - Mega Sound",
+   "checked": "2026-12-17",
    "attempts": 1,
-   "seen": "2026-11-25"
+   "seen": "2026-12-17"
   },
   "spidermanbrandnewday": {
    "id": "tt22084616",
@@ -13748,6 +13755,13 @@
    "seen": "2026-12-17",
    "rating": 8.1,
    "votes": 89
+  },
+  "witchontheholynightanimenights2027": {
+   "id": null,
+   "title": "Witch on the Holy Night - Anime Nights 2027",
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "seen": "2026-12-17"
   },
   "withmyopenlungs": {
    "id": null,
