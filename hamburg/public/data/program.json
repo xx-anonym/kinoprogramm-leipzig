@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:01:07.187Z",
+  "generatedAt": "2026-12-17T03:02:50.175Z",
   "days": ["2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":31},
@@ -34,7 +34,7 @@
     {"id":"cineplex-elmshorn","name":"Cineplex Elmshorn","address":"Kurt-Wagener-Straße 2, 25337 Elmshorn","location":[53.7461,9.6963],"website":"https://www.cineplex.de/elmshorn/","source":"kinoheld.de","status":"ok","shows":144},
     {"id":"kts-geesthacht","name":"Kleines Theater Schillerstraße","address":"Schillerstraße 33, 21502 Geesthacht","location":[53.4332,10.3725],"website":"https://www.kts-geesthacht.de/","source":"kinoheld.de","status":"ok","shows":51},
     {"id":"daskino","name":"Das Kino Neu Wulmstorf","address":"Hauptstraße 32, 21629 Neu Wulmstorf","location":[53.4643,9.7997],"website":"https://www.service-kino.de/","source":"kinoheld.de","status":"ok","shows":34},
-    {"id":"spectrum","name":"Spectrum Norderstedt","address":"Rathausallee 72, 22846 Norderstedt","location":[53.7076,9.9904],"website":"https://norderstedt.cinemotion-kino.de/","source":"kinoheld.de","status":"ok","shows":90},
+    {"id":"spectrum","name":"Spectrum Norderstedt","address":"Rathausallee 72, 22846 Norderstedt","location":[53.7076,9.9904],"website":"https://norderstedt.cinemotion-kino.de/","source":"kinoheld.de","status":"ok","shows":91},
     {"id":"beluga","name":"Beluga Kino","address":"Güttloh 1-5, 25451 Quickborn","location":[53.7214,9.9013],"website":"https://www.beluga-kino.de/","source":"cinetixx.de","status":"ok","shows":193},
     {"id":"cinestar-stade","name":"CineStar Stade","address":"Kommandantendeich 1-3, 21680 Stade","location":[53.6021,9.4801],"website":"https://www.cinestar.de/kino-stade","source":"cinestar.de","status":"ok","shows":178},
     {"id":"burgkino","name":"Burg Kino Uetersen","address":"Marktstraße 24, 25436 Uetersen","location":[53.6833,9.6579],"website":"https://www.burgkino.de/","source":"cinetixx.de","status":"ok","shows":139},
@@ -354,7 +354,7 @@
     "williweitzelundwovontraumstdu": {"title":"Willi Weitzel – Und wovon träumst Du?","duration":91,"original":"Fatso","imdb":{"id":"tt1145446","rating":5.6,"votes":4672},"aka":["Fatso"],"released":2008},
     "winterabenteuermitpetterssonundfindus": {"title":"Winterabenteuer mit Pettersson und Findus"},
     "wirdasorchester": {"title":"Wir, das Orchester","duration":90,"original":"Nous l'Orchestre","year":2026,"imdb":{"id":"tt39183481","rating":7.2,"votes":101},"aka":["We are the Orchestra","Nous l'orchestre"],"released":2026},
-    "witchontheholynight": {"title":"Witch On The Holy Night","duration":130,"original":"魔法使いの夜","year":2024,"imdb":{"id":"tt31970593","rating":8.1,"votes":89},"aka":["Mahôtsukai no Yoru"],"released":2026},
+    "witchontheholynight": {"title":"Witch on the Holy Night","duration":130,"original":"魔法使いの夜","year":2024,"imdb":{"id":"tt31970593","rating":8.1,"votes":89},"aka":["Mahôtsukai no Yoru"],"released":2026},
     "wohinmitmir": {"title":"Wohin mit mir?","duration":79,"year":2025},
     "wunder": {"title":"Wunder","duration":113,"original":"Wonder","year":2017,"imdb":{"id":"tt2543472","rating":7.9,"votes":201335},"aka":["Wonder"],"released":2017},
     "youcanseeeverything": {"title":"You Can See Everything","duration":174,"year":2026,"imdb":{"id":"tt45368240","rating":8.6,"votes":91606},"released":2026},
@@ -3830,6 +3830,7 @@
     {"cinema":"cineplex-elmshorn","film":"witchontheholynight","date":"2027-01-26","time":"19:30","url":"https://tickets.cineplex.de/checkout/396/4A502C00023FWBXJYB"},
     {"cinema":"burgkino","film":"vermiglioital","date":"2027-01-26","time":"19:45","version":"OmU","label":"Fredmsprachenkino","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3550002523&bgswitch=false&resize=false"},
     {"cinema":"bmovie","film":"dearbeautifulbeloved","date":"2027-01-26","time":"20:00","url":"http://www.b-movie.de/"},
+    {"cinema":"spectrum","film":"witchontheholynight","date":"2027-01-26","time":"20:15","url":"https://www.kinoheld.de/kino/norderstedt/spectrum-kino-center-norderstedt/vorstellung/83481"},
     {"cinema":"studio","film":"biglebowski","date":"2027-01-26","time":"20:30","url":"https://www.kinoheld.de/kino/hamburg/studio-kino-hamburg/vorstellung/401583"},
     {"cinema":"metropolis","film":"teufeltragtprada","date":"2027-01-26","time":"21:15","url":"https://www.kinoheld.de/kino/hamburg/metropolis-kino/vorstellung/3746174971"},
     {"cinema":"cinestar-stade","film":"glennkilleinschafskrimi","date":"2027-01-27","time":"16:45","label":"Seniorenkino","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=117715"},
