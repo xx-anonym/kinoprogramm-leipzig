@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T21:00:56.548Z",
+  "generatedAt": "2026-12-17T22:00:59.957Z",
   "days": ["2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":193},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":269},
-    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":314},
+    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":313},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoheld.de (Ersatz – kinoleipzig.com nicht erreichbar)","status":"ok","shows":164},
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":132},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":51},
@@ -162,7 +162,6 @@
     {"cinema":"schauburg","film":"nurgetraumt","date":"2026-12-17","time":"19:45","url":"https://www.schauburg-leipzig.de/filmdetails/nur-getraeumt"},
     {"cinema":"schauburg","film":"wildhorsenine","date":"2026-12-17","time":"20:00","url":"https://www.schauburg-leipzig.de/filmdetails/wild-horse-nine"},
     {"cinema":"schaubuehne","film":"butterflyruckkehrnachgrancanaria","date":"2026-12-17","time":"20:30","version":"OmU","screen":"Grüner Salon","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1898834974&showId=3731569764&bgswitch=false&resize=false"},
-    {"cinema":"cinestar","film":"avengersdoomsday","date":"2026-12-17","time":"21:45","extras":["3D"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=183478"},
     {"cinema":"cinestar","film":"hadootaarabomeu","date":"2026-12-17","time":"22:45","version":"OmU","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186627"},
     {"cinema":"cinestar","film":"violentnighteinetodlichebescherung","date":"2026-12-17","time":"22:55","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186468"},
     {"cinema":"cinestar","film":"dunepartthree","date":"2026-12-17","time":"23:10","extras":["IMAX"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=183480"},
