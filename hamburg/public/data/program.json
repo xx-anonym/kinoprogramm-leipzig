@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T09:01:03.743Z",
+  "generatedAt": "2026-12-17T10:01:36.399Z",
   "days": ["2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":31},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":116},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":115},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":19},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":2},
@@ -359,7 +359,6 @@
     "zwischentagundtraum": {"title":"Zwischen Tag und Traum","duration":90}
   },
   "shows": [
-    {"cinema":"abaton","film":"emilunddiedetektive","date":"2026-12-17","time":"10:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598321"},
     {"cinema":"cinemaxx-wandsbek","film":"katermithut","date":"2026-12-17","time":"11:45","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1208/HO00001678/21866"},
     {"cinema":"cinemaxx-dammtor","film":"dunepartthree","date":"2026-12-17","time":"12:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001608/45536"},
     {"cinema":"cinemaxx-harburg","film":"dunepartthree","date":"2026-12-17","time":"12:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1207/HO00001608/30358"},
