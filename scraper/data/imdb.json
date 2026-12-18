@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-18T15:00:59.532Z",
+ "ratingsUpdated": "2026-12-18T17:00:59.318Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -3622,6 +3622,17 @@
    "skip": true,
    "title": "Eröffnungsprogramm Opera & Animation",
    "seen": "2026-11-06"
+  },
+  "etderausserirdische": {
+   "id": "tt0083866",
+   "title": "E.T. - Der Ausserirdische",
+   "names": [
+    "E.T. the Extra-Terrestrial"
+   ],
+   "released": 1982,
+   "seen": "2026-12-18",
+   "rating": 7.9,
+   "votes": 480912
   },
   "eternity": {
    "id": "tt1823684",
