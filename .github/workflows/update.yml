@@ -75,9 +75,17 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Kinoprogramm aktualisiert ($(TZ=Europe/Berlin date '+%d.%m.%Y %H:%M'))"
-          git pull --rebase
-          git push
-          echo "pushed=true" >> "$GITHUB_OUTPUT"
+          # Kurze Verbindungsaussetzer zu github.com sollen den Lauf nicht rot machen: bis zu 5 Versuche.
+          for i in 1 2 3 4 5; do
+            if git pull --rebase && git push; then
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "GitHub nicht erreichbar – neuer Versuch in $((i * 15)) s"
+            sleep $((i * 15))
+          done
+          exit 1
 
       # Mail an alle, die auf einen Film warten, der jetzt im Programm steht (api/alerts/notify).
       # Erst warten, bis Vercel das neue Programm ausliefert. Darf den Lauf nicht rot machen.
