@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:02:53.828Z",
+  "generatedAt": "2026-12-19T05:02:55.291Z",
   "days": ["2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":23},
@@ -442,7 +442,7 @@
     {"cinema":"city-buxtehude","film":"morgenfinduswirdswasgeben","date":"2026-12-19","time":"13:00","screen":"City 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=478350805&showId=3749166585&bgswitch=false&resize=false"},
     {"cinema":"beluga","film":"deluttenschietbuddelmorgenfinduswirdswasgeben","date":"2026-12-19","time":"13:00","screen":"Kino 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3746651976&bgswitch=false&resize=false"},
     {"cinema":"burgkino","film":"avengersdoomsday","date":"2026-12-19","time":"13:00","screen":"Stübchen","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3747898695&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"deluttenschietbuddelmorgenfinduswirdswasgeben","date":"2026-12-19","time":"13:00","screen":"Saal 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3747898683&bgswitch=false&resize=false"},
+    {"cinema":"burgkino","film":"deluttenschietbuddelmorgenfinduswirdswasgeben","date":"2026-12-19","time":"13:00","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3574532963&bgswitch=false&resize=false"},
     {"cinema":"burgkino","film":"dunepartthree","date":"2026-12-19","time":"13:00","screen":"Saal 3","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3747898707&bgswitch=false&resize=false"},
     {"cinema":"cinestar-stade","film":"asterixunddaskonigreichnubien","date":"2026-12-19","time":"13:10","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118511"},
     {"cinema":"uci-wandsbek","film":"dunepartthreeimax","date":"2026-12-19","time":"13:15"},
