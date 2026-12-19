@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-19T07:01:09.343Z",
+ "ratingsUpdated": "2026-12-19T11:01:11.399Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -3356,6 +3356,17 @@
    "attempts": 2,
    "seen": "2026-11-15"
   },
+  "eineschulefurjanecumming": {
+   "id": "tt27811182",
+   "title": "Eine Schule für Jane Cumming",
+   "names": [
+    "The Education of Jane Cumming"
+   ],
+   "released": 2026,
+   "seen": "2026-12-19",
+   "rating": 7.1,
+   "votes": 129
+  },
   "einetanztdieanderenicht": {
    "id": null,
    "title": "Die eine Tanzt, die andere nicht",
@@ -3626,7 +3637,7 @@
    "id": "tt1823684",
    "title": "Eternity",
    "year": 2025,
-   "seen": "2026-12-16",
+   "seen": "2026-12-19",
    "rating": 4.9,
    "votes": 570,
    "names": [
@@ -4029,6 +4040,13 @@
    ],
    "released": 1980
   },
+  "fleshundfuel": {
+   "id": null,
+   "title": "Flesh & Fuel",
+   "checked": "2026-12-19",
+   "attempts": 1,
+   "seen": "2026-12-19"
+  },
   "fliegendeklassenzimmer": {
    "id": "tt26342655",
    "title": "Das fliegende Klassenzimmer",
@@ -4353,6 +4371,13 @@
     "Das Geheimnis der gestohlenen Maske"
    ],
    "released": 2026
+  },
+  "gehzumkuckuckabschiedslesungfurankefeuchtenberger": {
+   "id": null,
+   "title": "Geh zum Kuckuck! Abschiedslesung für Anke Feuchtenberger",
+   "checked": "2026-12-19",
+   "attempts": 1,
+   "seen": "2026-12-19"
   },
   "geister": {
    "id": "tt36501204",
@@ -6221,7 +6246,7 @@
   "jimqueen": {
    "id": "tt36955518",
    "title": "Jim Queen",
-   "seen": "2026-12-18",
+   "seen": "2026-12-19",
    "rating": 7.5,
    "votes": 2230,
    "names": [
@@ -6933,6 +6958,12 @@
    "skip": true,
    "title": "Kurzfilmprogramm: Filme gegen das vergessen",
    "seen": "2026-11-09"
+  },
+  "kurzfilmprogrammfuckingdifferentgenerations": {
+   "id": null,
+   "skip": true,
+   "title": "Kurzfilmprogramm Fucking Different Generations",
+   "seen": "2026-12-19"
   },
   "kurzfilmprogrammjazzinshorts": {
    "id": null,
@@ -10188,7 +10219,7 @@
   "quir": {
    "id": "tt33111867",
    "title": "Quir",
-   "seen": "2026-11-03",
+   "seen": "2026-12-19",
    "rating": 8,
    "votes": 39,
    "names": [
@@ -10654,7 +10685,7 @@
   "rockyhorrorpictureshow": {
    "id": "tt0073629",
    "title": "The Rocky Horror Picture Show",
-   "seen": "2026-10-31",
+   "seen": "2026-12-19",
    "rating": 7.4,
    "votes": 191028,
    "names": [
@@ -12093,6 +12124,17 @@
     "Tally Brown, New York"
    ],
    "released": 1979
+  },
+  "tangles": {
+   "id": "tt22183852",
+   "title": "Tangles",
+   "names": [
+    "Tangles"
+   ],
+   "released": 2026,
+   "seen": "2026-12-19",
+   "rating": 8,
+   "votes": 429
   },
   "tatsachlichliebe": {
    "id": "tt0314331",
