@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T08:01:00.109Z",
+  "generatedAt": "2026-12-19T09:00:56.632Z",
   "days": ["2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26"],
   "cinemas": [
-    {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":249},
+    {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":248},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":249},
-    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":276},
+    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":275},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":146},
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":116},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":38},
@@ -156,9 +156,7 @@
     "zwischendenwelten": {"title":"Zwischen den Welten","duration":103,"imdb":{"id":"tt37427426","rating":5.7,"votes":54},"aka":["Hijamat"],"released":2026}
   },
   "shows": [
-    {"cinema":"cinestar","film":"avengersdoomsday","date":"2026-12-19","time":"09:30","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186562"},
     {"cinema":"cinestar","film":"dunepartthree","date":"2026-12-19","time":"09:50","version":"OV","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186564"},
-    {"cinema":"cineplex","film":"gamingimkino3stunden","date":"2026-12-19","time":"10:00","url":"https://tickets.cineplex.de/checkout/356/39CC3000023GNEIPFB"},
     {"cinema":"uci","film":"avengersdoomsdayplf2ddeutschplf2d","date":"2026-12-19","time":"10:00"},
     {"cinema":"uci","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-19","time":"10:10"},
     {"cinema":"cinestar","film":"asterixunddaskonigreichnubien","date":"2026-12-19","time":"10:10","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186560"},
