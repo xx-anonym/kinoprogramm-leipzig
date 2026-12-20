@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:01:11.561Z",
+  "generatedAt": "2026-12-20T05:20:25.726Z",
   "days": ["2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":211},
@@ -97,7 +97,7 @@
     "kochschuleschwarz": {"title":"Kochschule Schwarz","duration":120,"year":2026},
     "komplizinnenvernunftistkeinelosung": {"title":"Komplizinnen - Vernunft ist keine Lösung","duration":113,"year":2027},
     "kukikurzefurkidsab4jahrenhingegucktundzugehortkurzfilmtag": {"title":"KUKI - Kurze für Kids ab 4 Jahren: Hingeguckt und zugehört KURZFILMTAG","duration":40},
-    "kultsneak": {"title":"Kult-Sneak","original":"Sneak Preview","year":2038},
+    "kultsneak": {"title":"Kult-Sneak","duration":99,"original":"倚天屠龍記之魔教教主","year":1993},
     "kurzfilmprogrammfuckingdifferentgenerations": {"title":"Kurzfilmprogramm Fucking Different Generations","duration":80},
     "kurzfilmprogrammzurlangstennachtdesjahres": {"title":"Kurzfilmprogramm zur Längsten Nacht des Jahres","duration":80},
     "labolanegra": {"title":"La Bola negra","duration":160,"year":2026,"imdb":{"id":"tt35511966","rating":8.1,"votes":23990},"released":2026},

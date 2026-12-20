@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:01:32.326Z",
+  "generatedAt": "2026-12-20T05:20:38.149Z",
   "days": ["2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":20},
@@ -144,7 +144,7 @@
     "verlobte": {"title":"Die Verlobte","duration":105,"imdb":{"id":"tt0034071","rating":6.3,"votes":134},"aka":["The Spirit and the Flesh","I promessi sposi"],"released":1941},
     "wildenordseenaturdiesichnichtzahmenlasst": {"title":"Die wilde Nordsee - Natur, die sich nicht Zähmen lässt","duration":90,"imdb":{"id":"tt30264784","rating":7.3,"votes":432},"aka":["North Sea, Nature Untamed","De wilde Noordzee"],"released":2024},
     "zweiflers": {"title":"Die Zweiflers"},
-    "disneyjuniormitmachkino": {"title":"Disney Junior Mitmach-Kino","duration":60,"original":"Disney Junior Cinema Club","year":2027,"imdb":{"id":"tt4586644","rating":4.9,"votes":29},"aka":["Disney Junior Party"],"released":2015},
+    "disneyjuniormitmachkino": {"title":"Disney Junior Mitmach-Kino","duration":60,"original":"Disney Junior Mitmachkino 2017","imdb":{"id":"tt4586644","rating":4.9,"votes":29},"aka":["Disney Junior Party"],"released":2015},
     "disneyjuniormitmachkinojanuar2027": {"title":"Disney Junior Mitmach-Kino (Januar 2027)","duration":60,"original":"Disney Junior Mitmach-Kino 3/2018","year":2018},
     "disneyjuniormitmachkinojan2027": {"title":"Disney Junior Mitmachkino (Jan 2027)","duration":60},
     "disneyjuniormitmachkino2027": {"title":"Disney Junior Mitmachkino 2027","duration":60,"original":"Disney Junior Cinema Club","year":2027},
@@ -2046,9 +2046,9 @@
     {"cinema":"abaton","film":"georgemichaelthefaithtour","date":"2026-12-25","time":"22:00","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596260"},
     {"cinema":"uci-wandsbek","film":"avengersdoomsday","date":"2026-12-25","time":"22:30"},
     {"cinema":"cinemaxx-wandsbek","film":"avengersdoomsday","date":"2026-12-25","time":"22:40","extras":["3D"],"url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1208/HO00001610/21950"},
+    {"cinema":"cinemaxx-harburg","film":"avengersdoomsday","date":"2026-12-25","time":"22:45","extras":["3D"],"url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1207/HO00001610/30562"},
     {"cinema":"uci-mundsburg","film":"dunepartthree","date":"2026-12-25","time":"22:45"},
     {"cinema":"uci-wandsbek","film":"dunepartthree","date":"2026-12-25","time":"22:45"},
-    {"cinema":"cinemaxx-harburg","film":"avengersdoomsday","date":"2026-12-25","time":"22:50","extras":["3D"],"url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1207/HO00001610/30562"},
     {"cinema":"cinemaxx-wandsbek","film":"dunepartthree","date":"2026-12-25","time":"23:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1208/HO00001608/21467"},
     {"cinema":"uci-mundsburg","film":"avengersdoomsday","date":"2026-12-25","time":"23:00"},
     {"cinema":"uci-mundsburg","film":"jumanjiopenworld","date":"2026-12-25","time":"23:00"},
