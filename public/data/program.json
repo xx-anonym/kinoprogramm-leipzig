@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-20T21:00:56.915Z",
+  "generatedAt": "2026-12-20T22:00:52.275Z",
   "days": ["2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":176},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":175},
-    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":210},
+    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":209},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":89},
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":75},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":29},
@@ -181,7 +181,6 @@
     {"cinema":"schauburg","film":"dunepartthree","date":"2026-12-20","time":"19:30","version":"OmU","url":"https://www.schauburg-leipzig.de/filmdetails/dune-part-three-in-omdu"},
     {"cinema":"kinobar","film":"nurgetraumt","date":"2026-12-20","time":"19:30","version":"OmU","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1627481494&showId=3739214851&bgswitch=false&resize=false"},
     {"cinema":"schaubuehne","film":"onlylivingpickpocketinnewyork","date":"2026-12-20","time":"21:15","version":"OmU","screen":"Grüner Salon","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1898834974&showId=3730781276&bgswitch=false&resize=false"},
-    {"cinema":"cinestar","film":"avengersdoomsday","date":"2026-12-20","time":"21:45","extras":["3D"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=183500"},
     {"cinema":"cinestar","film":"hadootaarabomeu","date":"2026-12-20","time":"22:45","version":"OmU","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186629"},
     {"cinema":"cinestar","film":"violentnighteinetodlichebescherung","date":"2026-12-20","time":"22:55","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186618"},
     {"cinema":"cinestar","film":"dunepartthree","date":"2026-12-20","time":"23:10","extras":["IMAX"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=183505"},
