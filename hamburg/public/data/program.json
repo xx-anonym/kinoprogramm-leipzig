@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:01:13.229Z",
+  "generatedAt": "2026-12-20T07:01:09.436Z",
   "days": ["2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":20},
@@ -8,7 +8,7 @@
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":12},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":2},
     {"id":"blankenese","name":"Blankeneser Kino","address":"Blankeneser Bahnhofstraße 4, 22587 Hamburg-Blankenese","location":[53.5591,9.8109],"website":"https://www.blankeneserkino.de/","source":"kinoheld.de","status":"ok","shows":58},
-    {"id":"cinemaxx-dammtor","name":"CinemaxX Dammtor","address":"Dammtordamm 1, 20354 Hamburg","location":[53.5596,9.9903],"website":"https://www.cinemaxx.de/kinoprogramm/hamburg-dammtor/","source":"kinoheld.de","status":"ok","shows":242},
+    {"id":"cinemaxx-dammtor","name":"CinemaxX Dammtor","address":"Dammtordamm 1, 20354 Hamburg","location":[53.5596,9.9903],"website":"https://www.cinemaxx.de/kinoprogramm/hamburg-dammtor/","source":"kinoheld.de","status":"ok","shows":239},
     {"id":"cinemaxx-harburg","name":"CinemaxX Harburg","address":"Moorstraße 1, 21073 Hamburg-Harburg","location":[53.457,9.985],"website":"https://www.cinemaxx.de/kinoprogramm/hamburg-harburg/","source":"kinoheld.de","status":"ok","shows":233},
     {"id":"cinemaxx-wandsbek","name":"CinemaxX Wandsbek","address":"Quarree 8, 22041 Hamburg-Wandsbek","location":[53.5722,10.067],"website":"https://www.cinemaxx.de/kinoprogramm/hamburg-wandsbek/","source":"kinoheld.de","status":"ok","shows":191},
     {"id":"elbe","name":"Elbe Filmtheater","address":"Osdorfer Landstraße 198, 22549 Hamburg-Osdorf","location":[53.5726,9.8508],"website":"https://www.elbe-kino.de/","source":"kinoheld.de","status":"ok","shows":26},
@@ -349,9 +349,6 @@
     "zwischendenwelten": {"title":"Zwischen den Welten","duration":103,"original":"Hijamat","year":2026,"imdb":{"id":"tt37427426","rating":5.7,"votes":55},"aka":["Hijamat"],"released":2026}
   },
   "shows": [
-    {"cinema":"cinemaxx-dammtor","film":"katermithut","date":"2026-12-20","time":"08:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001678/45535"},
-    {"cinema":"cinemaxx-dammtor","film":"festtagsspassmitpeppadaskinoerlebnis","date":"2026-12-20","time":"08:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001699/45483"},
-    {"cinema":"cinemaxx-dammtor","film":"wieverhext","date":"2026-12-20","time":"08:00","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001652/45622"},
     {"cinema":"cinemaxx-dammtor","film":"avengersdoomsday","date":"2026-12-20","time":"08:10","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001610/44635"},
     {"cinema":"cinemaxx-dammtor","film":"hadoota","date":"2026-12-20","time":"08:20","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001764/45557"},
     {"cinema":"cinemaxx-harburg","film":"dunepartthree","date":"2026-12-20","time":"08:20","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1207/HO00001608/30352"},
