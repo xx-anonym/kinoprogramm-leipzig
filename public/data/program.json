@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:00:58.070Z",
+  "generatedAt": "2026-12-21T07:01:08.079Z",
   "days": ["2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":176},
@@ -9,7 +9,7 @@
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":75},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":20},
     {"id":"kinobar","name":"Kinobar Prager Frühling","address":"Bernhard-Göring-Str. 152, 04277 Leipzig","location":[51.311,12.3763],"website":"https://www.kinobar-leipzig.de/","source":"cinetixx.de","status":"ok","shows":81},
-    {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":6},
+    {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":7},
     {"id":"schaubuehne","name":"Schaubühne Lindenfels","address":"Karl-Heine-Str. 50, 04229 Leipzig","location":[51.3318,12.3346],"website":"https://www.schaubuehne.com/","source":"cinetixx.de","status":"ok","shows":70},
     {"id":"cineding","name":"Cineding","address":"Karl-Heine-Str. 83, 04229 Leipzig","location":[51.3309,12.3322],"website":"https://www.cineding-leipzig.de/","source":"cineding-leipzig.de","status":"ok","shows":0}
   ],
@@ -104,6 +104,7 @@
     "lieblingsmenschendiebesonderefreundschaftvonagnesundamir": {"title":"Lieblingsmenschen - Die besondere Freundschaft von Agnes und Amir","duration":110,"imdb":{"id":"tt43598591","rating":7.7,"votes":315},"aka":["Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir"],"released":2026},
     "liveausdermetpuccinilafanciulladelwest": {"title":"Live aus der MET: Puccini: La Fanciulla del West"},
     "lostintranslation": {"title":"Lost in Translation","duration":102,"imdb":{"id":"tt0335266","rating":7.7,"votes":538211},"released":2003},
+    "luruarchiveherzundschmerz": {"title":"Luru Archive Herz und Schmerz","duration":191},
     "manhunter": {"title":"Manhunter","duration":118,"imdb":{"id":"tt0091474","rating":7.2,"votes":95015},"released":1986},
     "manhunterroterdrache": {"title":"Manhunter - Roter Drache","duration":119,"original":"Manhunter","year":1986,"imdb":{"id":"tt0091474","rating":7.2,"votes":95015},"aka":["Manhunter"],"released":1986},
     "marypoppins": {"title":"Mary Poppins","duration":139,"imdb":{"id":"tt0058331","rating":7.8,"votes":201992},"released":1964},
@@ -263,6 +264,7 @@
     {"cinema":"cinestar","film":"avengersdoomsday","date":"2026-12-21","time":"20:00","version":"OV","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=183853"},
     {"cinema":"regina","film":"avengersdoomsday","date":"2026-12-21","time":"20:00","version":"OV","extras":["3D"],"url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1116841%26apos%3B"},
     {"cinema":"kinobar","film":"kurzfilmprogrammzurlangstennachtdesjahres","date":"2026-12-21","time":"20:00","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1627481494&showId=3739215589&bgswitch=false&resize=false"},
+    {"cinema":"luru","film":"luruarchiveherzundschmerz","date":"2026-12-21","time":"20:00","screen":"Luru Kino","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=2348716262&showId=3757380170&bgswitch=false&resize=false"},
     {"cinema":"cineplex","film":"avengersdoomsday","date":"2026-12-21","time":"20:15","extras":["3D"],"url":"https://tickets.cineplex.de/checkout/356/0AD70C00023FWBXJYB"},
     {"cinema":"cineplex","film":"perfekteurlaub","date":"2026-12-21","time":"20:15","url":"https://tickets.cineplex.de/checkout/356/B1412C00023FWBXJYB"},
     {"cinema":"cinestar","film":"avengersdoomsday","date":"2026-12-21","time":"20:15","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186531"},
