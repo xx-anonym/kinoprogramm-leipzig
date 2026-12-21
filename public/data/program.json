@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T09:01:51.406Z",
+  "generatedAt": "2026-12-21T10:01:51.446Z",
   "days": ["2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":175},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":182},
-    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":209},
+    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":204},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":89},
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":75},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":20},
@@ -158,11 +158,6 @@
     "zwischendenwelten": {"title":"Zwischen den Welten","duration":103,"imdb":{"id":"tt37427426","rating":5.7,"votes":56},"aka":["Hijamat"],"released":2026}
   },
   "shows": [
-    {"cinema":"cinestar","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-21","time":"09:50","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186454"},
-    {"cinema":"cinestar","film":"wieverhext","date":"2026-12-21","time":"09:50","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186446"},
-    {"cinema":"cinestar","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-21","time":"10:10","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186453"},
-    {"cinema":"cinestar","film":"regenbogenfisch","date":"2026-12-21","time":"10:20","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186554"},
-    {"cinema":"cinestar","film":"asterixunddaskonigreichnubien","date":"2026-12-21","time":"10:30","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186450"},
     {"cinema":"kinobar","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-21","time":"12:00","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1627481494&showId=3739215255&bgswitch=false&resize=false"},
     {"cinema":"cinestar","film":"dunepartthree","date":"2026-12-21","time":"12:10","extras":["IMAX"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=183521"},
     {"cinema":"cinestar","film":"meinefrauunsereschwiegertochterundich","date":"2026-12-21","time":"12:25","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186553"},
