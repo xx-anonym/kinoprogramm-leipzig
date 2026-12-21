@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-21T14:01:01.198Z",
+ "ratingsUpdated": "2026-12-21T15:00:59.681Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -6945,9 +6945,9 @@
   "labolanegraspanischeovmitdtut": {
    "id": null,
    "title": "La Bola Negra (spanische OV mit dt. UT)",
-   "checked": "2026-12-14",
-   "attempts": 4,
-   "seen": "2026-12-18"
+   "checked": "2026-12-21",
+   "attempts": 5,
+   "seen": "2026-12-21"
   },
   "ladetention": {
    "id": "tt42435292",
@@ -13213,6 +13213,17 @@
    "checked": "2026-12-07",
    "attempts": 2,
    "seen": "2026-12-10"
+  },
+  "westler": {
+   "id": "tt0090309",
+   "title": "Westler",
+   "names": [
+    "Westler"
+   ],
+   "released": 1985,
+   "seen": "2026-12-21",
+   "rating": 6.6,
+   "votes": 486
   },
   "westworld": {
    "id": "tt0070909",
