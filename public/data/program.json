@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:02:07.466Z",
+  "generatedAt": "2026-12-21T21:11:57.660Z",
   "days": ["2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":153},
@@ -66,7 +66,7 @@
     "etderausserirdische": {"title":"E.T. - Der Ausserirdische","duration":115,"imdb":{"id":"tt0083866","rating":7.9,"votes":481129},"aka":["E.T. the Extra-Terrestrial"],"released":1982},
     "ebenezereineweihnachtsgeschichte": {"title":"Ebenezer - Eine Weihnachtsgeschichte","duration":116,"original":"Ebenezer","year":2026,"imdb":{"id":"tt38773219","rating":7.2,"votes":25414},"aka":["Ebenezer"],"released":2026},
     "eintalentfursmorden": {"title":"Ein Talent Fürs Morden","duration":105,"imdb":{"id":"tt14129116","rating":6.2,"votes":4228},"aka":["A Talent for Murder"],"released":2026},
-    "einarschleefichhabekeindeutschlandgefunden": {"title":"Einar Schleef – Ich habe kein Deutschland gefunden"},
+    "einarschleefichhabekeindeutschlandgefunden": {"title":"Einar Schleef – Ich habe kein Deutschland gefunden","released":2026},
     "eineschulefurjanecumming": {"title":"Eine Schule für Jane Cumming","duration":114,"imdb":{"id":"tt27811182","rating":7.1,"votes":129},"aka":["The Education of Jane Cumming"],"released":2026},
     "eternity": {"title":"Eternity","duration":72,"imdb":{"id":"tt1823684","rating":4.9,"votes":571},"released":2012},
     "eurotrash": {"title":"Eurotrash","duration":99,"imdb":{"id":"tt38799523","rating":6.7,"votes":36},"released":2026},
@@ -120,7 +120,7 @@
     "manhunter": {"title":"Manhunter","duration":118,"imdb":{"id":"tt0091474","rating":7.2,"votes":95026},"released":1986},
     "manhunterroterdrache": {"title":"Manhunter - Roter Drache","duration":119,"original":"Manhunter","year":1986,"imdb":{"id":"tt0091474","rating":7.2,"votes":95026},"aka":["Manhunter"],"released":1986},
     "marypoppins": {"title":"Mary Poppins","duration":139,"imdb":{"id":"tt0058331","rating":7.8,"votes":202003},"released":1964},
-    "meinbruderwellmeetagain": {"title":"Mein Bruder. We'll Meet Again"},
+    "meinbruderwellmeetagain": {"title":"Mein Bruder. We'll Meet Again","released":2005},
     "meinnachbartotoro": {"title":"Mein Nachbar Totoro","duration":86,"imdb":{"id":"tt0096283","rating":8.1,"votes":445328},"aka":["My Neighbor Totoro","Tonari no Totoro"],"released":1988},
     "meinefrauunsereschwiegertochterundich": {"title":"Meine Frau, unsere Schwiegertochter und ich","duration":106,"original":"Focker-in-Law","year":2026,"imdb":{"id":"tt34966140","rating":6.3,"votes":11328},"aka":["Focker In-Law"],"released":2026},
     "metropolis": {"title":"Metropolis","duration":150,"imdb":{"id":"tt0017136","rating":8.2,"votes":204678},"released":1927},
@@ -145,7 +145,7 @@
     "skiff": {"title":"Skiff","duration":106,"imdb":{"id":"tt28513051","rating":7,"votes":126},"released":2025},
     "sneakpreview": {"title":"Sneak Preview"},
     "staatsschutz": {"title":"Staatsschutz","duration":113,"imdb":{"id":"tt39213126","rating":7.3,"votes":573},"aka":["Prosecution"],"released":2026},
-    "szenario": {"title":"Szenario"},
+    "szenario": {"title":"Szenario","aka":["Scenario"],"released":2026},
     "tangles": {"title":"Tangles","duration":102,"imdb":{"id":"tt22183852","rating":8,"votes":432},"released":2026},
     "miracleclub": {"title":"The Miracle Club","duration":91,"imdb":{"id":"tt12712604","rating":6.4,"votes":9322},"released":2023},
     "onlylivingpickpocketinnewyork": {"title":"The Only Living Pickpocket in New York","duration":89,"imdb":{"id":"tt36482679","rating":7.1,"votes":8473},"released":2026},

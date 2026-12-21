@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-21T21:00:58.721Z",
+ "ratingsUpdated": "2026-12-21T21:10:17.524Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -3249,11 +3249,15 @@
    "released": 1951
   },
   "einarschleefichhabekeindeutschlandgefunden": {
-   "id": null,
-   "title": "Einar Schleef - Ich habe kein Deutschland gefunden",
-   "checked": "2026-11-09",
-   "attempts": 4,
-   "seen": "2026-11-13"
+   "id": "tt39383370",
+   "title": "Einar Schleef – Ich habe kein Deutschland gefunden",
+   "names": [
+    "Einar Schleef - Ich habe kein Deutschland gefunden"
+   ],
+   "released": 2026,
+   "seen": "2026-12-21",
+   "rating": 7.5,
+   "votes": 6
   },
   "einbusvollerleben": {
    "id": "tt27110882",
@@ -3733,6 +3737,13 @@
    ],
    "released": 1988
   },
+  "familienpreviewam271226dasneinhornderfilm": {
+   "id": null,
+   "title": "Familienpreview am 27.12.26: Das NEINhorn - Der Film",
+   "checked": "2026-12-21",
+   "attempts": 1,
+   "seen": "2026-12-21"
+  },
   "familienweihnachten": {
    "id": null,
    "title": "Familienweihnachten",
@@ -3949,6 +3960,13 @@
    "title": "Film Quiz #5 by Monkey-Quiz (Savoy)",
    "checked": "2026-12-21",
    "attempts": 3,
+   "seen": "2026-12-21"
+  },
+  "filmundgesprachkeinlandfurniemandzurausstellungwiegehtsdir": {
+   "id": null,
+   "title": "Film & Gespräch: KEIN LAND FÜR NIEMAND zur Ausstellung Wie geht's Dir?",
+   "checked": "2026-12-21",
+   "attempts": 1,
    "seen": "2026-12-21"
   },
   "finalgirlsberlinbestof2026kurzfilmprogramm": {
@@ -5116,7 +5134,7 @@
   "herprivatehell": {
    "id": "tt36629665",
    "title": "Her Private hell",
-   "seen": "2026-11-25",
+   "seen": "2026-12-21",
    "rating": 4.5,
    "votes": 5699,
    "names": [
@@ -5639,7 +5657,7 @@
   "hungergamessunriseonthereaping": {
    "id": "tt32558705",
    "title": "The Hunger Games: Sunrise on the Reaping",
-   "seen": "2026-12-11",
+   "seen": "2026-12-21",
    "rating": 7.4,
    "votes": 72596,
    "names": [
@@ -6714,9 +6732,9 @@
   "klubkinoklub": {
    "id": null,
    "title": "Klubkinoklub",
-   "checked": "2026-12-14",
-   "attempts": 5,
-   "seen": "2026-12-14"
+   "checked": "2026-12-21",
+   "attempts": 6,
+   "seen": "2026-12-21"
   },
   "knallerpreisveritydunklegeheimnisse": {
    "id": "tt32261958",
@@ -8135,6 +8153,17 @@
    "seen": "2026-12-21",
    "rating": 7.1,
    "votes": 6274
+  },
+  "meinbruderwellmeetagain": {
+   "id": "tt0475103",
+   "title": "Mein Bruder. We'll Meet Again",
+   "names": [
+    "Mein Bruder. We'll Meet Again"
+   ],
+   "released": 2005,
+   "seen": "2026-12-21",
+   "rating": 6.9,
+   "votes": 19
   },
   "meinebrautunsereschwiegertochterundich": {
    "id": "tt34966140",
@@ -11947,6 +11976,18 @@
    "rating": 6.3,
    "votes": 6656
   },
+  "szenario": {
+   "id": "tt39383595",
+   "title": "Szenario",
+   "names": [
+    "Scenario",
+    "Szenario"
+   ],
+   "released": 2026,
+   "seen": "2026-12-21",
+   "rating": 5,
+   "votes": 12
+  },
   "tabalugaderfilm": {
    "id": "tt5817548",
    "title": "Tabaluga - Der Film",
@@ -12503,7 +12544,7 @@
    "id": "tt43666082",
    "title": "Übergang",
    "year": 2026,
-   "seen": "2026-12-06",
+   "seen": "2026-12-21",
    "rating": 8.1,
    "votes": 13,
    "names": [
