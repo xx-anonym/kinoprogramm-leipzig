@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-21T19:01:11.049Z",
+ "ratingsUpdated": "2026-12-21T21:00:58.721Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -4035,6 +4035,18 @@
    "attempts": 2,
    "seen": "2026-11-13"
   },
+  "flusternderwalder": {
+   "id": "tt32368068",
+   "title": "Das Flüstern der Wälder",
+   "names": [
+    "Whispers in the Woods",
+    "Le chant des forêts"
+   ],
+   "released": 2025,
+   "seen": "2026-12-21",
+   "rating": 7.8,
+   "votes": 1632
+  },
   "folliesdielustmitderliebe": {
    "id": "tt37537634",
    "title": "Follies - Die Lust mit der Liebe",
@@ -5782,6 +5794,13 @@
    "checked": "2026-12-14",
    "attempts": 2,
    "seen": "2026-12-14"
+  },
+  "imfranzoriginalmitdeutschenuntertiteln": {
+   "id": null,
+   "title": "im franz. Original mit deutschen Untertiteln",
+   "checked": "2026-12-21",
+   "attempts": 1,
+   "seen": "2026-12-21"
   },
   "imkreisederlieben": {
    "id": "tt0102098",
