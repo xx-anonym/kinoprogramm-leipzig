@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-21T15:00:59.681Z",
+ "ratingsUpdated": "2026-12-21T19:01:11.049Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -4034,6 +4034,18 @@
    "checked": "2026-11-13",
    "attempts": 2,
    "seen": "2026-11-13"
+  },
+  "folliesdielustmitderliebe": {
+   "id": "tt37537634",
+   "title": "Follies - Die Lust mit der Liebe",
+   "names": [
+    "Follies",
+    "Folichonneries"
+   ],
+   "released": 2025,
+   "seen": "2026-12-21",
+   "rating": 6.5,
+   "votes": 686
   },
   "forgottenisland": {
    "id": "tt36583977",
