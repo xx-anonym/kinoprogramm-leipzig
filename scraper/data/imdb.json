@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-22T10:01:01.131Z",
+ "ratingsUpdated": "2026-12-22T10:30:51.765Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -13617,6 +13617,18 @@
   "witchontheholynightdeutsch": {
    "id": "tt31970593",
    "title": "WITCH ON THE HOLY NIGHT - deutsch",
+   "names": [
+    "Witch on the Holy Night",
+    "Mahôtsukai no Yoru"
+   ],
+   "released": 2026,
+   "seen": "2026-12-22",
+   "rating": 8.1,
+   "votes": 101
+  },
+  "witchontheholynightjap": {
+   "id": "tt31970593",
+   "title": "WITCH ON THE HOLY NIGHT - jap.",
    "names": [
     "Witch on the Holy Night",
     "Mahôtsukai no Yoru"
