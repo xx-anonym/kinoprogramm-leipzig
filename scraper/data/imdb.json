@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-22T10:30:51.765Z",
+ "ratingsUpdated": "2026-12-22T16:01:19.948Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -5909,16 +5909,23 @@
    "seen": "2026-12-22"
   },
   "ink": {
-   "id": "tt37967547",
+   "id": "tt1071804",
    "title": "Ink",
-   "year": 2026,
+   "year": 2009,
    "names": [
     "Ink"
    ],
-   "released": 2026,
+   "released": 2009,
    "seen": "2026-12-22",
-   "rating": 6.9,
-   "votes": 1495
+   "rating": 6.7,
+   "votes": 23041
+  },
+  "inkneujahrsvorpremieresektempfangab1915uhr": {
+   "id": null,
+   "title": "INK - Neujahrsvorpremiere: Sektempfang ab 19:15 Uhr",
+   "checked": "2026-12-22",
+   "attempts": 1,
+   "seen": "2026-12-22"
   },
   "inliebeeurehilde": {
    "id": "tt20420646",
