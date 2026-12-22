@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:02:47.690Z",
+  "generatedAt": "2026-12-22T01:01:10.069Z",
   "days": ["2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":51},
