@@ -1846,7 +1846,7 @@
     "Carrie"
    ],
    "released": 1976,
-   "seen": "2026-12-21",
+   "seen": "2026-12-22",
    "rating": 7.4,
    "votes": 240072
   },
@@ -3142,7 +3142,7 @@
    "id": "tt38773219",
    "title": "Ebenezer - Eine Weihnachtsge",
    "year": 2026,
-   "seen": "2026-12-21",
+   "seen": "2026-12-22",
    "rating": 7.2,
    "votes": 25954,
    "names": [
@@ -6308,7 +6308,7 @@
    "id": null,
    "skip": true,
    "title": "Die Kaiser-Preview",
-   "seen": "2026-12-21"
+   "seen": "2026-12-22"
   },
   "kalendergirls": {
    "id": "tt0337909",
@@ -7536,7 +7536,7 @@
    "title": "Lieblingsmenschen – Die außergewöhnliche Freundschaft.",
    "checked": "2026-12-21",
    "attempts": 4,
-   "seen": "2026-12-21"
+   "seen": "2026-12-22"
   },
   "lieblingsmenschendieaussergewohnlichefreundschaftstrickkino": {
    "id": null,
@@ -8400,7 +8400,7 @@
    "title": "The Miracle Club Strickkino",
    "checked": "2026-12-17",
    "attempts": 2,
-   "seen": "2026-12-21"
+   "seen": "2026-12-22"
   },
   "misery": {
    "id": "tt0100157",
@@ -8911,6 +8911,13 @@
    "seen": "2026-12-22",
    "rating": 7.3,
    "votes": 18
+  },
+  "neinhornx": {
+   "id": null,
+   "title": "DAS NEINHORN x",
+   "checked": "2026-12-22",
+   "attempts": 1,
+   "seen": "2026-12-22"
   },
   "nemtalanguagewithoutapeopleforapeoplewithoutalanguage": {
    "id": null,
