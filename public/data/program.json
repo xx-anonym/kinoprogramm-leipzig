@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:01:05.800Z",
+  "generatedAt": "2026-12-22T06:01:01.111Z",
   "days": ["2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":153},
@@ -106,7 +106,7 @@
     "komplizinnenvernunftistkeinelosung": {"title":"Komplizinnen - Vernunft ist keine Lösung","duration":113,"year":2027},
     "kultsneak": {"title":"Kult-Sneak","duration":99,"original":"倚天屠龍記之魔教教主","year":1993},
     "kurzfilmprogrammfuckingdifferentgenerations": {"title":"Kurzfilmprogramm Fucking Different Generations","duration":80},
-    "labolanegra": {"title":"La Bola Negra","duration":160,"year":2026,"imdb":{"id":"tt35511966","rating":8,"votes":24724},"released":2026},
+    "labolanegra": {"title":"La Bola Negra","duration":160,"imdb":{"id":"tt35511966","rating":8,"votes":24724},"released":2026},
     "labolanegraspanischeovmitdtut": {"title":"La Bola Negra (spanische OV mit dt. UT)","duration":160},
     "lahaine": {"title":"La Haine","duration":98,"imdb":{"id":"tt0113247","rating":8.1,"votes":235254},"released":1995},
     "lebewohlmeinekonkubine": {"title":"Lebewohl, meine Konkubine","duration":171,"imdb":{"id":"tt0106332","rating":8.1,"votes":38197},"aka":["Farewell My Concubine","Ba wang bie ji"],"released":1993},
