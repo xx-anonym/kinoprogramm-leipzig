@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:01:16.338Z",
+  "generatedAt": "2026-12-23T10:29:19.768Z",
   "days": ["2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":48},
@@ -8,7 +8,7 @@
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":8},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":2},
     {"id":"blankenese","name":"Blankeneser Kino","address":"Blankeneser Bahnhofstraße 4, 22587 Hamburg-Blankenese","location":[53.5591,9.8109],"website":"https://www.blankeneserkino.de/","source":"kinoheld.de","status":"ok","shows":40},
-    {"id":"cinemaxx-dammtor","name":"CinemaxX Dammtor","address":"Dammtordamm 1, 20354 Hamburg","location":[53.5596,9.9903],"website":"https://www.cinemaxx.de/kinoprogramm/hamburg-dammtor/","source":"kinoheld.de","status":"ok","shows":300},
+    {"id":"cinemaxx-dammtor","name":"CinemaxX Dammtor","address":"Dammtordamm 1, 20354 Hamburg","location":[53.5596,9.9903],"website":"https://www.cinemaxx.de/kinoprogramm/hamburg-dammtor/","source":"kinoheld.de","status":"ok","shows":298},
     {"id":"cinemaxx-harburg","name":"CinemaxX Harburg","address":"Moorstraße 1, 21073 Hamburg-Harburg","location":[53.457,9.985],"website":"https://www.cinemaxx.de/kinoprogramm/hamburg-harburg/","source":"kinoheld.de","status":"ok","shows":254},
     {"id":"cinemaxx-wandsbek","name":"CinemaxX Wandsbek","address":"Quarree 8, 22041 Hamburg-Wandsbek","location":[53.5722,10.067],"website":"https://www.cinemaxx.de/kinoprogramm/hamburg-wandsbek/","source":"kinoheld.de","status":"ok","shows":188},
     {"id":"elbe","name":"Elbe Filmtheater","address":"Osdorfer Landstraße 198, 22549 Hamburg-Osdorf","location":[53.5726,9.8508],"website":"https://www.elbe-kino.de/","source":"kinoheld.de","status":"ok","shows":17},
@@ -34,11 +34,11 @@
     {"id":"cineplex-elmshorn","name":"Cineplex Elmshorn","address":"Kurt-Wagener-Straße 2, 25337 Elmshorn","location":[53.7461,9.6963],"website":"https://www.cineplex.de/elmshorn/","source":"kinoheld.de","status":"ok","shows":134},
     {"id":"kts-geesthacht","name":"Kleines Theater Schillerstraße","address":"Schillerstraße 33, 21502 Geesthacht","location":[53.4332,10.3725],"website":"https://www.kts-geesthacht.de/","source":"kinoheld.de","status":"ok","shows":103},
     {"id":"daskino","name":"Das Kino Neu Wulmstorf","address":"Hauptstraße 32, 21629 Neu Wulmstorf","location":[53.4643,9.7997],"website":"https://www.service-kino.de/","source":"kinoheld.de","status":"ok","shows":26},
-    {"id":"spectrum","name":"Spectrum Norderstedt","address":"Rathausallee 72, 22846 Norderstedt","location":[53.7076,9.9904],"website":"https://norderstedt.cinemotion-kino.de/","source":"kinoheld.de","status":"ok","shows":100},
+    {"id":"spectrum","name":"Spectrum Norderstedt","address":"Rathausallee 72, 22846 Norderstedt","location":[53.7076,9.9904],"website":"https://norderstedt.cinemotion-kino.de/","source":"kinoheld.de","status":"ok","shows":98},
     {"id":"beluga","name":"Beluga Kino","address":"Güttloh 1-5, 25451 Quickborn","location":[53.7214,9.9013],"website":"https://www.beluga-kino.de/","source":"cinetixx.de","status":"ok","shows":203},
-    {"id":"cinestar-stade","name":"CineStar Stade","address":"Kommandantendeich 1-3, 21680 Stade","location":[53.6021,9.4801],"website":"https://www.cinestar.de/kino-stade","source":"cinestar.de","status":"ok","shows":207},
+    {"id":"cinestar-stade","name":"CineStar Stade","address":"Kommandantendeich 1-3, 21680 Stade","location":[53.6021,9.4801],"website":"https://www.cinestar.de/kino-stade","source":"cinestar.de","status":"ok","shows":205},
     {"id":"burgkino","name":"Burg Kino Uetersen","address":"Marktstraße 24, 25436 Uetersen","location":[53.6833,9.6579],"website":"https://www.burgkino.de/","source":"cinetixx.de","status":"ok","shows":146},
-    {"id":"cinemotion-winsen","name":"Cinemotion Winsen","address":"Nordertorstraße 6, 21423 Winsen (Luhe)","location":[53.3644,10.2085],"website":"https://winsen.cinemotion-kino.de/","source":"kinoheld.de","status":"ok","shows":100}
+    {"id":"cinemotion-winsen","name":"Cinemotion Winsen","address":"Nordertorstraße 6, 21423 Winsen (Luhe)","location":[53.3644,10.2085],"website":"https://winsen.cinemotion-kino.de/","source":"kinoheld.de","status":"ok","shows":98}
   ],
   "films": {
     "unddasistgutsotheaterveranstaltung": {"title":"...Und das ist gut so - Theaterveranstaltung","original":"Life Is Like That and Not Otherwise."},
@@ -333,21 +333,13 @@
     "zwischendenwelten": {"title":"Zwischen den Welten","duration":103,"original":"Hijamat","year":2026,"imdb":{"id":"tt37427426","rating":5.6,"votes":60},"aka":["Hijamat"],"released":2026}
   },
   "shows": [
-    {"cinema":"cinestar-stade","film":"tributevonpanemsunriseonthereaping","date":"2026-12-23","time":"10:45","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118590"},
-    {"cinema":"cinestar-stade","film":"angrybirds3derfilm","date":"2026-12-23","time":"11:00","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118618"},
-    {"cinema":"cinemaxx-dammtor","film":"dunepartthree","date":"2026-12-23","time":"11:10","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001608/45618"},
     {"cinema":"cinestar-stade","film":"wieverhext","date":"2026-12-23","time":"11:10","extras":["3D"],"url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118592"},
-    {"cinema":"cinemaxx-dammtor","film":"angrybirds3derfilm","date":"2026-12-23","time":"11:15","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001534/45595"},
-    {"cinema":"spectrum","film":"tributevonpanemsunriseonthereaping","date":"2026-12-23","time":"11:15","url":"https://www.kinoheld.de/kino/norderstedt/spectrum-kino-center-norderstedt/vorstellung/83532"},
     {"cinema":"abaton","film":"shaundasschaf3spukimkurbisfeld","date":"2026-12-23","time":"11:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598884"},
     {"cinema":"abaton","film":"vaterland","date":"2026-12-23","time":"11:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/598890"},
     {"cinema":"cinemaxx-wandsbek","film":"wieverhext","date":"2026-12-23","time":"11:30","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1208/HO00001652/21842"},
-    {"cinema":"spectrum","film":"angrybirds3derfilm","date":"2026-12-23","time":"11:30","url":"https://www.kinoheld.de/kino/norderstedt/spectrum-kino-center-norderstedt/vorstellung/83544"},
-    {"cinema":"cinemotion-winsen","film":"asterixunddaskonigreichnubien","date":"2026-12-23","time":"11:30","url":"https://www.kinoheld.de/kino/winsen/kinocenter-winsen/vorstellung/77470"},
     {"cinema":"cinemaxx-harburg","film":"angrybirds3derfilm","date":"2026-12-23","time":"11:40","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1207/HO00001534/30338"},
     {"cinema":"spectrum","film":"asterixunddaskonigreichnubien","date":"2026-12-23","time":"11:40","url":"https://www.kinoheld.de/kino/norderstedt/spectrum-kino-center-norderstedt/vorstellung/83522"},
     {"cinema":"cinemaxx-harburg","film":"wieverhext","date":"2026-12-23","time":"11:45","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1207/HO00001652/30293"},
-    {"cinema":"cinemotion-winsen","film":"angrybirds3derfilm","date":"2026-12-23","time":"11:45","url":"https://www.kinoheld.de/kino/winsen/kinocenter-winsen/vorstellung/77514"},
     {"cinema":"cinemaxx-dammtor","film":"avengersdoomsday","date":"2026-12-23","time":"11:50","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001610/45501"},
     {"cinema":"cinemaxx-harburg","film":"dunepartthree","date":"2026-12-23","time":"11:50","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1207/HO00001608/30356"},
     {"cinema":"hansa","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-23","time":"12:00","url":"https://kinotickets.express/hamburg-bergdorf-hansa/booking/46199"},
