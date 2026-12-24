@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T20:01:09.757Z",
+  "generatedAt": "2026-12-24T21:01:18.095Z",
   "days": ["2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":45},
-    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":113},
+    {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":111},
     {"id":"alabama","name":"Alabama Kino","address":"Jarrestraße 20, 22303 Hamburg-Winterhude","location":[53.5832,10.021],"website":"https://alabama-kino.com/","source":"alabama-kino.com","status":"ok","shows":0},
     {"id":"astor","name":"Astor Film Lounge HafenCity","address":"Am Sandtorkai 46a, 20457 Hamburg-HafenCity","location":[53.5433,9.9955],"website":"https://hamburg.astor-filmlounge.de/","source":"kinoheld.de","status":"ok","shows":8},
     {"id":"bmovie","name":"B-Movie","address":"Brigittenstraße 5, 20359 Hamburg-St. Pauli","location":[53.5543,9.9613],"website":"https://www.b-movie.de/","source":"kinoheld.de","status":"ok","shows":2},
@@ -350,8 +350,6 @@
     {"cinema":"burgkino","film":"jumanjiopenworld","date":"2026-12-24","time":"13:15","screen":"Saal 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3750648799&bgswitch=false&resize=false"},
     {"cinema":"beluga","film":"angrybirds3","date":"2026-12-24","time":"13:30","screen":"Kino 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3750442264&bgswitch=false&resize=false"},
     {"cinema":"beluga","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-24","time":"13:30","screen":"Kino 6 - Arthouse","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3757645969&bgswitch=false&resize=false"},
-    {"cinema":"abaton","film":"comediefrancaise","date":"2026-12-24","time":"21:15","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/595144"},
-    {"cinema":"abaton","film":"georgemichaelthefaithtour","date":"2026-12-24","time":"21:30","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/596253"},
     {"cinema":"uci-mundsburg","film":"avengersdoomsdayplf2ddeutschplf2d","date":"2026-12-25","time":"10:00"},
     {"cinema":"uci-mundsburg","film":"dunepartthree","date":"2026-12-25","time":"10:00"},
     {"cinema":"uci-mundsburg","film":"angrybirds3derfilm","date":"2026-12-25","time":"10:00"},
