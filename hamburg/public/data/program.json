@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:01:13.525Z",
+  "generatedAt": "2026-12-24T07:02:53.428Z",
   "days": ["2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":45},
@@ -113,7 +113,7 @@
     "teufeltragtprada": {"title":"Der Teufel Trägt Prada","duration":109,"original":"THE DEVIL WEARS PRADA","imdb":{"id":"tt0458352","rating":7,"votes":579727},"aka":["The Devil Wears Prada"],"released":2006},
     "teufeltragtprada2": {"title":"Der Teufel Trägt Prada 2","duration":119,"original":"THE DEVIL WEARS PRADA 2","imdb":{"id":"tt33612209","rating":6.3,"votes":129106},"aka":["The Devil Wears Prada 2"],"released":2026},
     "unsichtbaredritte": {"title":"Der unsichtbare Dritte","duration":136,"original":"NORTH BY NORTHWEST","imdb":{"id":"tt0053125","rating":8.2,"votes":374293},"aka":["North by Northwest"],"released":1959},
-    "waltheaterveranstaltung": {"title":"Der Wal - Theaterveranstaltung"},
+    "waltheaterveranstaltung": {"title":"Der Wal - Theaterveranstaltung","duration":91,"original":"La Grenouille et la Baleine"},
     "zauberervonoz": {"title":"Der Zauberer von Oz","duration":101,"original":"THE WIZARD OF OZ","imdb":{"id":"tt0032138","rating":8.1,"votes":476517},"aka":["The Wizard of Oz"],"released":1939},
     "desteufelsgeneral": {"title":"Des Teufels General","duration":117,"imdb":{"id":"tt0047572","rating":7.2,"votes":1470},"aka":["The Devil's General"],"released":1955},
     "andereseite": {"title":"Die andere Seite","duration":106,"year":2026,"imdb":{"id":"tt42373658","rating":6.6,"votes":84},"aka":["The Other Side"],"released":2026},
