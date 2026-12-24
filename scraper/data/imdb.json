@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-24T00:01:07.806Z",
+ "ratingsUpdated": "2026-12-24T02:01:00.355Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -4836,6 +4836,17 @@
     "Der Haustyrann"
    ],
    "released": 1959
+  },
+  "heathers": {
+   "id": "tt0097493",
+   "title": "Heathers",
+   "names": [
+    "Heathers"
+   ],
+   "released": 1988,
+   "seen": "2026-12-24",
+   "rating": 7.1,
+   "votes": 128573
   },
   "heavenlycreatures": {
    "id": "tt0110005",

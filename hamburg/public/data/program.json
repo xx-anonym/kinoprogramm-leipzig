@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:35:09.251Z",
+  "generatedAt": "2026-12-24T02:02:58.249Z",
   "days": ["2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":45},
@@ -172,7 +172,7 @@
     "gotterdammerungwagnerroyalballetundopera202627live": {"title":"Götterdämmerung - Wagner (Royal Ballet & Opera 2026/27 live)","duration":370,"original":"Royal Ballet & Opera 2026/27: Götterdämmerung"},
     "gutenabendduschone": {"title":"Guten Abend, Du Schöne"},
     "hamnet": {"title":"Hamnet","duration":126,"imdb":{"id":"tt14905854","rating":7.8,"votes":145754},"released":2025},
-    "heathers": {"title":"Heathers","duration":103},
+    "heathers": {"title":"Heathers","duration":103,"imdb":{"id":"tt0097493","rating":7.1,"votes":128573},"released":1988},
     "heimgesucht": {"title":"Heimgesucht"},
     "heimsuchungeinejahrhundertgeschichte": {"title":"Heimsuchung - Eine Jahrhundertgeschichte","duration":120,"year":2026,"imdb":{"id":"tt38805050","rating":6.5,"votes":476},"aka":["Visitation","Heimsuchung"],"released":2026},
     "heleneweigelrevolutionarinimrampenlicht": {"title":"Helene Weigel - Revolutionärin im Rampenlicht","duration":107,"released":2026},
