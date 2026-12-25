@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T11:00:59.230Z",
+  "generatedAt": "2026-12-25T12:00:58.752Z",
   "days": ["2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":238},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":224},
-    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":280},
+    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":278},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":172},
-    {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":156},
+    {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":155},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":60},
     {"id":"kinobar","name":"Kinobar Prager Frühling","address":"Bernhard-Göring-Str. 152, 04277 Leipzig","location":[51.311,12.3763],"website":"https://www.kinobar-leipzig.de/","source":"cinetixx.de","status":"ok","shows":68},
     {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":20},
@@ -158,7 +158,7 @@
     "weareallstrangers": {"title":"We are all Strangers","duration":157,"imdb":{"id":"tt13848364","rating":6.9,"votes":276},"aka":["Wo men bu shi mo sheng ren"],"released":2026},
     "werwulf": {"title":"Werwulf","duration":121,"year":2026},
     "westler": {"title":"Westler","duration":101,"imdb":{"id":"tt0090309","rating":6.6,"votes":486},"released":1985},
-    "wieverhext": {"title":"Wie verhext","duration":109,"original":"Hexed","year":2026,"imdb":{"id":"tt38077943","rating":6.6,"votes":6818},"aka":["Hexed"],"released":2026},
+    "wieverhext": {"title":"Wie verhext","duration":103,"original":"Hexed","year":2026,"imdb":{"id":"tt38077943","rating":6.6,"votes":6818},"aka":["Hexed"],"released":2026},
     "wildhorsenine": {"title":"Wild Horse Nine","duration":117,"imdb":{"id":"tt15799564","rating":8.1,"votes":38050},"released":2026},
     "wildwood": {"title":"Wildwood","duration":131,"imdb":{"id":"tt2056785","rating":8.4,"votes":48874},"released":2026},
     "wildwoodsofi": {"title":"Wildwood (So-Fi)","duration":130},
@@ -168,11 +168,8 @@
     "youcanseeeverything": {"title":"You can see Everything","duration":174,"year":2026,"imdb":{"id":"tt45368240","rating":8.6,"votes":99907},"released":2026}
   },
   "shows": [
-    {"cinema":"cinestar","film":"katermithut","date":"2026-12-25","time":"11:40","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186663"},
-    {"cinema":"cinestar","film":"dunepartthree","date":"2026-12-25","time":"11:45","extras":["IMAX"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=185484"},
     {"cinema":"cinestar","film":"avengersdoomsday","date":"2026-12-25","time":"12:40","version":"OV","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186840"},
     {"cinema":"cinestar","film":"regenbogenfisch","date":"2026-12-25","time":"13:00","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186881"},
-    {"cinema":"passage","film":"wieverhext","date":"2026-12-25","time":"13:00","screen":"Astoria","url":"https://www.passage-kinos.de/wie-verhext"},
     {"cinema":"uci","film":"dunepartthree","date":"2026-12-25","time":"13:15"},
     {"cinema":"uci","film":"lieblingsmenschen","date":"2026-12-25","time":"13:20"},
     {"cinema":"cinestar","film":"jumanjiopenworld","date":"2026-12-25","time":"13:20","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186661"},
