@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T10:00:58.355Z",
+  "generatedAt": "2026-12-25T10:50:38.758Z",
   "days": ["2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":238},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":224},
-    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":286},
+    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":280},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":172},
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":156},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":60},
@@ -168,12 +168,6 @@
     "youcanseeeverything": {"title":"You can see Everything","duration":174,"year":2026,"imdb":{"id":"tt45368240","rating":8.6,"votes":99907},"released":2026}
   },
   "shows": [
-    {"cinema":"cinestar","film":"crazychristmas","date":"2026-12-25","time":"10:45","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186700"},
-    {"cinema":"cinestar","film":"angrybirds3derfilm","date":"2026-12-25","time":"10:50","extras":["3D"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186658"},
-    {"cinema":"cinestar","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-25","time":"10:50","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186841"},
-    {"cinema":"cinestar","film":"festtagsspassmitpeppadaskinoerlebnis","date":"2026-12-25","time":"10:55","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186680"},
-    {"cinema":"cinestar","film":"jumanjiopenworld","date":"2026-12-25","time":"11:10","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186660"},
-    {"cinema":"cinestar","film":"asterixunddaskonigreichnubien","date":"2026-12-25","time":"11:25","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186667"},
     {"cinema":"cinestar","film":"katermithut","date":"2026-12-25","time":"11:40","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186663"},
     {"cinema":"cinestar","film":"dunepartthree","date":"2026-12-25","time":"11:45","extras":["IMAX"],"url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=185484"},
     {"cinema":"cinestar","film":"avengersdoomsday","date":"2026-12-25","time":"12:40","version":"OV","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186840"},
