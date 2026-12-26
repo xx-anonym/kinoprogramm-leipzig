@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:01:51.629Z",
+  "generatedAt": "2026-12-26T09:01:11.057Z",
   "days": ["2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":43},
@@ -25,8 +25,8 @@
     {"id":"passage","name":"Passage Kino","address":"Mönckebergstraße 17, 20095 Hamburg","location":[53.5507,9.9983],"website":"https://www.das-passage.de/","source":"kinoheld.de","status":"ok","shows":55},
     {"id":"savoy","name":"Savoy Filmtheater","address":"Steindamm 54, 20099 Hamburg-St. Georg","location":[53.5543,10.0143],"website":"https://www.savoy-filmtheater.de/","source":"kinoheld.de","status":"ok","shows":31},
     {"id":"studio","name":"Studio-Kino","address":"Bernstorffstraße 93-95, 22767 Hamburg","location":[53.5574,9.9584],"website":"https://www.studio-kino.de/","source":"kinoheld.de","status":"ok","shows":43},
-    {"id":"uci-mundsburg","name":"UCI Mundsburg","address":"Hamburger Straße 1-15, 22083 Hamburg-Barmbek","location":[53.5705,10.0272],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":240},
-    {"id":"uci-wandsbek","name":"UCI Smart City Wandsbek","address":"Friedrich-Ebert-Damm 134, 22047 Hamburg-Wandsbek","location":[53.5883,10.0967],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":265},
+    {"id":"uci-mundsburg","name":"UCI Mundsburg","address":"Hamburger Straße 1-15, 22083 Hamburg-Barmbek","location":[53.5705,10.0272],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":236},
+    {"id":"uci-wandsbek","name":"UCI Smart City Wandsbek","address":"Friedrich-Ebert-Damm 134, 22047 Hamburg-Wandsbek","location":[53.5883,10.0967],"website":"https://www.uci-kinowelt.de/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":262},
     {"id":"zeise","name":"Zeise Kinos","address":"Friedensallee 7-9, 22765 Hamburg-Ottensen","location":[53.5543,9.9278],"website":"https://www.zeise.de/","source":"kinoheld.de","status":"ok","shows":5},
     {"id":"cinema-paradiso","name":"Cinema Paradiso Bargteheide","address":"Hamburger Straße 3, 22941 Bargteheide","location":[53.7277,10.2587],"website":"https://www.kino-bargteheide.de/","source":"kinoheld.de","status":"ok","shows":40},
     {"id":"movieplexx","name":"Movieplexx Buchholz","address":"Bremer Straße 5, 21244 Buchholz in der Nordheide","location":[53.3273,9.8741],"website":"https://www.movieplexx.de/","source":"kinoheld.de","status":"ok","shows":24},
@@ -329,13 +329,6 @@
     "zwischendenwelten": {"title":"Zwischen den Welten","duration":103,"original":"Hijamat","year":2026,"imdb":{"id":"tt37427426","rating":5.7,"votes":62},"aka":["Hijamat"],"released":2026}
   },
   "shows": [
-    {"cinema":"uci-mundsburg","film":"avengersdoomsdayplf2ddeutschplf2d","date":"2026-12-26","time":"10:00"},
-    {"cinema":"uci-mundsburg","film":"dunepartthree","date":"2026-12-26","time":"10:00"},
-    {"cinema":"uci-mundsburg","film":"jumanjiopenworld","date":"2026-12-26","time":"10:00"},
-    {"cinema":"uci-mundsburg","film":"angrybirds3derfilm","date":"2026-12-26","time":"10:00"},
-    {"cinema":"uci-wandsbek","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-26","time":"10:00"},
-    {"cinema":"uci-wandsbek","film":"dunepartthreeimax","date":"2026-12-26","time":"10:00","version":"OV"},
-    {"cinema":"uci-wandsbek","film":"rafadantayfagordion","date":"2026-12-26","time":"10:00","version":"OmU"},
     {"cinema":"uci-mundsburg","film":"perfekteurlaub","date":"2026-12-26","time":"10:10"},
     {"cinema":"uci-wandsbek","film":"avengersdoomsdayplf2ddeutschplf2d","date":"2026-12-26","time":"10:15"},
     {"cinema":"cinestar-stade","film":"aufdersuchenachderweihnachtswerkstatt","date":"2026-12-26","time":"10:25","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118849"},
