@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-28T14:01:04.523Z",
+ "ratingsUpdated": "2026-12-28T15:01:07.220Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -2099,6 +2099,19 @@
   "cityofgod": {
    "id": "tt0317248",
    "title": "City of God",
+   "names": [
+    "City of God",
+    "Cidade de Deus"
+   ],
+   "released": 2002,
+   "seen": "2026-12-28",
+   "rating": 8.6,
+   "votes": 890714
+  },
+  "cityofgodboc": {
+   "id": "tt0317248",
+   "title": "City of God BOC",
+   "year": 2002,
    "names": [
     "City of God",
     "Cidade de Deus"
