@@ -2076,7 +2076,7 @@
    "id": null,
    "skip": true,
    "title": "CineSneak - Die Überraschungspreview",
-   "seen": "2026-12-14"
+   "seen": "2026-12-28"
   },
   "cinesneakovtheoriginalsurprisepreview": {
    "id": null,
@@ -11838,6 +11838,13 @@
     "Spider-Man: Brand New Day"
    ],
    "released": 2026
+  },
+  "spielfreiertag": {
+   "id": null,
+   "title": "Spielfreier Tag",
+   "checked": "2026-12-28",
+   "attempts": 1,
+   "seen": "2026-12-28"
   },
   "spiesamongus": {
    "id": "tt35520262",
