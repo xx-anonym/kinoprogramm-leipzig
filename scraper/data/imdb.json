@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-28T15:01:07.220Z",
+ "ratingsUpdated": "2026-12-28T16:01:05.848Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -3079,6 +3079,18 @@
    "checked": "2026-12-14",
    "attempts": 1,
    "seen": "2026-12-20"
+  },
+  "dunepartthreeenglvsmitdeutut": {
+   "id": "tt31378509",
+   "title": "Dune: Part Three - engl. VS mit deut. UT",
+   "year": 2026,
+   "names": [
+    "Dune: Part Three"
+   ],
+   "released": 2026,
+   "seen": "2026-12-28",
+   "rating": 7.8,
+   "votes": 118646
   },
   "dunepartthreeimax": {
    "id": null,
