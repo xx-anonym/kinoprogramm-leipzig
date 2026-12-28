@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:01:07.202Z",
+  "generatedAt": "2026-12-28T00:02:21.437Z",
   "days": ["2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02","2027-01-03","2027-01-04"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":176},
@@ -16,8 +16,8 @@
   "films": {
     "2026silvesterkonzertderberlinerphilharmoniker": {"title":"2026 Silvesterkonzert der Berliner Philharmoniker","duration":120,"original":"Berliner Philharmoniker: Silvesterkonzert 2026"},
     "alteliebe": {"title":"Alte Liebe","duration":111,"year":2026,"imdb":{"id":"tt44112686","rating":7.5,"votes":85},"released":2026},
-    "angrybirds3": {"title":"Angry Birds 3","duration":96},
-    "angrybirds3derfilm": {"title":"Angry Birds 3 - Der Film","duration":98,"original":"The Angry Birds Movie 3","year":2026},
+    "angrybirds3": {"title":"Angry Birds 3","duration":96,"imdb":{"id":"tt32557122","rating":5.6,"votes":735},"aka":["The Angry Birds Movie 3"],"released":2026},
+    "angrybirds3derfilm": {"title":"Angry Birds 3 - Der Film","duration":98,"original":"The Angry Birds Movie 3","year":2026,"imdb":{"id":"tt32557122","rating":5.6,"votes":735},"aka":["The Angry Birds Movie 3"],"released":2026},
     "asterixunddaskonigreichnubien": {"title":"Asterix und das Königreich Nubien","duration":88,"original":"Astérix - Le Royaume de Nubie","year":2026,"imdb":{"id":"tt32243339","rating":6.5,"votes":582},"aka":["Asterix: The Kingdom of Nubia","Astérix: Le Royaume de Nubie"],"released":2026},
     "aufdersuchenachderweihnachtswerkstatt": {"title":"Auf der Suche nach der Weihnachtswerkstatt","duration":72,"original":"Julenissens verksted","year":2026,"imdb":{"id":"tt41475646","rating":6.4,"votes":120},"aka":["Santa's Workshop","Julenissens verksted"],"released":2026},
     "avengersdoomsday": {"title":"Avengers: Doomsday","duration":150,"year":2026,"imdb":{"id":"tt21357150","rating":6.6,"votes":243709},"released":2026},
@@ -92,7 +92,7 @@
     "jackpotbeigeldhortdiefamilieauf": {"title":"Jackpot - Bei Geld hört die Familie auf"},
     "jimqueen": {"title":"Jim Queen","duration":85,"imdb":{"id":"tt36955518","rating":7.5,"votes":2339},"released":2026},
     "jimpa": {"title":"Jimpa","duration":114,"imdb":{"id":"tt23745668","rating":5.8,"votes":1396},"released":2025},
-    "jumanjiopenworld": {"title":"Jumanji: Open World","duration":121,"year":2026},
+    "jumanjiopenworld": {"title":"Jumanji: Open World","duration":121,"year":2026,"imdb":{"id":"tt26735127","rating":6.2,"votes":2764},"released":2026},
     "kinghindihindiomu": {"title":"King (Hindi) (Hindi OmU)"},
     "klubkinoklub": {"title":"Klubkinoklub"},
     "knalltheaterinderkinobar": {"title":"Knalltheater in der Kinobar","duration":70},
@@ -152,7 +152,7 @@
     "violettavillas": {"title":"Violetta Villas","duration":126,"year":2026,"imdb":{"id":"tt21151342","rating":5.6,"votes":120},"aka":["Tears of Neon"],"released":2026},
     "washabenwirgelacht": {"title":"Was haben wir gelacht","duration":98,"imdb":{"id":"tt43509005","rating":7.2,"votes":246},"released":2026},
     "weareallstrangers": {"title":"We are all Strangers","duration":157,"imdb":{"id":"tt13848364","rating":6.9,"votes":286},"aka":["Wo men bu shi mo sheng ren"],"released":2026},
-    "werwulf": {"title":"Werwulf","duration":121,"year":2026},
+    "werwulf": {"title":"Werwulf","duration":121,"year":2026,"imdb":{"id":"tt35514120","rating":7.7,"votes":2877},"released":2026},
     "westler": {"title":"Westler","duration":101,"imdb":{"id":"tt0090309","rating":6.6,"votes":486},"released":1985},
     "wieverhext": {"title":"Wie verhext","duration":109,"original":"Hexed","year":2026,"imdb":{"id":"tt38077943","rating":6.6,"votes":7100},"aka":["Hexed"],"released":2026},
     "wildhorsenine": {"title":"Wild Horse Nine","duration":117,"imdb":{"id":"tt15799564","rating":8.1,"votes":38731},"released":2026},
