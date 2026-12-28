@@ -20,7 +20,12 @@ const sources = {
     { date: TODAY, time: '17:00', title: 'Digger (OmU)', url: 'https://a.example/digger' },
     { date: '2026-10-04', time: '20:00', title: 'Gestern' },
     { date: '2026-11-20', time: '20:00', title: 'Vorpremiere im Vorverkauf' }, // nach der Woche → "Demnächst"
-    { date: '2026-12-24', time: '20:00', title: 'Zu weit in der Zukunft' },
+    { date: '2027-12-01', time: '20:00', title: 'Zu weit in der Zukunft' },
+    { date: '2027-03-02', time: '19:30', title: 'Drive - Best of Cinema' }, // Monate voraus angekündigt
+    // Nur der Filmstart bekannt, noch keine Uhrzeiten
+    { date: '2026-10-22', time: null, start: true, title: 'Premiere: MUSK', url: 'https://a.example/musk' },
+    { date: '2026-10-08', time: null, start: true, title: 'Digger', url: 'https://a.example/digger' }, // hat schon Termine
+    { date: '2026-10-01', time: null, start: true, title: 'Schon gestartet' },
   ],
   other: async () => [
     { date: '2026-10-06', time: '20:00', title: 'Alte Liebe' },
@@ -40,7 +45,7 @@ test('Vorstellungen werden gefiltert, vereinheitlicht und sortiert', async () =>
 
   const byId = Object.fromEntries(data.cinemas.map((c) => [c.id, c]));
   assert.equal(byId.a.status, 'ok');
-  assert.equal(byId.a.shows, 3);
+  assert.equal(byId.a.shows, 4);
   assert.equal(byId.b.status, 'error');
   assert.match(byId.b.message, /HTTP 503/);
   assert.equal(byId.c.status, 'ok');
@@ -57,8 +62,15 @@ test('Vorstellungen werden gefiltert, vereinheitlicht und sortiert', async () =>
   // Nur http(s)-Links
   assert.equal(data.shows.find((s) => s.cinema === 'a' && s.film === 'alteliebe').url, undefined);
   assert.ok(!data.shows.some((s) => s.date < TODAY));
-  // Die Woche der Seite bleibt bei 8 Tagen, Vorverkauf dahinter bis zu 60 Tage voraus
-  assert.deepEqual(data.shows.filter((s) => s.date > data.days.at(-1)).map((s) => s.film), ['vorpremiereimvorverkauf']);
+  // Die Woche der Seite bleibt bei 8 Tagen, Vorverkauf dahinter bis zu einem Jahr voraus
+  assert.deepEqual(data.shows.filter((s) => s.date > data.days.at(-1)).map((s) => s.film), ['vorpremiereimvorverkauf', 'drive']);
+  // Filmstart ohne Uhrzeit: eigene Liste, nicht bei den Vorstellungen; entfällt, sobald es Termine gibt
+  assert.deepEqual(data.starts, [{ cinema: 'a', film: 'musk', date: '2026-10-22', label: 'Premiere', url: 'https://a.example/musk' }]);
+  assert.equal(data.films.musk.title, 'Musk');
+  assert.ok(data.shows.every((s) => s.time));
+  assert.equal(byId.a.shows, 4, 'Filmstarts zählen nicht als Vorstellungen');
+  assert.match(formatProgram(data), /"starts": \[\n {4}\{"cinema":"a","film":"musk","date":"2026-10-22","label":"Premiere","url":"https:\/\/a\.example\/musk"\}\n {2}\]/);
+  assert.match(formatProgram({ ...data, starts: [] }), /"starts": \[\]\n\}/);
   const order = data.shows.map((s) => `${s.date} ${s.time}`);
   assert.deepEqual(order, [...order].sort());
 });
@@ -221,7 +233,7 @@ test('formatProgram erzeugt gültiges JSON mit einer Zeile pro Vorstellung', asy
   const text = formatProgram(data);
   assert.deepEqual(JSON.parse(text), data);
   const showLines = text.split('\n').filter((l) => l.includes('"cinema":'));
-  assert.equal(showLines.length, data.shows.length);
+  assert.equal(showLines.length, data.shows.length + data.starts.length);
 });
 
 test('Mail erst, wenn ein Problem drei Läufe in Folge besteht – und nicht jede Stunde', async () => {

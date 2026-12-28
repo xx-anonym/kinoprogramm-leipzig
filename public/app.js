@@ -97,8 +97,26 @@ function currentFilms() {
   return currentFilmsCache.films;
 }
 
-/** "Demnächst": Filme und Sondervorstellungen, die erst nach den angezeigten Tagen laufen. */
-const isLater = (show) => show.date > lastShownDay() && !currentFilms().has(show.film);
+/**
+ * Filme, von denen das Kino nur den Start nennt, noch ohne Uhrzeiten (program.json: starts) – als
+ * Vorstellungen ohne Zeit (`start: true`), die nur unter „Demnächst“ erscheinen.
+ */
+let startsCache = { key: null, shows: [] };
+function startShows() {
+  if (startsCache.key !== state.data.generatedAt) {
+    startsCache = {
+      key: state.data.generatedAt,
+      shows: (state.data.starts ?? []).map((s) => ({ ...s, time: '', start: true })),
+    };
+  }
+  return startsCache.shows;
+}
+
+/**
+ * "Demnächst": Filme und Sondervorstellungen, die erst nach den angezeigten Tagen laufen – und Filme mit
+ * angekündigtem Start, für die es noch keine Uhrzeiten gibt (auch wenn der Start in diese Woche fällt).
+ */
+const isLater = (show) => (show.start || show.date > lastShownDay()) && !currentFilms().has(show.film);
 
 /** Gehört die Vorstellung zum gewählten Tag (oder zu "Demnächst")? */
 const inSelectedDay = (show) => (state.day === LATER ? isLater(show) : show.date === state.day);
@@ -234,7 +252,10 @@ function matchesQuery(show, tokens) {
 function visibleShows() {
   const tokens = queryTokens();
   const now = berlinNow();
-  return state.data.shows.filter((s) => inSelectedDay(s) && !isExcluded(s.cinema) && matchesTime(s, now) && matchesQuery(s, tokens));
+  const shows = state.data.shows.filter((s) => inSelectedDay(s) && !isExcluded(s.cinema) && matchesTime(s, now) && matchesQuery(s, tokens));
+  if (state.day !== LATER) return shows;
+  // Filmstarts ohne Uhrzeit: der Zeitfilter greift hier nicht
+  return [...shows, ...startShows().filter((s) => isLater(s) && !isExcluded(s.cinema) && matchesQuery(s, tokens))];
 }
 
 function groupBy(items, keyFn) {
@@ -300,7 +321,18 @@ function endTime(show, duration = state.data.films[show.film]?.duration) {
   return `${String(Math.floor(total / 60)).padStart(2, '0')}:${String(total % 60).padStart(2, '0')}`;
 }
 
+/** Filmstart ohne Uhrzeit: „ab Do 21.01.“ */
+function startChip(show) {
+  const label = show.label ? `<span class="badge badge-event" title="${escapeHtml(show.label)}">${escapeHtml(show.label.length > 24 ? `${show.label.slice(0, 23).trimEnd()}…` : show.label)}</span>` : '';
+  const tip = [show.label, 'Start laut Kino – die Uhrzeiten stehen noch nicht fest'].filter(Boolean).join(' · ');
+  const inner = `<span><span class="date">ab ${weekday(show.date)} ${shortDate(show.date)}</span> <span class="soon">Zeiten folgen</span></span>${label}`;
+  return show.url
+    ? `<a class="time time-start" href="${escapeHtml(show.url)}" target="_blank" rel="noopener" title="${escapeHtml(tip)}">${inner}</a>`
+    : `<span class="time time-start" title="${escapeHtml(tip)}">${inner}</span>`;
+}
+
 function timeChip(show, now, duration = state.data.films[show.film]?.duration, { withDate = false } = {}) {
+  if (show.start) return startChip(show);
   const past = show.date === now.date && show.time < now.time;
   // In "Demnächst" steht das Datum vorn – dafür ohne Endzeit, sonst werden die Knöpfe zu breit
   const end = withDate ? null : endTime(show, duration);
@@ -395,6 +427,7 @@ function starButton(show, title) {
 
 /** Uhrzeit mit Merken-Stern dahinter. */
 function showItem(show, now) {
+  if (show.start) return `<span class="show">${startChip(show)}</span>`; // ohne Uhrzeit nichts zu merken
   const chip = timeChip(show, now, undefined, { withDate: state.day === LATER });
   return `<span class="show">${chip}${starButton(show, state.data.films[show.film]?.title ?? '')}</span>`;
 }
@@ -664,7 +697,7 @@ function renderByFilm(shows, now) {
 function renderDays(today) {
   const days = Array.from({ length: DAYS_SHOWN }, (_, i) => addDays(today, i));
   const after = lastShownDay();
-  const later = state.data.shows.some(isLater)
+  const later = state.data.shows.some(isLater) || startShows().some(isLater)
     ? `<button type="button" class="day day-later" data-day="${LATER}" aria-pressed="${state.day === LATER}" title="Vorverkauf: Filme und Sondervorstellungen, die erst nach dem ${shortDate(after)} laufen">Demnächst<small>ab ${shortDate(addDays(after, 1))}</small></button>`
     : '';
   $('#days').innerHTML =
@@ -681,6 +714,7 @@ function renderFilterPanel() {
   const counts = {};
   const now = berlinNow();
   for (const s of data.shows) if (inSelectedDay(s) && matchesTime(s, now)) counts[s.cinema] = (counts[s.cinema] || 0) + 1;
+  if (state.day === LATER) for (const s of startShows()) if (isLater(s)) counts[s.cinema] = (counts[s.cinema] || 0) + 1;
   $('#filter-list').innerHTML = data.cinemas
     .map((c) => {
       const km = cinemaDistance(c);
@@ -791,9 +825,11 @@ function renderEmpty() {
     const upcoming = state.data.shows.filter(
       (s) => (s.date > now.date || (s.date === now.date && s.time >= now.time)) && matchesQuery(s, tokens),
     );
+    // Filmstarts ohne Uhrzeit zählen für den Sprung nach „Demnächst“ mit
+    upcoming.push(...startShows().filter((s) => isLater(s) && matchesQuery(s, tokens)));
     const reachable = upcoming.filter((s) => !isExcluded(s.cinema));
     const last = lastShownDay();
-    const days = [...new Set(reachable.filter((s) => s.date <= last).map((s) => s.date))].sort();
+    const days = [...new Set(reachable.filter((s) => !s.start && s.date <= last).map((s) => s.date))].sort();
     const jumps = [
       ...days.map((d) => `<button type="button" class="day" data-jump="${d}">${dayLabel(d, state.today)}<small>${shortDate(d)}</small></button>`),
       ...(reachable.some(isLater) ? [`<button type="button" class="day day-later" data-jump="${LATER}">Demnächst</button>`] : []),
@@ -824,7 +860,7 @@ function renderProgram() {
   }
   const note =
     state.day === LATER
-      ? `<p class="later-note">Schon im Vorverkauf: Filme, Vorpremieren und Sondervorstellungen, die erst nach dem ${weekday(lastShownDay())} ${shortDate(lastShownDay())} laufen.</p>`
+      ? `<p class="later-note">Schon im Vorverkauf: Filme, Vorpremieren und Sondervorstellungen, die erst nach dem ${weekday(lastShownDay())} ${shortDate(lastShownDay())} laufen.${shows.some((s) => s.start) ? ' Bei „Zeiten folgen“ hat das Kino nur den Start angekündigt.' : ''}</p>`
       : '';
   main.innerHTML = note + (state.view === 'film' ? renderByFilm(shows, now) : renderByCinema(shows, now));
 }

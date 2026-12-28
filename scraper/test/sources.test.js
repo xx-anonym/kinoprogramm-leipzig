@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 
 import { parseCinestar } from '../src/sources/cinestar.js';
 import { parseCinetixx } from '../src/sources/cinetixx.js';
-import { parsePassage, parsePassageDuration, parsePassageFilm, parsePassagePreview } from '../src/sources/passage.js';
+import { parsePassage, parsePassageDuration, parsePassageFilm, parsePassagePreview, parsePassageStart } from '../src/sources/passage.js';
 import { parseSchauburg } from '../src/sources/schauburg.js';
 import { parseCineprog } from '../src/sources/cineprog.js';
 import { parseKinozeit } from '../src/sources/kinozeit.js';
@@ -44,6 +44,27 @@ test('CineStar: Filmlänge aus den abgerufenen Details', () => {
 test('CineStar: ohne Ticketlink wird die Filmseite verlinkt', () => {
   const [show] = parseCinestar(JSON.parse(fixture('cinestar.json')));
   assert.equal(show.url, 'https://www.cinestar.de/kino-leipzig/film/digger');
+});
+
+test('CineStar: angekündigte Veranstaltung noch ohne Uhrzeiten → nur der Termin (für „Demnächst“)', () => {
+  const items = [
+    {
+      title: 'Happy Family Preview: Die Wikingerprinzessin – Volle Fahrt voraus!',
+      startDate: '2027-01-10 00:00 CET',
+      detailLink: '/kino-leipzig/veranstaltung-happy-family-preview',
+      showtimes: [],
+    },
+    { title: 'CineSneak - Die Überraschungspreview', detailLink: '/kino-leipzig/veranstaltung-cinesneak' }, // ohne Datum: nichts
+  ];
+  assert.deepEqual(parseCinestar(items), [
+    {
+      date: '2027-01-10',
+      time: null,
+      start: true,
+      title: 'Happy Family Preview: Die Wikingerprinzessin – Volle Fahrt voraus!',
+      url: 'https://www.cinestar.de/kino-leipzig/veranstaltung-happy-family-preview',
+    },
+  ]);
 });
 
 test('Cinetixx: Fassung aus dem Sprachfeld, Saal und https-Buchungslink', () => {
@@ -99,6 +120,16 @@ test('Passage Kinos: Vorschau und Termine von der Filmseite (für „Demnächst�
   ]);
   assert.equal(parsePassageDuration(fixture('passage-film-vorschau.html')), 135);
   assert.deepEqual(parsePassageFilm('<title>Ohne Termine — Passage Kinos Leipzig</title>', url), []);
+});
+
+test('Passage Kinos: Filmstart ohne Termine („Ab 21. Januar 2027“)', () => {
+  const html = fixture('passage-film-start.html');
+  assert.equal(parsePassageStart(html), '2027-01-21');
+  assert.deepEqual(parsePassageFilm(html, 'https://www.passage-kinos.de/musk'), []);
+  // Filme mit Terminen haben kein „Ab …“
+  assert.equal(parsePassageStart(fixture('passage-film-vorschau.html')), null);
+  assert.equal(parsePassageStart('<div class="film-header-subline"><p>Ab 3. Mai 2027</p></div>'), '2027-05-03');
+  assert.equal(parsePassageStart('<div class="film-header-subline"><p>Ab 3. Brumaire 2027</p></div>'), null);
 });
 
 test('Passage Kinos: Filmlänge von der Filmseite', () => {

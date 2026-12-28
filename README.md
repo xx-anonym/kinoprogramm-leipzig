@@ -10,7 +10,10 @@ Die Daten werden **stündlich** automatisch aktualisiert (GitHub Actions, angest
 und die Seiten liegen kostenlos bei Vercel.
 
 - Tagesauswahl für die nächsten 7 Tage, dahinter „Demnächst“: Filme, Vorpremieren und
-  Sondervorstellungen, die erst später laufen und schon im Vorverkauf sind (bis zu 60 Tage voraus)
+  Sondervorstellungen, die erst später laufen und schon im Vorverkauf sind (bis zu einem Jahr voraus).
+  Nennt ein Kino für einen Film nur den Start, noch ohne Uhrzeiten (Passage Kinos: „Ab 21. Januar“,
+  CineStar: Veranstaltungen vor Vorverkaufsbeginn), steht er dort als „ab Do 21.01. · Zeiten folgen“
+  (`program.json`: `starts`).
 - Ansicht **nach Kino** oder **nach Film** („Wo läuft der Film noch?“ per Klick auf den Titel)
 - Kinos ein-/ausblenden und Beginn eingrenzen („ab 18:00“, „bis 20:00“, „ab jetzt“) – wird im
   Browser gemerkt; Suche nach Titel oder Fassung (z. B. „omu“)

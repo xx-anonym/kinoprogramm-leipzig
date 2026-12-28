@@ -9,6 +9,11 @@ const localDate = (st) => /^(\d{4}-\d{2}-\d{2})/.exec(st?.datetime ?? '')?.[1];
 export function parseCinestar(items, { ticketingLink, durations } = {}) {
   const shows = [];
   for (const item of items) {
+    // Angekündigt, aber noch ohne Uhrzeiten (Vorverkauf startet später): nur der Termin, für „Demnächst“
+    const start = /^(\d{4}-\d{2}-\d{2})/.exec(item.startDate ?? '')?.[1];
+    if (!item.showtimes?.length && start) {
+      shows.push({ date: start, time: null, start: true, title: item.title, url: item.detailLink ? BASE + item.detailLink : null });
+    }
     for (const st of item.showtimes ?? []) {
       // "2026-10-07 19:50 CEST" – bereits Ortszeit
       const m = /^(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2})/.exec(st.datetime ?? '');

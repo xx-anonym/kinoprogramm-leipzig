@@ -24,8 +24,11 @@ import { kinozeit } from './sources/kinozeit.js';
 
 /** Heute + 7 Tage, damit die Seite auch am Folgetag noch eine volle Woche zeigt. */
 export const DAYS = 8;
-/** So weit voraus bleiben Vorstellungen erhalten – für "Demnächst" (Vorpremieren, Vorverkauf). */
-export const AHEAD_DAYS = 60;
+/**
+ * So weit voraus bleiben Vorstellungen erhalten – für "Demnächst" (Vorpremieren, Vorverkauf). Die Kinos
+ * kündigen Sonderveranstaltungen teils Monate vorher an (z. B. CineStar „Best of Cinema“, Opern-Übertragungen).
+ */
+export const AHEAD_DAYS = 365;
 
 export const SOURCES = { cinestar, cinetixx, passage, schauburg, cineprog, ical, kinoheld, kinozeit };
 
@@ -53,11 +56,15 @@ export const ALERT_AFTER_MS = 110 * 60 * 1000;
 // Zu einem Kino höchstens eine Mail pro Tag – auch wenn seine Seite ständig ausfällt und wiederkommt
 export const ALERT_REPEAT_MS = 20 * 60 * 60 * 1000;
 
-/** Bereinigt die Rohdaten einer Quelle: Titel/Fassung trennen, Zeitraum filtern. */
+/**
+ * Bereinigt die Rohdaten einer Quelle: Titel/Fassung trennen, Zeitraum filtern.
+ * Einträge mit `start: true` haben keine Uhrzeit: das Kino nennt nur den Filmstart (landen in `starts`).
+ */
 function normalizeShows(rawShows, cinemaId, { first, last }) {
   const result = [];
   for (const raw of rawShows) {
-    if (!raw?.date || !raw?.time || raw.date < first || raw.date > last) continue;
+    const start = raw?.start === true;
+    if (!raw?.date || (!raw?.time && !start) || raw.date < first || raw.date > last) continue;
     const parsed = parseTitle(raw.title);
     if (!parsed.title) continue;
     // "Premiere: ALTE LIEBE" → Film "ALTE LIEBE" mit Etikett "Premiere"
@@ -65,7 +72,8 @@ function normalizeShows(rawShows, cinemaId, { first, last }) {
     result.push({
       cinema: cinemaId,
       date: raw.date,
-      time: raw.time,
+      time: start ? null : raw.time,
+      ...(start ? { start } : {}),
       title: event.title,
       label: raw.label || event.label,
       version: pickVersion(raw.version, parsed.version),
@@ -149,8 +157,9 @@ async function fetchPrimary(config, context, fetchOne) {
 function previousShows(previous, cinemaId, range) {
   if (!previous?.shows) return [];
   const films = previous.films ?? {};
+  const starts = (previous.starts ?? []).map((s) => ({ ...s, start: true }));
   return normalizeShows(
-    previous.shows
+    [...previous.shows, ...starts]
       .filter((s) => s.cinema === cinemaId)
       .map((s) => {
         const film = films[s.film] ?? {};
@@ -219,7 +228,7 @@ export async function collect({
       // schlagen. (Waren nur noch heutige, schon begonnene übrig, ist "nichts" dagegen normal.)
       if (raw.length === 0) {
         const old = previousShows(previous, cinema.id, range);
-        if (old.some((s) => s.date > today || (s.date === today && s.time > nowTime))) {
+        if (old.some((s) => !s.start && (s.date > today || (s.date === today && s.time > nowTime)))) {
           return {
             cinema: { ...base, status: 'stale', message: 'Keine Vorstellungen gefunden – hat sich die Webseite des Kinos geändert?' },
             shows: old,
@@ -245,8 +254,12 @@ export async function collect({
   const films = {};
   const seen = new Set();
   const shows = [];
+  const starts = [];
   const cinemaOrder = new Map(results.map((r, i) => [r.cinema.id, i]));
+  // Nur der Filmstart bekannt? Überflüssig, sobald das Kino Termine für den Film nennt.
+  const timed = new Set(allShows.filter((s) => !s.start).map((s) => `${s.cinema}|${filmKey(s.title)}`));
   for (const s of allShows) {
+    if (s.start && timed.has(`${s.cinema}|${filmKey(s.title)}`)) continue;
     const film = filmKey(s.title);
     const dedupeKey = [s.cinema, s.date, s.time, film, s.version ?? ''].join('|');
     if (seen.has(dedupeKey)) continue;
@@ -267,6 +280,10 @@ export async function collect({
         if (imdb.released) films[film].released = imdb.released;
       }
     }
+    if (s.start) {
+      starts.push({ cinema: s.cinema, film, date: s.date, ...(s.label ? { label: s.label } : {}), ...(s.url ? { url: s.url } : {}) });
+      continue;
+    }
     const show = { cinema: s.cinema, film, date: s.date, time: s.time };
     if (s.version) show.version = s.version;
     if (s.extras.length) show.extras = s.extras;
@@ -282,6 +299,7 @@ export async function collect({
       cinemaOrder.get(a.cinema) - cinemaOrder.get(b.cinema) ||
       films[a.film].title.localeCompare(films[b.film].title, 'de'),
   );
+  starts.sort((a, b) => a.date.localeCompare(b.date) || films[a.film].title.localeCompare(films[b.film].title, 'de'));
 
   const counts = {};
   for (const s of shows) counts[s.cinema] = (counts[s.cinema] ?? 0) + 1;
@@ -305,6 +323,7 @@ export async function collect({
     cinemas: cinemaList,
     films: Object.fromEntries(Object.entries(films).sort(([, a], [, b]) => a.title.localeCompare(b.title, 'de'))),
     shows,
+    starts, // Filme, von denen nur der Start bekannt ist (noch ohne Uhrzeiten) – für "Demnächst"
   };
 }
 
@@ -320,7 +339,8 @@ export function formatProgram(data) {
     `  "days": ${JSON.stringify(data.days)},`,
     `  "cinemas": [\n${list(data.cinemas)}\n  ],`,
     `  "films": {\n${films}\n  },`,
-    `  "shows": [\n${list(data.shows)}\n  ]`,
+    `  "shows": [\n${list(data.shows)}\n  ],`,
+    `  "starts": [${data.starts?.length ? `\n${list(data.starts)}\n  ` : ''}]`,
     '}',
     '',
   ].join('\n');

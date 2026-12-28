@@ -520,6 +520,17 @@ main {
   white-space: nowrap;
 }
 
+.time-start {
+  background: none;
+  border: 1px dashed var(--chip-text);
+  font-weight: 400;
+}
+
+.time-start .soon {
+  color: var(--muted);
+  font-size: 0.85em;
+}
+
 a.time:hover {
   background: var(--accent);
   color: var(--accent-text);
