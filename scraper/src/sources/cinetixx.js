@@ -1,4 +1,4 @@
-// Cinetixx: Ticketsystem von Kinobar Prager Frühling, Luru Kino und Schaubühne Lindenfels.
+// Cinetixx: Ticketsystem von Kinobar Prager Frühling, Luru Kino, Schaubühne Lindenfels und Cinémathèque.
 import { fetchJson } from '../lib/http.js';
 import { versionFromText } from '../lib/normalize.js';
 

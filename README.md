@@ -58,6 +58,7 @@ ihren Ticketsystemen – kinoprogramm-leipzig.de wird nicht benötigt:
 | Kinobar Prager Frühling | Ticketsystem Cinetixx |
 | Luru Kino in der Spinnerei | Ticketsystem Cinetixx |
 | Schaubühne Lindenfels | Ticketsystem Cinetixx |
+| Cinémathèque Leipzig (CINÉ und naTo) | Ticketsystem Cinetixx |
 | Cineding | iCal-Kalender von cineding-leipzig.de |
 
 ¹ cineplex.de und uci-kinowelt.de blockieren automatische Abrufe (Cloudflare); kinoheld führt das
