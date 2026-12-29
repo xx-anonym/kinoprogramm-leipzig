@@ -90,6 +90,15 @@ export const CINEMAS = [
     source: { type: 'cinetixx', cinemaId: '1898834974' },
   },
   {
+    id: 'cinematheque',
+    name: 'Cinémathèque Leipzig',
+    address: 'Karl-Liebknecht-Str. 109, 04275 Leipzig',
+    location: [51.3199, 12.3738],
+    website: 'https://cinematheque-leipzig.de/',
+    // Spielt auch in der naTo (Karl-Liebknecht-Str. 46) – Cinetixx nennt den Spielort als Saal
+    source: { type: 'cinetixx', cinemaId: '2258131773' },
+  },
+  {
     id: 'cineding',
     name: 'Cineding',
     address: 'Karl-Heine-Str. 83, 04229 Leipzig',
