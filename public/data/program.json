@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T08:01:02.572Z",
+  "generatedAt": "2026-12-29T09:00:59.917Z",
   "days": ["2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02","2027-01-03","2027-01-04","2027-01-05"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":150},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":218},
-    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":320},
+    {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":321},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":218},
     {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":202},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":65},
@@ -935,6 +935,7 @@
     {"cinema":"cinestar","film":"asterixunddaskonigreichnubien","date":"2027-01-03","time":"10:55","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=186953"},
     {"cinema":"uci","film":"angrybirds3derfilm","date":"2027-01-03","time":"11:00"},
     {"cinema":"uci","film":"wieverhext","date":"2027-01-03","time":"11:00"},
+    {"cinema":"cinestar","film":"familienweihnachtenukromu","date":"2027-01-03","time":"11:00","version":"OmU","url":"https://webticketing3.cinestar.de/?cinemaId=43337&movieSessionId=187066"},
     {"cinema":"regina","film":"avengersdoomsday","date":"2027-01-03","time":"11:00","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1119840%26apos%3B"},
     {"cinema":"regina","film":"wieverhext","date":"2027-01-03","time":"11:00","url":"https://www.kinoleipzig.com/ticket?l=*kinoheld*cinemaPath%3A%20%26apos%3Bkino-leipzig%2Fregina-palast%26apos%3B%2C%0Atarget%3A%20%26apos%3Bself%26apos%3B%2C%0AnoChange%3A%20true%2C%0Arb%3A%20%26apos%3B1%26apos%3B%2C%0Alang%3A%20%26apos%3Bde%26apos%3B%2C%0Amode%3A%20%26apos%3Bwidget%26apos%3B%2C%0AshowId%3A%20%26apos%3B1119910%26apos%3B"},
     {"cinema":"passage","film":"asterixunddaskonigreichnubien","date":"2027-01-03","time":"11:00","screen":"Wintergarten","url":"https://www.passage-kinos.de/asterix-und-das-koenigreich-nubien"},
