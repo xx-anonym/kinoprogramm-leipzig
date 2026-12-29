@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-29T00:01:13.321Z",
+ "ratingsUpdated": "2026-12-29T03:01:02.998Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -947,6 +947,18 @@
    "checked": "2026-12-24",
    "attempts": 3,
    "seen": "2026-12-29"
+  },
+  "babettesfest": {
+   "id": "tt0092603",
+   "title": "Babettes Fest",
+   "names": [
+    "Babette's Feast",
+    "Babettes gæstebud"
+   ],
+   "released": 1987,
+   "seen": "2026-12-29",
+   "rating": 7.8,
+   "votes": 24521
   },
   "backrooms": {
    "id": "tt26657236",
@@ -7208,6 +7220,17 @@
    ],
    "released": 2026
   },
+  "legacydaserbedermenschheit": {
+   "id": "tt13983714",
+   "title": "Legacy - Das Erbe der Menschheit",
+   "names": [
+    "Legacy, notre héritage"
+   ],
+   "released": 2021,
+   "seen": "2026-12-29",
+   "rating": 8.2,
+   "votes": 342
+  },
   "legend": {
    "id": "tt3569230",
    "title": "Legend",
@@ -7910,6 +7933,17 @@
    "checked": "2026-12-28",
    "attempts": 1,
    "seen": "2026-12-29"
+  },
+  "manchemogensheiss": {
+   "id": "tt0053291",
+   "title": "Manche mögen's heiß",
+   "names": [
+    "Some Like It Hot"
+   ],
+   "released": 1959,
+   "seen": "2026-12-29",
+   "rating": 8.2,
+   "votes": 310097
   },
   "manhunter": {
    "id": "tt0091474",
@@ -10928,6 +10962,17 @@
    "attempts": 2,
    "seen": "2026-11-05"
   },
+  "salzdererde": {
+   "id": "tt3674140",
+   "title": "Das Salz der Erde",
+   "names": [
+    "The Salt of the Earth"
+   ],
+   "released": 2014,
+   "seen": "2026-12-29",
+   "rating": 8.4,
+   "votes": 25722
+  },
   "salzundwasser": {
    "id": "tt44428638",
    "title": "Salz und Wasser",
@@ -11957,6 +12002,17 @@
    ],
    "released": 1988
   },
+  "stolzundvorurteil": {
+   "id": "tt0414387",
+   "title": "Stolz & Vorurteil",
+   "names": [
+    "Pride & Prejudice"
+   ],
+   "released": 2005,
+   "seen": "2026-12-29",
+   "rating": 7.8,
+   "votes": 389413
+  },
   "storyofthebalticuniversity": {
    "id": null,
    "title": "The Story of the Baltic University",
@@ -12587,6 +12643,12 @@
    "checked": "2026-11-20",
    "attempts": 1,
    "seen": "2026-11-23"
+  },
+  "u2konzertfilm": {
+   "id": null,
+   "skip": true,
+   "title": "U2 Konzertfilm",
+   "seen": "2026-12-29"
   },
   "ubenubenubenavefskfolgt": {
    "id": "tt28450427",
