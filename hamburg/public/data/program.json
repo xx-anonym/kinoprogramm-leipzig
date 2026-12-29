@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:02:53.161Z",
+  "generatedAt": "2026-12-29T01:01:16.268Z",
   "days": ["2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02","2027-01-03","2027-01-04","2027-01-05"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":32},
@@ -2443,7 +2443,7 @@
     {"cinema":"kts-geesthacht","film":"tributevonpanemsunriseonthereaping","date":"2027-01-05","time":"19:30","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=1351094445&showId=3759265262&bgswitch=false&resize=false"},
     {"cinema":"spectrum","film":"avengersdoomsday","date":"2027-01-05","time":"19:30","extras":["3D"],"url":"https://www.kinoheld.de/kino/norderstedt/spectrum-kino-center-norderstedt/vorstellung/83713"},
     {"cinema":"beluga","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2027-01-05","time":"19:30","screen":"Kino 7","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762752038&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"youcanseeeverything","date":"2027-01-05","time":"19:30","version":"OmU","screen":"Kino 6 - Arthouse","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3764012572&bgswitch=false&resize=false"},
+    {"cinema":"beluga","film":"youcanseeeverythingenglischesoriginalmitdeutschenuntertiteln","date":"2027-01-05","time":"19:30","version":"OmU","screen":"Kino 6 - Arthouse","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3764012572&bgswitch=false&resize=false"},
     {"cinema":"cinestar-stade","film":"carriedessatansjungstetochter","date":"2027-01-05","time":"19:30","label":"Best of Cinema","url":"https://webticketing3.cinestar.de/?cinemaId=38678&movieSessionId=118320"},
     {"cinema":"cinemotion-winsen","film":"avengersdoomsday","date":"2027-01-05","time":"19:30","extras":["3D"],"url":"https://www.kinoheld.de/kino/winsen/kinocenter-winsen/vorstellung/77606"},
     {"cinema":"abaton","film":"dunepartthree","date":"2027-01-05","time":"19:40","url":"https://www.kinoheld.de/kino/hamburg/abaton-kino-hamburg/vorstellung/600371"},
