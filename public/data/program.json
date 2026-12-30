@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T23:01:25.574Z",
+  "generatedAt": "2026-12-30T23:47:55.753Z",
   "days": ["2026-12-31","2027-01-01","2027-01-02","2027-01-03","2027-01-04","2027-01-05","2027-01-06","2027-01-07"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":248},
     {"id":"uci","name":"UCI Nova Eventis","address":"Merseburger Str. 17a, Günthersdorf (Nova Eventis)","location":[51.3461,12.1755],"website":"https://www.uci-kinowelt.de/programm/leipzig/","source":"kinoheld.de + kino-zeit.de","status":"ok","shows":265},
     {"id":"cinestar","name":"CineStar Petersbogen","address":"Petersstraße 44, 04109 Leipzig","location":[51.3375,12.3748],"website":"https://www.cinestar.de/kino-leipzig","source":"cinestar.de","status":"ok","shows":253},
     {"id":"regina","name":"Regina Palast","address":"Dresdner Straße 56, 04317 Leipzig","location":[51.3392,12.4014],"website":"https://www.kinoleipzig.com/","source":"kinoleipzig.com","status":"ok","shows":160},
-    {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"stale","message":"fetch failed (UND_ERR_CONNECT_TIMEOUT)","shows":152,"since":"2026-12-30T23:01:25.574Z"},
+    {"id":"passage","name":"Passage Kinos","address":"Hainstraße 19a, 04109 Leipzig","location":[51.3422,12.3728],"website":"https://www.passage-kinos.de/","source":"passage-kinos.de","status":"ok","shows":152},
     {"id":"schauburg","name":"Schauburg","address":"Antonienstraße 21, 04229 Leipzig","location":[51.3202,12.3285],"website":"https://www.schauburg-leipzig.de/","source":"schauburg-leipzig.de","status":"ok","shows":47},
     {"id":"kinobar","name":"Kinobar Prager Frühling","address":"Bernhard-Göring-Str. 152, 04277 Leipzig","location":[51.311,12.3763],"website":"https://www.kinobar-leipzig.de/","source":"cinetixx.de","status":"ok","shows":51},
     {"id":"luru","name":"Luru Kino in der Spinnerei","address":"Spinnereistr. 7, 04179 Leipzig","location":[51.3275,12.3195],"website":"https://www.luru-kino.de/","source":"cinetixx.de","status":"ok","shows":18},
@@ -95,7 +95,7 @@
     "gamingimkino3stunden": {"title":"Gaming im Kino - 3 Stunden","duration":145,"original":"3","year":2012},
     "glennkilleinschafskrimi": {"title":"Glennkill: Ein Schafskrimi","imdb":{"id":"tt32565993","rating":7.3,"votes":135407},"aka":["The Sheep Detectives"],"released":2026},
     "grussevommars": {"title":"GRÜßE VOM MARS","duration":84,"imdb":{"id":"tt32414401","rating":6.9,"votes":117},"aka":["Greetings from Mars"],"released":2024},
-    "gutenabendduschone": {"title":"Guten Abend, Du Schöne","duration":99},
+    "gutenabendduschone": {"title":"Guten Abend, du schöne","duration":99},
     "haus4": {"title":"Haus 4","duration":80},
     "heimsuchungeinejahrhundertgeschichte": {"title":"Heimsuchung - Eine Jahrhundertgeschichte","duration":121,"imdb":{"id":"tt38805050","rating":6.5,"votes":492},"aka":["Visitation","Heimsuchung"],"released":2026},
     "heleneweigelrevolutionarinimrampenlicht": {"title":"Helene Weigel - Revolutionärin im Rampenlicht","duration":106,"released":2026},
