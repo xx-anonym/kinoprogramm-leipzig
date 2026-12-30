@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-30T12:01:08.078Z",
+ "ratingsUpdated": "2026-12-30T17:01:03.385Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -37,6 +37,17 @@
    ],
    "released": 1968,
    "seen": "2026-12-17",
+   "rating": 8.3,
+   "votes": 800616
+  },
+  "2001odysseeimweltraum": {
+   "id": "tt0062622",
+   "title": "2001 - Odyssee im Weltraum",
+   "names": [
+    "2001: A Space Odyssey"
+   ],
+   "released": 1968,
+   "seen": "2026-12-30",
    "rating": 8.3,
    "votes": 800616
   },
@@ -252,7 +263,7 @@
    "id": "tt45369856",
    "title": "Albrecht Weinberg - Es ist immer in meinem Kopf",
    "year": 2026,
-   "seen": "2026-11-09",
+   "seen": "2026-12-30",
    "rating": 8.5,
    "votes": 9,
    "names": [
@@ -404,7 +415,7 @@
   "amadeus": {
    "id": "tt0086879",
    "title": "Amadeus",
-   "seen": "2026-11-08",
+   "seen": "2026-12-30",
    "rating": 8.4,
    "votes": 477750,
    "names": [
@@ -562,6 +573,13 @@
    "skip": true,
    "title": "Animationskurzfilme",
    "seen": "2026-12-15"
+  },
+  "antiaggressivaeinenvchtdokumentation": {
+   "id": null,
+   "title": "ANTIAGGRESSIVA – Eine NVCHT Dokumentation",
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "seen": "2026-12-30"
   },
   "aprilx": {
    "id": "tt30850718",
@@ -1008,7 +1026,7 @@
   "barbarabuserpionierindernachhaltigkeit": {
    "id": "tt39302471",
    "title": "Barbara Buser - Pionierin der Nachhaltigkeit",
-   "seen": "2026-11-23",
+   "seen": "2026-12-30",
    "rating": 6.8,
    "votes": 12,
    "names": [
@@ -1134,6 +1152,66 @@
    "title": "Bernd Meiners Kurzfilmnacht",
    "seen": "2026-12-21"
   },
+  "bestofcinemabangboombang": {
+   "id": "tt0135790",
+   "title": "Best Of Cinema: Bang Boom Bang",
+   "year": 1999,
+   "names": [
+    "Bang Boom Bang - Ein todsicheres Ding"
+   ],
+   "released": 1999,
+   "seen": "2026-12-30",
+   "rating": 7.5,
+   "votes": 11708
+  },
+  "bestofcinemacarriedessatansjungstetochter": {
+   "id": "tt0074285",
+   "title": "Best Of Cinema: Carrie - Des Satans jüngste Tochter",
+   "year": 1976,
+   "names": [
+    "Carrie"
+   ],
+   "released": 1976,
+   "seen": "2026-12-30",
+   "rating": 7.4,
+   "votes": 240397
+  },
+  "bestofcinemacityofgod": {
+   "id": "tt0317248",
+   "title": "Best Of Cinema: City Of God",
+   "names": [
+    "City of God",
+    "Cidade de Deus"
+   ],
+   "released": 2002,
+   "seen": "2026-12-30",
+   "rating": 8.6,
+   "votes": 890964
+  },
+  "bestofcinemadrive": {
+   "id": "tt0780504",
+   "title": "Best Of Cinema: Drive",
+   "year": 2011,
+   "names": [
+    "Drive"
+   ],
+   "released": 2011,
+   "seen": "2026-12-30",
+   "rating": 7.8,
+   "votes": 781825
+  },
+  "bestofcinemalegend": {
+   "id": "tt0089469",
+   "title": "Best Of Cinema: Legend",
+   "year": 1985,
+   "names": [
+    "Legend"
+   ],
+   "released": 1985,
+   "seen": "2026-12-30",
+   "rating": 6.3,
+   "votes": 82204
+  },
   "bestofcinemaliebebrauchtkeineferien": {
    "id": "tt0457939",
    "title": "Best Of Cinema: Liebe braucht keine Ferien",
@@ -1145,6 +1223,18 @@
     "The Holiday"
    ],
    "released": 2006
+  },
+  "bestofcinemamanhunterroterdrache": {
+   "id": "tt0091474",
+   "title": "Best Of Cinema: Manhunter - Roter Drache",
+   "year": 1986,
+   "names": [
+    "Manhunter"
+   ],
+   "released": 1986,
+   "seen": "2026-12-30",
+   "rating": 7.2,
+   "votes": 95156
   },
   "bestofcinemarocky": {
    "id": "tt0075148",
@@ -1527,7 +1617,7 @@
    "id": "tt1727824",
    "title": "Bohemian Rhapsody",
    "year": 2018,
-   "seen": "2026-11-22",
+   "seen": "2026-12-30",
    "rating": 7.9,
    "votes": 660024,
    "names": [
@@ -2754,6 +2844,18 @@
    ],
    "released": 2005
   },
+  "doors": {
+   "id": "tt0101761",
+   "title": "The Doors",
+   "year": 1991,
+   "names": [
+    "The Doors"
+   ],
+   "released": 1991,
+   "seen": "2026-12-30",
+   "rating": 7.2,
+   "votes": 108892
+  },
   "doublefeatureduneparttwounddunepartthree": {
    "id": null,
    "title": "Double Feature - Dune: Part Two & Dune: Part Three",
@@ -3710,6 +3812,13 @@
    "attempts": 2,
    "seen": "2026-12-30"
   },
+  "familyxmas": {
+   "id": null,
+   "title": "Family X-Mas | РОДИННЕ СВЯТО",
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "seen": "2026-12-30"
+  },
   "fan": {
    "id": "tt0082361",
    "title": "Der Fan",
@@ -3773,7 +3882,7 @@
    "id": "tt32594469",
    "title": "Fassaden",
    "year": 2025,
-   "seen": "2026-12-06",
+   "seen": "2026-12-30",
    "rating": 8.1,
    "votes": 12,
    "names": [
@@ -4085,6 +4194,17 @@
     "Forgotten Island"
    ],
    "released": 2026
+  },
+  "fragnichtobichgetotethabe": {
+   "id": "tt42615623",
+   "title": "Frag nicht, ob ich getötet habe",
+   "names": [
+    "Don't Ask Me If I Killed"
+   ],
+   "released": 2026,
+   "seen": "2026-12-30",
+   "rating": 7.8,
+   "votes": 17
   },
   "franzosischerabend": {
    "id": null,
@@ -4467,9 +4587,9 @@
   "geschichtevonottensen": {
    "id": null,
    "title": "Die Geschichte von Ottensen",
-   "checked": "2026-11-15",
-   "attempts": 2,
-   "seen": "2026-11-15"
+   "checked": "2026-12-30",
+   "attempts": 3,
+   "seen": "2026-12-30"
   },
   "geschlossenegesellschaft": {
    "id": "tt0077606",
@@ -4850,6 +4970,13 @@
    "attempts": 2,
    "seen": "2026-11-07"
   },
+  "hamburginbunteinestadtinfarbfilmen19351965": {
+   "id": null,
+   "title": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "seen": "2026-12-30"
+  },
   "hamnet": {
    "id": "tt14905854",
    "title": "Hamnet",
@@ -4872,6 +4999,13 @@
     "Hanami"
    ],
    "released": 2024
+  },
+  "hannszischlerliestyumikosparavent": {
+   "id": null,
+   "title": "Hanns Zischler liest Yumikos Paravent",
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "seen": "2026-12-30"
   },
   "hardboiled": {
    "id": "tt0104684",
@@ -5730,6 +5864,18 @@
    ],
    "released": 1991
   },
+  "imlichtdersandbank": {
+   "id": "tt39124405",
+   "title": "Im Licht der Sandbank",
+   "names": [
+    "In the Light of the Sands",
+    "Im Licht der Sandbank"
+   ],
+   "released": 2026,
+   "seen": "2026-12-30",
+   "rating": 5.7,
+   "votes": 8
+  },
   "imrozdabahar": {
    "id": null,
    "title": "İmroz´da Bahar",
@@ -5821,6 +5967,18 @@
    "checked": "2026-12-25",
    "attempts": 4,
    "seen": "2026-12-30"
+  },
+  "ingeborgbachmannjemanddereinmalichwar": {
+   "id": "tt41692123",
+   "title": "Ingeborg Bachmann – Jemand, der einmal ich war",
+   "year": 2026,
+   "names": [
+    "Ingeborg Bachmann - Jemand, der einmal ich war"
+   ],
+   "released": 2026,
+   "seen": "2026-12-30",
+   "rating": 6.5,
+   "votes": 127
   },
   "ink": {
    "id": "tt37967547",
@@ -6773,9 +6931,9 @@
   "krimizeit": {
    "id": null,
    "title": "Krimizeit",
-   "checked": "2026-11-15",
-   "attempts": 2,
-   "seen": "2026-11-15"
+   "checked": "2026-12-30",
+   "attempts": 3,
+   "seen": "2026-12-30"
   },
   "krux": {
    "id": "tt16358308",
@@ -8168,6 +8326,19 @@
    ],
    "released": 1988
   },
+  "meisterundmargarita": {
+   "id": "tt0068894",
+   "title": "Der Meister und Margarita",
+   "year": 1972,
+   "names": [
+    "The Master and Margaret",
+    "Il maestro e Margherita"
+   ],
+   "released": 1972,
+   "seen": "2026-12-30",
+   "rating": 6.2,
+   "votes": 910
+  },
   "memoiredefille": {
    "id": "tt39088978",
    "title": "Mémoire de Fille",
@@ -8830,7 +9001,7 @@
   "naza": {
    "id": "tt44766123",
    "title": "Naza",
-   "seen": "2026-12-12",
+   "seen": "2026-12-30",
    "rating": 8.3,
    "votes": 13058,
    "names": [
@@ -9227,6 +9398,18 @@
    "title": "Der Nussknacker - Tschaikowsky (Royal Ballet & Opera 2026/27)",
    "seen": "2026-12-16"
   },
+  "oase": {
+   "id": "tt43704174",
+   "title": "Oase",
+   "names": [
+    "Oasis",
+    "Oase"
+   ],
+   "released": 2026,
+   "seen": "2026-12-30",
+   "rating": 7.2,
+   "votes": 47
+  },
   "oben": {
    "id": "tt1049413",
    "title": "Oben",
@@ -9471,10 +9654,10 @@
   },
   "ostpreussenentschwundenewelt": {
    "id": null,
-   "title": "OSTPREUßEN – ENTSCHWUNDENE WELT",
-   "checked": "2026-11-06",
-   "attempts": 4,
-   "seen": "2026-11-21"
+   "title": "Ostpreussen - Entschwundene Welt",
+   "checked": "2026-12-30",
+   "attempts": 5,
+   "seen": "2026-12-30"
   },
   "ostundwest": {
    "id": "tt0014339",
@@ -10127,7 +10310,7 @@
   "pulpfiction": {
    "id": "tt0110912",
    "title": "Pulp Fiction",
-   "seen": "2026-11-30",
+   "seen": "2026-12-30",
    "rating": 8.8,
    "votes": 2492973,
    "names": [
@@ -10842,6 +11025,18 @@
     "Rosa Luxemburg"
    ],
    "released": 1986
+  },
+  "rose": {
+   "id": "tt25399154",
+   "title": "Rose",
+   "year": 2026,
+   "names": [
+    "Rose"
+   ],
+   "released": 2026,
+   "seen": "2026-12-30",
+   "rating": 7.4,
+   "votes": 5178
   },
   "rounddaway": {
    "id": "tt1043852",
@@ -11772,6 +11967,19 @@
    "attempts": 1,
    "seen": "2026-12-30"
   },
+  "spielmirdasliedvomtod": {
+   "id": "tt0064116",
+   "title": "Spiel mir das Lied vom Tod",
+   "year": 1968,
+   "names": [
+    "Once Upon a Time in the West",
+    "C'era una volta il West"
+   ],
+   "released": 1968,
+   "seen": "2026-12-30",
+   "rating": 8.5,
+   "votes": 390707
+  },
   "spiesamongus": {
    "id": "tt35520262",
    "title": "The Spies Among Us",
@@ -11969,6 +12177,17 @@
    "rating": 7.8,
    "votes": 389564
   },
+  "stopmakingsense": {
+   "id": "tt0088178",
+   "title": "Stop Making Sense",
+   "names": [
+    "Stop Making Sense"
+   ],
+   "released": 1984,
+   "seen": "2026-12-30",
+   "rating": 8.7,
+   "votes": 24942
+  },
   "storyofthebalticuniversity": {
    "id": null,
    "title": "The Story of the Baltic University",
@@ -12079,6 +12298,13 @@
     "Superman IV: The Quest for Peace"
    ],
    "released": 1987
+  },
+  "susskirscheneinpunkrockroadmovie": {
+   "id": null,
+   "title": "Süsskirschen – ein Punkrock-Roadmovie",
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "seen": "2026-12-30"
   },
   "synonymes": {
    "id": "tt7016254",
@@ -12381,6 +12607,18 @@
    ],
    "released": 2025
   },
+  "tommy": {
+   "id": "tt10857276",
+   "title": "Tommy",
+   "year": 2022,
+   "names": [
+    "Tommy"
+   ],
+   "released": 2015,
+   "seen": "2026-12-30",
+   "rating": 7.6,
+   "votes": 63
+  },
   "toscapucciniroyalballetundopera202627live": {
    "id": null,
    "skip": true,
@@ -12680,6 +12918,30 @@
    "seen": "2026-12-30",
    "rating": 7.5,
    "votes": 5293
+  },
+  "ukrainischefassungavengersdoomsday": {
+   "id": "tt21357150",
+   "title": "UKRAINISCHE FASSUNG - Avengers: Doomsday",
+   "year": 2026,
+   "names": [
+    "Avengers: Doomsday"
+   ],
+   "released": 2026,
+   "seen": "2026-12-30",
+   "rating": 6.6,
+   "votes": 268835
+  },
+  "ukrainischefassungdunepartthree": {
+   "id": "tt31378509",
+   "title": "UKRAINISCHE FASSUNG - Dune: Part Three",
+   "year": 2026,
+   "names": [
+    "Dune: Part Three"
+   ],
+   "released": 2026,
+   "seen": "2026-12-30",
+   "rating": 7.7,
+   "votes": 132545
   },
   "ulya": {
    "id": "tt26751523",
@@ -13082,6 +13344,18 @@
     "Das Verschwinden des Josef Mengele"
    ],
    "released": 2025
+  },
+  "vertigo": {
+   "id": "tt0052357",
+   "title": "Vertigo",
+   "year": 1959,
+   "names": [
+    "Vertigo"
+   ],
+   "released": 1958,
+   "seen": "2026-12-30",
+   "rating": 8.2,
+   "votes": 466673
   },
   "verurteilten": {
    "id": "tt0111161",
@@ -13502,6 +13776,17 @@
    "checked": "2026-11-22",
    "attempts": 2,
    "seen": "2026-11-22"
+  },
+  "wicker": {
+   "id": "tt29611136",
+   "title": "Wicker",
+   "names": [
+    "Wicker"
+   ],
+   "released": 2026,
+   "seen": "2026-12-30",
+   "rating": 7.2,
+   "votes": 22343
   },
   "widerklangeineorgeluberderbraunkohle": {
    "id": null,
