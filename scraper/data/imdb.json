@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-30T17:01:03.385Z",
+ "ratingsUpdated": "2026-12-30T17:09:55.378Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -14,6 +14,13 @@
    "checked": "2026-12-05",
    "attempts": 2,
    "seen": "2026-12-06"
+  },
+  "17disneyjuniormitmachkino": {
+   "id": null,
+   "title": "17. Disney Junior Mitmach-Kino",
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "seen": "2026-12-30"
   },
   "1hamburgerfilmquiz": {
    "id": null,
@@ -275,6 +282,12 @@
    "id": null,
    "skip": true,
    "title": "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27)",
+   "seen": "2026-12-30"
+  },
+  "aliceimwunderlandwheeldonroyalballetundopera202627recordingfrom15102024": {
+   "id": null,
+   "skip": true,
+   "title": "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
    "seen": "2026-12-30"
   },
   "allahisnotobliged": {
@@ -1127,6 +1140,12 @@
    "checked": "2026-11-28",
    "attempts": 2,
    "seen": "2026-11-28"
+  },
+  "berlinerphilharmonikerlivedassilvesterkonzert202627": {
+   "id": null,
+   "skip": true,
+   "title": "Die Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
+   "seen": "2026-12-30"
   },
   "berlinerphilharmonikerliveimkino202627silvesterkonzert": {
    "id": null,
@@ -2305,6 +2324,12 @@
     "Corpus Delicti"
    ],
    "released": 2026
+  },
+  "cosifantuttemozartroyalballetundopera202627": {
+   "id": null,
+   "skip": true,
+   "title": "Cosi fan tutte - Mozart (Royal Ballet & Opera 2026/27)",
+   "seen": "2026-12-30"
   },
   "cosifantuttemozartroyalballetundopera202627live": {
    "id": null,
@@ -4790,6 +4815,12 @@
    "attempts": 1,
    "seen": "2026-12-30"
   },
+  "gotterdammerungwagnerroyalballetundopera202627": {
+   "id": null,
+   "skip": true,
+   "title": "Götterdämmerung - Wagner (Royal Ballet & Opera 2026/27)",
+   "seen": "2026-12-30"
+  },
   "gotterdammerungwagnerroyalballetundopera202627live": {
    "id": null,
    "skip": true,
@@ -6245,6 +6276,17 @@
    ],
    "released": 2012
   },
+  "january12vidudala": {
+   "id": "tt0488478",
+   "title": "January 12 Vidudala",
+   "names": [
+    "12"
+   ],
+   "released": 2007,
+   "seen": "2026-12-30",
+   "rating": 7.5,
+   "votes": 16183
+  },
   "jasonsboxbaumefurgronland": {
    "id": "tt40441742",
    "title": "Jason's Box - Bäume für Grönland",
@@ -6408,6 +6450,13 @@
    "seen": "2026-12-21",
    "rating": 7.2,
    "votes": 3089
+  },
+  "kaaka": {
+   "id": null,
+   "title": "Kaaka",
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "seen": "2026-12-30"
   },
   "kaiserpreview": {
    "id": null,
@@ -7837,6 +7886,17 @@
    ],
    "released": 2025
   },
+  "loveandwar": {
+   "id": "tt2800340",
+   "title": "Love and War",
+   "names": [
+    "On the Milky Road"
+   ],
+   "released": 2016,
+   "seen": "2026-12-30",
+   "rating": 6.2,
+   "votes": 5228
+  },
   "lucylost": {
    "id": "tt10569744",
    "title": "Lucy Lost",
@@ -8678,6 +8738,17 @@
    "seen": "2026-12-30",
    "rating": 7.3,
    "votes": 20056
+  },
+  "mondbardasgrossekinoabenteuer": {
+   "id": "tt1278099",
+   "title": "Der Mondbär - Das große Kinoabenteuer",
+   "names": [
+    "Der Mondbär"
+   ],
+   "released": 2008,
+   "seen": "2026-12-30",
+   "rating": 6.4,
+   "votes": 109
   },
   "monsieurrobertkenntkeinpardon": {
    "id": "tt21331016",
@@ -9680,7 +9751,7 @@
   "othermommy": {
    "id": "tt36586020",
    "title": "Other Mommy",
-   "seen": "2026-12-23",
+   "seen": "2026-12-30",
    "rating": 5.3,
    "votes": 35248,
    "names": [
@@ -10551,6 +10622,13 @@
    "attempts": 1,
    "seen": "2026-12-30"
   },
+  "rbo202425tosca": {
+   "id": null,
+   "title": "RB+O 2024/25 - Tosca",
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "seen": "2026-12-30"
+  },
   "rbo202425toscarohlivetosca": {
    "id": null,
    "title": "RB+O 2024/25 - Tosca / ROH Live: Tosca",
@@ -10847,7 +10925,7 @@
   "residentevil": {
    "id": "tt35538033",
    "title": "Resident Evil",
-   "seen": "2026-12-03",
+   "seen": "2026-12-30",
    "rating": 7.4,
    "votes": 212470,
    "names": [
@@ -10988,6 +11066,12 @@
    "id": null,
    "skip": true,
    "title": "Romeo und Julia - Prokofjew (Royal Ballet & Opera 2026/27)",
+   "seen": "2026-12-30"
+  },
+  "romeoundjuliaprokofjewroyalballetundopera202627recordingfrom20032025": {
+   "id": null,
+   "skip": true,
+   "title": "Romeo und Julia - Prokofjew (Royal Ballet & Opera 2026/27) (Recording from 20.03.2025)",
    "seen": "2026-12-30"
   },
   "romeriadastagebuchmeinermutter": {
@@ -11337,6 +11421,12 @@
    "title": "Schwanensee",
    "checked": "2026-12-28",
    "attempts": 1,
+   "seen": "2026-12-30"
+  },
+  "schwanenseetschaikowskyroyalballetundopera202627": {
+   "id": null,
+   "skip": true,
+   "title": "Schwanensee - Tschaikowsky (Royal Ballet & Opera 2026/27)",
    "seen": "2026-12-30"
   },
   "schwanenseetschaikowskyroyalballetundopera202627live": {
@@ -11952,7 +12042,7 @@
   "spidermanbrandnewday": {
    "id": "tt22084616",
    "title": "Spider-Man: Brand New Day",
-   "seen": "2026-12-02",
+   "seen": "2026-12-30",
    "rating": 7.8,
    "votes": 448320,
    "names": [
@@ -12001,6 +12091,13 @@
     "The Spies Among Us"
    ],
    "released": 2025
+  },
+  "spiritguardiansthelastsecretofthefirstemperor": {
+   "id": null,
+   "title": "Spirit Guardians: The Last Secret of the First Emperor",
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "seen": "2026-12-30"
   },
   "sprechensiedeutsch": {
    "id": null,
@@ -12334,7 +12431,7 @@
    "id": "tt5817548",
    "title": "Tabaluga - Der Film",
    "year": 2018,
-   "seen": "2026-11-15",
+   "seen": "2026-12-30",
    "rating": 5.3,
    "votes": 351,
    "names": [
@@ -12619,6 +12716,12 @@
    "rating": 7.6,
    "votes": 63
   },
+  "toscapucciniroyalballetundopera202627": {
+   "id": null,
+   "skip": true,
+   "title": "Tosca - Puccini (Royal Ballet & Opera 2026/27)",
+   "seen": "2026-12-30"
+  },
   "toscapucciniroyalballetundopera202627live": {
    "id": null,
    "skip": true,
@@ -12830,6 +12933,17 @@
     "Turna Misali"
    ],
    "released": 2021
+  },
+  "twicethisisforyou": {
+   "id": "tt36733913",
+   "title": "Twice: This Is For... You",
+   "names": [
+    "Everyone Is Lying to You for Money"
+   ],
+   "released": 2025,
+   "seen": "2026-12-30",
+   "rating": 7.4,
+   "votes": 1345
   },
   "twicethisisforyoukoromucinespecial": {
    "id": null,
