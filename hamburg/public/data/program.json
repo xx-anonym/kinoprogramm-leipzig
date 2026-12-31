@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T22:02:59.051Z",
-  "days": ["2026-12-31","2027-01-01","2027-01-02","2027-01-03","2027-01-04","2027-01-05","2027-01-06","2027-01-07"],
+  "generatedAt": "2026-12-31T23:01:28.547Z",
+  "days": ["2027-01-01","2027-01-02","2027-01-03","2027-01-04","2027-01-05","2027-01-06","2027-01-07","2027-01-08"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":27},
     {"id":"abaton","name":"Abaton","address":"Allende-Platz 3, 20146 Hamburg-Rotherbaum","location":[53.5677,9.9818],"website":"https://www.abaton.de/","source":"kinoheld.de","status":"ok","shows":91},
@@ -30,14 +30,14 @@
     {"id":"zeise","name":"Zeise Kinos","address":"Friedensallee 7-9, 22765 Hamburg-Ottensen","location":[53.5543,9.9278],"website":"https://www.zeise.de/","source":"kinoheld.de","status":"ok","shows":186},
     {"id":"cinema-paradiso","name":"Cinema Paradiso Bargteheide","address":"Hamburger Straße 3, 22941 Bargteheide","location":[53.7277,10.2587],"website":"https://www.kino-bargteheide.de/","source":"kinoheld.de","status":"ok","shows":37},
     {"id":"movieplexx","name":"Movieplexx Buchholz","address":"Bremer Straße 5, 21244 Buchholz in der Nordheide","location":[53.3273,9.8741],"website":"https://www.movieplexx.de/","source":"kinoheld.de","status":"ok","shows":37},
-    {"id":"city-buxtehude","name":"City Kino Buxtehude","address":"Bahnhofstraße 11, 21614 Buxtehude","location":[53.4736,9.6953],"website":"https://www.citykino-buxtehude.de/","source":"citykino-buxtehude.de","status":"ok","shows":42},
+    {"id":"city-buxtehude","name":"City Kino Buxtehude","address":"Bahnhofstraße 11, 21614 Buxtehude","location":[53.4736,9.6953],"website":"https://www.citykino-buxtehude.de/","source":"citykino-buxtehude.de","status":"ok","shows":39},
     {"id":"cineplex-elmshorn","name":"Cineplex Elmshorn","address":"Kurt-Wagener-Straße 2, 25337 Elmshorn","location":[53.7461,9.6963],"website":"https://www.cineplex.de/elmshorn/","source":"kinoheld.de","status":"ok","shows":118},
     {"id":"kts-geesthacht","name":"Kleines Theater Schillerstraße","address":"Schillerstraße 33, 21502 Geesthacht","location":[53.4332,10.3725],"website":"https://www.kts-geesthacht.de/","source":"kinoheld.de","status":"ok","shows":82},
     {"id":"daskino","name":"Das Kino Neu Wulmstorf","address":"Hauptstraße 32, 21629 Neu Wulmstorf","location":[53.4643,9.7997],"website":"https://www.service-kino.de/","source":"kinoheld.de","status":"ok","shows":17},
     {"id":"spectrum","name":"Spectrum Norderstedt","address":"Rathausallee 72, 22846 Norderstedt","location":[53.7076,9.9904],"website":"https://norderstedt.cinemotion-kino.de/","source":"kinoheld.de","status":"ok","shows":93},
-    {"id":"beluga","name":"Beluga Kino","address":"Güttloh 1-5, 25451 Quickborn","location":[53.7214,9.9013],"website":"https://www.beluga-kino.de/","source":"cinetixx.de","status":"ok","shows":215},
+    {"id":"beluga","name":"Beluga Kino","address":"Güttloh 1-5, 25451 Quickborn","location":[53.7214,9.9013],"website":"https://www.beluga-kino.de/","source":"cinetixx.de","status":"ok","shows":202},
     {"id":"cinestar-stade","name":"CineStar Stade","address":"Kommandantendeich 1-3, 21680 Stade","location":[53.6021,9.4801],"website":"https://www.cinestar.de/kino-stade","source":"cinestar.de","status":"ok","shows":173},
-    {"id":"burgkino","name":"Burg Kino Uetersen","address":"Marktstraße 24, 25436 Uetersen","location":[53.6833,9.6579],"website":"https://www.burgkino.de/","source":"cinetixx.de","status":"ok","shows":169},
+    {"id":"burgkino","name":"Burg Kino Uetersen","address":"Marktstraße 24, 25436 Uetersen","location":[53.6833,9.6579],"website":"https://www.burgkino.de/","source":"cinetixx.de","status":"ok","shows":159},
     {"id":"cinemotion-winsen","name":"Cinemotion Winsen","address":"Nordertorstraße 6, 21423 Winsen (Luhe)","location":[53.3644,10.2085],"website":"https://winsen.cinemotion-kino.de/","source":"kinoheld.de","status":"ok","shows":104}
   ],
   "films": {
@@ -80,8 +80,6 @@
     "barenjagen": {"title":"Bärenjagen","duration":94,"year":2026,"released":2026},
     "bartonfink": {"title":"Barton Fink","duration":116,"year":1991,"imdb":{"id":"tt0101410","rating":7.6,"votes":137386},"released":1991},
     "behemothstuckeeineslebens": {"title":"Behemoth! - Stücke eines Lebens","duration":127,"original":"Behemoth!","year":2026,"imdb":{"id":"tt36415529","rating":7.2,"votes":6729},"aka":["Behemoth!"],"released":2026},
-    "berlinerphilharmonikersilvesterkonzert20262027": {"title":"Berliner Philharmoniker - Silvesterkonzert 2026 / 2027","duration":120},
-    "berlinerphilharmonikersilvesterkonzert2026": {"title":"Berliner Philharmoniker: Silvesterkonzert 2026"},
     "bestofcinemabangboombang": {"title":"Best Of Cinema: Bang Boom Bang","duration":110,"original":"Bang Boom Bang - Ein todsicheres Ding","year":1999,"imdb":{"id":"tt0135790","rating":7.5,"votes":11708},"aka":["Bang Boom Bang - Ein todsicheres Ding"],"released":1999},
     "bestofcinemacarriedessatansjungstetochter": {"title":"Best Of Cinema: Carrie - Des Satans jüngste Tochter","duration":94,"original":"Carrie","year":1976,"imdb":{"id":"tt0074285","rating":7.4,"votes":240431},"aka":["Carrie"],"released":1976},
     "bestofcinemacityofgod": {"title":"Best Of Cinema: City Of God","duration":128,"original":"Cidade de Deus","imdb":{"id":"tt0317248","rating":8.6,"votes":891072},"aka":["City of God","Cidade de Deus"],"released":2002},
@@ -479,32 +477,6 @@
     "crazychristmas": {"title":"Скажене Різдво - Crazy Christmas","original":"Скажене Різдво","aka":["Skazhene Rizdvo"],"released":2026}
   },
   "shows": [
-    {"cinema":"city-buxtehude","film":"dunepartthree","date":"2026-12-31","time":"13:00","screen":"Kino 3","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=478350805&showId=3765150373&bgswitch=false&resize=false"},
-    {"cinema":"city-buxtehude","film":"angrybirds3derfilm","date":"2026-12-31","time":"13:15","screen":"City 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=478350805&showId=3755718286&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"avengersdoomsday","date":"2026-12-31","time":"14:00","screen":"Kino 7","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753436&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"katermithutmitvorfilm","date":"2026-12-31","time":"14:00","screen":"Kino 6 - Arthouse","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753532&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"dunepartthree","date":"2026-12-31","time":"14:00","screen":"Kino 4","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753493&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"angrybirds3","date":"2026-12-31","time":"14:00","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3763997667&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"wieverhext","date":"2026-12-31","time":"14:00","screen":"Saal 3","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3763997685&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"angrybirds3","date":"2026-12-31","time":"14:15","screen":"Kino 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753526&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"asterixunddaskonigreichnubien","date":"2026-12-31","time":"14:15","screen":"Kino 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753519&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"jumanjiopenworld","date":"2026-12-31","time":"14:15","screen":"Kino 3","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753424&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"wieverhext","date":"2026-12-31","time":"14:15","screen":"Kino 5 - Lounge","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753487&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"jumanjiopenworld","date":"2026-12-31","time":"14:15","screen":"Saal 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3763997673&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"asterixunddaskonigreichnubien","date":"2026-12-31","time":"14:30","screen":"Saal 4","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3763997710&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"katermithutmitvorfilm","date":"2026-12-31","time":"14:30","screen":"Stübchen","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3763997704&bgswitch=false&resize=false"},
-    {"cinema":"city-buxtehude","film":"dunepartthree","date":"2026-12-31","time":"16:30","screen":"Kino 3","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=478350805&showId=3765150373&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"dunepartthree","date":"2026-12-31","time":"16:45","screen":"Kino 6 - Arthouse","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753544&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"dunepartthree","date":"2026-12-31","time":"16:45","screen":"Saal 3","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3763997698&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"avengersdoomsday","date":"2026-12-31","time":"17:00","extras":["3D"],"screen":"Kino 5 - Lounge","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753430&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"berlinerphilharmonikersilvesterkonzert20262027","date":"2026-12-31","time":"17:00","screen":"Kino 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3720536023&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"avengersdoomsday","date":"2026-12-31","time":"17:00","screen":"Saal 4","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3763997661&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"berlinerphilharmonikersilvesterkonzert20262027","date":"2026-12-31","time":"17:00","screen":"Saal 1","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3574690212&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"jumanjiopenworld","date":"2026-12-31","time":"17:15","screen":"Kino 3","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753418&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-31","time":"17:15","screen":"Stübchen","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3765112456&bgswitch=false&resize=false"},
-    {"cinema":"burgkino","film":"jumanjiopenworld","date":"2026-12-31","time":"17:15","screen":"Saal 2","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=210767353&showId=3763997679&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"ebenezereineweihnachtsgeschichte","date":"2026-12-31","time":"17:30","screen":"Kino 4","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3765136193&bgswitch=false&resize=false"},
-    {"cinema":"beluga","film":"lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir","date":"2026-12-31","time":"17:30","screen":"Kino 7","url":"https://booking.cinetixx.de/frontend/index.html?cinemaId=301802645&showId=3762753538&bgswitch=false&resize=false"},
     {"cinema":"cinemaxx-dammtor","film":"neinhornderfilm","date":"2027-01-01","time":"10:15","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001696/46540"},
     {"cinema":"cinemaxx-dammtor","film":"jumanjiopenworld","date":"2027-01-01","time":"10:15","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001584/46575"},
     {"cinema":"cinemaxx-dammtor","film":"dunepartthree","date":"2027-01-01","time":"10:30","url":"https://www.cinemaxx.de/buchtickets/zusammenfassung/1206/HO00001608/46650"},
@@ -3886,7 +3858,6 @@
     {"cinema":"cinemotion-winsen","film":"glennkilleinschafskrimi","date":"2027-11-24","time":"14:15","url":"https://www.kinoheld.de/kino/winsen/kinocenter-winsen/vorstellung/77166"}
   ],
   "starts": [
-    {"cinema":"cinestar-stade","film":"berlinerphilharmonikersilvesterkonzert2026","date":"2026-12-31","url":"https://www.cinestar.de/kino-stade/veranstaltung-berliner-philharmoniker-silvesterkonzert-2026"},
     {"cinema":"cinestar-stade","film":"schwanensee","date":"2027-05-23","label":"The Royal Ballet","url":"https://www.cinestar.de/kino-stade/veranstaltung-the-royal-ballet-schwanensee-2027"},
     {"cinema":"cinestar-stade","film":"andrerieussommerkonzert2027","date":"2027-08-29","url":"https://www.cinestar.de/kino-stade/veranstaltung-andre-rieus-sommerkonzert-2027"}
   ]
