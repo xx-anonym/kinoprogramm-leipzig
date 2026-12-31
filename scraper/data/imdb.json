@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2026-12-30T17:09:55.378Z",
+ "ratingsUpdated": "2026-12-31T06:53:50.970Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -10927,6 +10927,18 @@
    "seen": "2026-12-28",
    "rating": 6.6,
    "votes": 195176
+  },
+  "sacrecoeurherzjesu": {
+   "id": "tt28156313",
+   "title": "Sacre Coeur - Herz Jesu",
+   "names": [
+    "In Ashes",
+    "Se gennem Aske"
+   ],
+   "released": 2025,
+   "seen": "2026-12-31",
+   "rating": 6,
+   "votes": 188
   },
   "sacrifice": {
    "id": "tt32268992",

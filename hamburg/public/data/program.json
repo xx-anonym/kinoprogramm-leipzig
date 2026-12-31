@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:02:02.228Z",
+  "generatedAt": "2026-12-31T06:55:13.643Z",
   "days": ["2026-12-31","2027-01-01","2027-01-02","2027-01-03","2027-01-04","2027-01-05","2027-01-06","2027-01-07"],
   "cinemas": [
     {"id":"3001","name":"3001 Kino","address":"Schanzenstraße 75, 20357 Hamburg-Sternschanze","location":[53.5622,9.9653],"website":"https://www.3001-kino.de/","source":"kinoheld.de","status":"ok","shows":25},
@@ -378,7 +378,7 @@
     "rolandcanapevorpremierecateringab1930uhr": {"title":"ROLAND - CANAPÉ VORPREMIERE (Catering ab 19:30 Uhr)","duration":126},
     "romeoundjuliaprokofjewroyalballetundopera202627recordingfrom20032025": {"title":"Romeo und Julia - Prokofjew (Royal Ballet & Opera 2026/27) (Recording from 20.03.2025)","duration":195,"original":"Royal Ballet & Opera 2026/27: Così fan tutte","year":2026},
     "rose": {"title":"Rose","duration":94,"year":2026,"imdb":{"id":"tt25399154","rating":7.4,"votes":5178},"released":2026},
-    "sacrecoeurherzjesu": {"title":"Sacre Coeur - Herz Jesu","duration":82,"original":"Se gennem Aske"},
+    "sacrecoeurherzjesu": {"title":"Sacre Coeur - Herz Jesu","duration":82,"original":"Se gennem Aske","imdb":{"id":"tt28156313","rating":6,"votes":188},"aka":["In Ashes","Se gennem Aske"],"released":2025},
     "salzundwasser": {"title":"Salz und Wasser","duration":106,"year":2025,"released":2026},
     "savoysneakpreview": {"title":"SAVOY Sneak-Preview","duration":90,"original":"Sneak Preview Ansbach"},
     "schwanensee": {"title":"Schwanensee","year":2027},
