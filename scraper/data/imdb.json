@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2027-01-01T00:01:01.858Z",
+ "ratingsUpdated": "2027-01-01T07:01:19.854Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -124,6 +124,17 @@
     "2m²"
    ],
    "released": 2026
+  },
+  "5moreminutesspan": {
+   "id": "tt2828954",
+   "title": "5 More Minutes | Span.",
+   "names": [
+    "7 Minutes"
+   ],
+   "released": 2014,
+   "seen": "2027-01-01",
+   "rating": 5,
+   "votes": 2709
   },
   "70wochenantarktisuberwinterungimewigeneis": {
    "id": null,
@@ -1411,6 +1422,17 @@
    "attempts": 2,
    "seen": "2026-11-08"
   },
+  "blacksheepsengl": {
+   "id": "tt34454262",
+   "title": "Black Sheeps | Engl.",
+   "names": [
+    "Black Sheeps"
+   ],
+   "released": 2026,
+   "seen": "2027-01-01",
+   "rating": 5.9,
+   "votes": 55
+  },
   "blame": {
    "id": "tt36399781",
    "title": "Blame",
@@ -2183,6 +2205,13 @@
    ],
    "released": 2023
   },
+  "colonykorean": {
+   "id": null,
+   "title": "Colony | Korean.",
+   "checked": "2027-01-01",
+   "attempts": 1,
+   "seen": "2027-01-01"
+  },
   "comediefrancaise": {
    "id": "tt37846373",
    "title": "Comédie Française",
@@ -2861,12 +2890,35 @@
    "rating": 5.2,
    "votes": 1852
   },
+  "dragengl": {
+   "id": "tt35893068",
+   "title": "Drag | Engl.",
+   "names": [
+    "Drag"
+   ],
+   "released": 2026,
+   "seen": "2027-01-01",
+   "rating": 7.8,
+   "votes": 875
+  },
   "drainedbydreams": {
    "id": null,
    "title": "Drained by Dreams",
    "checked": "2026-12-04",
    "attempts": 2,
    "seen": "2026-12-04"
+  },
+  "dreamquilengl": {
+   "id": "tt27733119",
+   "title": "DreamQuil | Engl.",
+   "names": [
+    "DreamQuil",
+    "Dreamquil"
+   ],
+   "released": 2026,
+   "seen": "2027-01-01",
+   "rating": 5,
+   "votes": 982
   },
   "dreierbedesdrachen": {
    "id": "tt15512578",
@@ -4248,6 +4300,17 @@
    "rating": 5.9,
    "votes": 306
   },
+  "fullphilenglovundfranz": {
+   "id": "tt39850240",
+   "title": "Full Phil | Engl. OV & Franz.",
+   "names": [
+    "Angel and the Badman"
+   ],
+   "released": 2026,
+   "seen": "2027-01-01",
+   "rating": 5.9,
+   "votes": 1189
+  },
   "furthermisadventuresofcliffboothimax": {
    "id": null,
    "title": "The Further Mis-Adventures of Cliff Booth (Imax)",
@@ -4581,6 +4644,18 @@
    ],
    "released": 2018
   },
+  "girlinthenightslow": {
+   "id": "tt37243036",
+   "title": "Girl in the Night | Slow.",
+   "names": [
+    "Girl in the Night",
+    "Dekle noci"
+   ],
+   "released": 2026,
+   "seen": "2027-01-01",
+   "rating": 6.9,
+   "votes": 59
+  },
   "glaube": {
    "id": "tt35513027",
    "title": "Glaube",
@@ -4728,6 +4803,17 @@
    ],
    "released": 2000
   },
+  "grindengl": {
+   "id": "tt33096650",
+   "title": "Grind | Engl.",
+   "names": [
+    "Grind"
+   ],
+   "released": 2026,
+   "seen": "2027-01-01",
+   "rating": 6.6,
+   "votes": 134
+  },
   "grossequiznachtbymonkeyquizsavoy": {
    "id": null,
    "title": "Die große Quiznacht by Monkey-Quiz (Savoy)",
@@ -4848,6 +4934,17 @@
    "checked": "2026-12-07",
    "attempts": 2,
    "seen": "2026-12-12"
+  },
+  "hallowarriorengl": {
+   "id": "tt29703555",
+   "title": "Hallowarrior | Engl.",
+   "names": [
+    "Hallowarrior"
+   ],
+   "released": 2026,
+   "seen": "2027-01-01",
+   "rating": 5.5,
+   "votes": 1418
   },
   "hamburganimationclub": {
    "id": null,
@@ -5761,6 +5858,13 @@
    ],
    "released": 2026
   },
+  "inaviolentnature2engl": {
+   "id": null,
+   "title": "In a violent nature 2 | Engl.",
+   "checked": "2027-01-01",
+   "attempts": 1,
+   "seen": "2027-01-01"
+  },
   "incomer": {
    "id": "tt36980182",
    "title": "The Incomer",
@@ -6391,6 +6495,13 @@
     "Home Alone"
    ],
    "released": 1990
+  },
+  "kickonengl": {
+   "id": null,
+   "title": "Kick On | Engl.",
+   "checked": "2027-01-01",
+   "attempts": 1,
+   "seen": "2027-01-01"
   },
   "killer": {
    "id": "tt0097202",
@@ -7124,6 +7235,13 @@
    "rating": 7,
    "votes": 509
   },
+  "lebenimwaldvontesperhudetraumberufforster": {
+   "id": null,
+   "title": "Leben im Wald von Tesperhude: Traumberuf Förster",
+   "checked": "2027-01-01",
+   "attempts": 1,
+   "seen": "2027-01-01"
+  },
   "lebewohlmeinekonkubine": {
    "id": "tt0106332",
    "title": "Lebewohl, meine Konkubine",
@@ -7339,6 +7457,13 @@
     "The Last Picture Show"
    ],
    "released": 1971
+  },
+  "levitatingindon": {
+   "id": null,
+   "title": "Levitating | Indon.",
+   "checked": "2027-01-01",
+   "attempts": 1,
+   "seen": "2027-01-01"
   },
   "lianedasmadchenausdemurwald": {
    "id": "tt0049437",
@@ -9507,6 +9632,17 @@
    ],
    "released": 2025
   },
+  "pacificspan": {
+   "id": "tt30992004",
+   "title": "Pacific | Span.",
+   "names": [
+    "The Spin"
+   ],
+   "released": 2025,
+   "seen": "2027-01-01",
+   "rating": 5.2,
+   "votes": 180
+  },
   "panslabyrinth": {
    "id": "tt0457430",
    "title": "Pan's Labyrinth",
@@ -11280,6 +11416,13 @@
    "attempts": 3,
    "seen": "2026-12-20"
   },
+  "sickpoln": {
+   "id": null,
+   "title": "Sick | Poln.",
+   "checked": "2027-01-01",
+   "attempts": 1,
+   "seen": "2027-01-01"
+  },
   "siebenkreisederholle": {
    "id": "tt0243609",
    "title": "Sieben Kreise der Hölle",
@@ -11804,6 +11947,18 @@
     "The Spies Among Us"
    ],
    "released": 2025
+  },
+  "spiralital": {
+   "id": "tt23411728",
+   "title": "The Spiral | Ital.",
+   "names": [
+    "The Spiral",
+    "L'estranea"
+   ],
+   "released": 2026,
+   "seen": "2027-01-01",
+   "rating": 7.4,
+   "votes": 1853
   },
   "spiritguardiansthelastsecretofthefirstemperor": {
    "id": null,
@@ -12927,6 +13082,13 @@
    "rating": 6.6,
    "votes": 80
   },
+  "upirospan": {
+   "id": null,
+   "title": "Upiro | Span.",
+   "checked": "2027-01-01",
+   "attempts": 1,
+   "seen": "2027-01-01"
+  },
   "vaiana": {
    "id": "tt27419466",
    "title": "Vaiana",
@@ -13109,6 +13271,17 @@
    "seen": "2026-12-15",
    "rating": 9.3,
    "votes": 3280554
+  },
+  "vintageviolenceenglovundjapan": {
+   "id": "tt39850240",
+   "title": "Vintage Violence | Engl. OV & Japan.",
+   "names": [
+    "Angel and the Badman"
+   ],
+   "released": 2026,
+   "seen": "2027-01-01",
+   "rating": 5.9,
+   "votes": 1189
   },
   "violentnight": {
    "id": "tt12003946",
@@ -13522,6 +13695,17 @@
   "wicker": {
    "id": "tt29611136",
    "title": "Wicker",
+   "names": [
+    "Wicker"
+   ],
+   "released": 2026,
+   "seen": "2027-01-01",
+   "rating": 7.2,
+   "votes": 22593
+  },
+  "wickerkeinmannvonderstangeengl": {
+   "id": "tt29611136",
+   "title": "Wicker - Kein Mann von der Stange | Engl.",
    "names": [
     "Wicker"
    ],
