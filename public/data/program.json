@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:00:57.082Z",
+  "generatedAt": "2027-01-02T06:00:57.599Z",
   "days": ["2027-01-02","2027-01-03","2027-01-04","2027-01-05","2027-01-06","2027-01-07","2027-01-08","2027-01-09"],
   "cinemas": [
     {"id":"cineplex","name":"Cineplex Leipzig","address":"Ludwigsburger Str. 13, 04209 Leipzig-Grünau","location":[51.3206,12.2893],"website":"https://www.cineplex.de/leipzig/","source":"kinoheld.de","status":"ok","shows":195},
@@ -114,7 +114,7 @@
     "labolanegraspanischeovmitdtut": {"title":"La Bola Negra (spanische OV mit dt. UT)","duration":160},
     "lahaine": {"title":"La Haine","duration":98,"imdb":{"id":"tt0113247","rating":8.1,"votes":235694},"released":1995},
     "lebewohlmeinekonkubine": {"title":"Lebewohl, meine Konkubine","duration":171,"imdb":{"id":"tt0106332","rating":8.1,"votes":38270},"aka":["Farewell My Concubine","Ba wang bie ji"],"released":1993},
-    "legend": {"title":"Legend","duration":131,"year":1985,"imdb":{"id":"tt3569230","rating":6.9,"votes":229833},"released":2015},
+    "legend": {"title":"Legend","duration":131,"imdb":{"id":"tt3569230","rating":6.9,"votes":229833},"released":2015},
     "legend2015re": {"title":"Legend 2015 re","duration":131},
     "lieblingsmenschen": {"title":"Lieblingsmenschen","duration":108,"original":"Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir","imdb":{"id":"tt43598591","rating":7.8,"votes":412},"aka":["Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir"],"released":2026},
     "lieblingsmenschendieaussergewohnlichefreundschaftvonagnesundamir": {"title":"Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes und Amir","duration":108,"imdb":{"id":"tt43598591","rating":7.8,"votes":412},"released":2026},
