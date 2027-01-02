@@ -1,5 +1,5 @@
 {
- "ratingsUpdated": "2027-01-02T04:00:57.013Z",
+ "ratingsUpdated": "2027-01-02T06:48:49.656Z",
  "films": {
   "100jahrebauhausdessauthingstocome": {
    "id": null,
@@ -4242,6 +4242,17 @@
   "fullphilenglovundfranz": {
    "id": "tt39850240",
    "title": "Full Phil | Engl. OV & Franz.",
+   "names": [
+    "Angel and the Badman"
+   ],
+   "released": 2026,
+   "seen": "2027-01-02",
+   "rating": 5.9,
+   "votes": 1195
+  },
+  "fullphilenglundfranz": {
+   "id": "tt39850240",
+   "title": "Full Phil | Engl.& Franz.",
    "names": [
     "Angel and the Badman"
    ],
@@ -12385,16 +12396,16 @@
    "released": 2025
   },
   "tommy": {
-   "id": "tt10857276",
+   "id": "tt0073812",
    "title": "Tommy",
-   "year": 2022,
+   "year": 1975,
    "names": [
     "Tommy"
    ],
-   "released": 2015,
+   "released": 1975,
    "seen": "2027-01-02",
-   "rating": 7.6,
-   "votes": 63
+   "rating": 6.6,
+   "votes": 25025
   },
   "toscapucciniroyalballetundopera202627": {
    "id": null,
@@ -13110,6 +13121,17 @@
   "vintageviolenceenglovundjapan": {
    "id": "tt39850240",
    "title": "Vintage Violence | Engl. OV & Japan.",
+   "names": [
+    "Angel and the Badman"
+   ],
+   "released": 2026,
+   "seen": "2027-01-02",
+   "rating": 5.9,
+   "votes": 1195
+  },
+  "vintageviolenceenglundjapan": {
+   "id": "tt39850240",
+   "title": "Vintage Violence | Engl.& Japan.",
    "names": [
     "Angel and the Badman"
    ],
